@@ -1,0 +1,3797 @@
+{
+  "version": "1.0",
+  "id": "2da80f66",
+  "name": "Project 82",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 1440,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "noise_amp": {
+      "property_name": "noise_amp",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "layer_order_track": {
+    "property_name": "layer_order",
+    "default_value": "",
+    "loop_mode": "none",
+    "interval": 1,
+    "keyframes": []
+  },
+  "markers": {},
+  "subtitles": [],
+  "subtitle_speakers": {},
+  "subtitle_switches": {},
+  "subtitle_voices": {},
+  "beat_frames": [],
+  "dof_enabled": false,
+  "dof_focus_z": 0.0,
+  "dof_range": 250.0,
+  "video_volume": 1.0,
+  "voice_volume": 1.0,
+  "bg_volume": 1.0,
+  "sfx_volume": 1.0,
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "0b90f280",
+      "name": "Wind \u1781\u17d2\u1799\u179b\u17cb 2",
+      "layer_type": "wind",
+      "visible": true,
+      "locked": false,
+      "clip_start_frame": 0,
+      "clip_end_frame": 0,
+      "chroma_key_enabled": false,
+      "chroma_key_color": "#00B140",
+      "chroma_key_tolerance": 0.28,
+      "chroma_key_softness": 0.12,
+      "face_smooth": 0.0,
+      "face_brighten": 0.0,
+      "color_lut": "none",
+      "color_exposure": 0.0,
+      "color_contrast": 0.0,
+      "color_saturation": 0.0,
+      "color_temperature": 0.0,
+      "color_highlights": 0.0,
+      "color_shadows": 0.0,
+      "color_brilliance": 0.0,
+      "color_sharpen": 0.0,
+      "color_clarity": 0.0,
+      "color_whites": 0.0,
+      "color_blacks": 0.0,
+      "color_hue": 0.0,
+      "color_fade": 0.0,
+      "color_vignette": 0.0,
+      "color_grain": 0.0,
+      "displacement_strength": 0.0,
+      "repeat_mode": "none",
+      "repeat_count": 8,
+      "repeat_radius": 0.0,
+      "repeat_cols": 3,
+      "repeat_rows": 3,
+      "repeat_spacing_x": 160.0,
+      "repeat_spacing_y": 160.0,
+      "repeat_mirror_axis": "x",
+      "label_color": "",
+      "solo": false,
+      "tags": [],
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "extrude_3d_depth": 0.0,
+      "face_camera": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "shadow_offset": 14.0,
+      "shadow_blur": 12.0,
+      "shadow_color": "#000000",
+      "shadow_direction": -45.0,
+      "shadow_opacity": 0.45,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "shading_offset": 18.0,
+      "shading_blur": 10.0,
+      "shading_color": "#000000",
+      "shading_direction": 315.0,
+      "shading_inverted": false,
+      "shading_contraction": 0.0,
+      "outline_enabled": false,
+      "outline_width": 5.0,
+      "outline_color": "#FFFFFF",
+      "outline_opacity": 1.0,
+      "fill_overlay_enabled": false,
+      "fill_overlay_color": "#38BDF8",
+      "fill_overlay_opacity": 0.7,
+      "fill_overlay_mode": "normal",
+      "gradient_overlay_enabled": false,
+      "gradient_overlay_start": "#38BDF8",
+      "gradient_overlay_end": "#8B5CF6",
+      "gradient_overlay_angle": 90.0,
+      "gradient_overlay_opacity": 0.65,
+      "outer_glow_enabled": false,
+      "outer_glow_color": "#38BDF8",
+      "outer_glow_radius": 18.0,
+      "outer_glow_intensity": 0.85,
+      "rim_light_enabled": false,
+      "rim_light_color": "#FFF3B0",
+      "rim_light_angle": 135.0,
+      "rim_light_width": 10.0,
+      "rim_light_blur": 8.0,
+      "rim_light_intensity": 0.85,
+      "inner_glow_enabled": false,
+      "inner_glow_color": "#FFFFFF",
+      "inner_glow_radius": 12.0,
+      "inner_glow_intensity": 0.65,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "clip_children": false,
+      "matte_layer_id": null,
+      "matte_mode": "none",
+      "mask_strokes": [],
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 640.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 360.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "wind_angle": {
+          "property_name": "wind_angle",
+          "default_value": -180.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 103,
+              "value": 29.1,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "wind_strength": {
+          "property_name": "wind_strength",
+          "default_value": 0.5,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 65.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 103,
+              "value": 35.2,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        }
+      },
+      "motion_handles": {},
+      "motion_timing": {},
+      "children": [
+        {
+          "id": "dfd469a7",
+          "name": "Bone Rig 2",
+          "layer_type": "bone",
+          "visible": true,
+          "locked": false,
+          "clip_start_frame": 0,
+          "clip_end_frame": 0,
+          "chroma_key_enabled": false,
+          "chroma_key_color": "#00B140",
+          "chroma_key_tolerance": 0.28,
+          "chroma_key_softness": 0.12,
+          "face_smooth": 0.0,
+          "face_brighten": 0.0,
+          "color_lut": "none",
+          "color_exposure": 0.0,
+          "color_contrast": 0.0,
+          "color_saturation": 0.0,
+          "color_temperature": 0.0,
+          "color_highlights": 0.0,
+          "color_shadows": 0.0,
+          "color_brilliance": 0.0,
+          "color_sharpen": 0.0,
+          "color_clarity": 0.0,
+          "color_whites": 0.0,
+          "color_blacks": 0.0,
+          "color_hue": 0.0,
+          "color_fade": 0.0,
+          "color_vignette": 0.0,
+          "color_grain": 0.0,
+          "displacement_strength": 0.0,
+          "repeat_mode": "none",
+          "repeat_count": 8,
+          "repeat_radius": 0.0,
+          "repeat_cols": 3,
+          "repeat_rows": 3,
+          "repeat_spacing_x": 160.0,
+          "repeat_spacing_y": 160.0,
+          "repeat_mirror_axis": "x",
+          "label_color": "",
+          "solo": false,
+          "tags": [],
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": null,
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "extrude_3d_depth": 0.0,
+          "face_camera": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "shadow_offset": 14.0,
+          "shadow_blur": 12.0,
+          "shadow_color": "#000000",
+          "shadow_direction": -45.0,
+          "shadow_opacity": 0.45,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "shading_offset": 18.0,
+          "shading_blur": 10.0,
+          "shading_color": "#000000",
+          "shading_direction": 315.0,
+          "shading_inverted": false,
+          "shading_contraction": 0.0,
+          "outline_enabled": false,
+          "outline_width": 5.0,
+          "outline_color": "#FFFFFF",
+          "outline_opacity": 1.0,
+          "fill_overlay_enabled": false,
+          "fill_overlay_color": "#38BDF8",
+          "fill_overlay_opacity": 0.7,
+          "fill_overlay_mode": "normal",
+          "gradient_overlay_enabled": false,
+          "gradient_overlay_start": "#38BDF8",
+          "gradient_overlay_end": "#8B5CF6",
+          "gradient_overlay_angle": 90.0,
+          "gradient_overlay_opacity": 0.65,
+          "outer_glow_enabled": false,
+          "outer_glow_color": "#38BDF8",
+          "outer_glow_radius": 18.0,
+          "outer_glow_intensity": 0.85,
+          "rim_light_enabled": false,
+          "rim_light_color": "#FFF3B0",
+          "rim_light_angle": 135.0,
+          "rim_light_width": 10.0,
+          "rim_light_blur": 8.0,
+          "rim_light_intensity": 0.85,
+          "inner_glow_enabled": false,
+          "inner_glow_color": "#FFFFFF",
+          "inner_glow_radius": 12.0,
+          "inner_glow_intensity": 0.65,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "clip_children": false,
+          "matte_layer_id": null,
+          "matte_mode": "none",
+          "mask_strokes": [],
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "wind_direction": {
+              "property_name": "wind_direction",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "wind_strength": {
+              "property_name": "wind_strength",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "wind_turbulent_amp": {
+              "property_name": "wind_turbulent_amp",
+              "default_value": 40.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "wind_turbulent_freq": {
+              "property_name": "wind_turbulent_freq",
+              "default_value": 20.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "gravity_strength": {
+              "property_name": "gravity_strength",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "gravity_direction": {
+              "property_name": "gravity_direction",
+              "default_value": 270.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "motion_timing": {},
+          "children": [
+            {
+              "id": "a6ecfe60",
+              "name": "Vector Layer",
+              "layer_type": "vector",
+              "visible": true,
+              "locked": false,
+              "clip_start_frame": 0,
+              "clip_end_frame": 0,
+              "chroma_key_enabled": false,
+              "chroma_key_color": "#00B140",
+              "chroma_key_tolerance": 0.28,
+              "chroma_key_softness": 0.12,
+              "face_smooth": 0.0,
+              "face_brighten": 0.0,
+              "color_lut": "none",
+              "color_exposure": 0.0,
+              "color_contrast": 0.0,
+              "color_saturation": 0.0,
+              "color_temperature": 0.0,
+              "color_highlights": 0.0,
+              "color_shadows": 0.0,
+              "color_brilliance": 0.0,
+              "color_sharpen": 0.0,
+              "color_clarity": 0.0,
+              "color_whites": 0.0,
+              "color_blacks": 0.0,
+              "color_hue": 0.0,
+              "color_fade": 0.0,
+              "color_vignette": 0.0,
+              "color_grain": 0.0,
+              "displacement_strength": 0.0,
+              "repeat_mode": "none",
+              "repeat_count": 8,
+              "repeat_radius": 0.0,
+              "repeat_cols": 3,
+              "repeat_rows": 3,
+              "repeat_spacing_x": 160.0,
+              "repeat_spacing_y": 160.0,
+              "repeat_mirror_axis": "x",
+              "label_color": "",
+              "solo": false,
+              "tags": [],
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "extrude_3d_depth": 0.0,
+              "face_camera": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "shadow_offset": 14.0,
+              "shadow_blur": 12.0,
+              "shadow_color": "#000000",
+              "shadow_direction": -45.0,
+              "shadow_opacity": 0.45,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "shading_offset": 18.0,
+              "shading_blur": 10.0,
+              "shading_color": "#000000",
+              "shading_direction": 315.0,
+              "shading_inverted": false,
+              "shading_contraction": 0.0,
+              "outline_enabled": false,
+              "outline_width": 5.0,
+              "outline_color": "#FFFFFF",
+              "outline_opacity": 1.0,
+              "fill_overlay_enabled": false,
+              "fill_overlay_color": "#38BDF8",
+              "fill_overlay_opacity": 0.7,
+              "fill_overlay_mode": "normal",
+              "gradient_overlay_enabled": false,
+              "gradient_overlay_start": "#38BDF8",
+              "gradient_overlay_end": "#8B5CF6",
+              "gradient_overlay_angle": 90.0,
+              "gradient_overlay_opacity": 0.65,
+              "outer_glow_enabled": false,
+              "outer_glow_color": "#38BDF8",
+              "outer_glow_radius": 18.0,
+              "outer_glow_intensity": 0.85,
+              "rim_light_enabled": false,
+              "rim_light_color": "#FFF3B0",
+              "rim_light_angle": 135.0,
+              "rim_light_width": 10.0,
+              "rim_light_blur": 8.0,
+              "rim_light_intensity": 0.85,
+              "inner_glow_enabled": false,
+              "inner_glow_color": "#FFFFFF",
+              "inner_glow_radius": 12.0,
+              "inner_glow_intensity": 0.65,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "clip_children": false,
+              "matte_layer_id": null,
+              "matte_mode": "none",
+              "mask_strokes": [],
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "motion_timing": {},
+              "children": [],
+              "backdrop_blur": 0.0,
+              "paths": [
+                {
+                  "id": "0c5756f9",
+                  "name": "Rectangle",
+                  "closed": true,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 0,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": true,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 3.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 1.0,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "ink",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        555.2095058740595,
+                        467.72724525944056
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        246.22694368839308,
+                        482.9391625907442
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        234.2592199974216,
+                        239.85225585631832
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "bb754a39",
+                  "name": "PenPath",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 0,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 3.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 1.0,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "ink",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        211.68948552549614,
+                        194.1084715339412
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        207.604808699293,
+                        198.1931483601444
+                      ],
+                      "handle_in": [
+                        203.0299706539454,
+                        217.35028267503733
+                      ],
+                      "handle_out": [
+                        212.17964674464056,
+                        179.03601404525145
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        228.02819283030888,
+                        125.69013469503783
+                      ],
+                      "handle_in": [
+                        324.0180982460836,
+                        55.229459443032965
+                      ],
+                      "handle_out": [
+                        132.03828741453415,
+                        196.1508099470427
+                      ],
+                      "bone_weights": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "95becc81",
+                  "name": "BrushStroke",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 0,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 0.92,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "ink",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        521.9832078338181,
+                        106.66208973453695
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        490.13541300671824,
+                        113.75111706080295
+                      ],
+                      "handle_in": [
+                        495.3262984681554,
+                        111.37285432204767
+                      ],
+                      "handle_out": [
+                        485.8988304583818,
+                        115.69215515328669
+                      ],
+                      "bone_weights": {},
+                      "width": 0.8175146656328028
+                    },
+                    {
+                      "pos": [
+                        469.57491682549113,
+                        130.67353954072084
+                      ],
+                      "handle_in": [
+                        471.9023085883767,
+                        126.6362746067099
+                      ],
+                      "handle_out": [
+                        466.72792521580675,
+                        135.61214058610372
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        462.1025945860648,
+                        162.37890573651822
+                      ],
+                      "handle_in": [
+                        461.73905644142593,
+                        156.6900586188271
+                      ],
+                      "handle_out": [
+                        462.37427795519113,
+                        166.63035822966432
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        472.99232086309183,
+                        184.15097896760992
+                      ],
+                      "handle_in": [
+                        469.68152740412995,
+                        181.4700636711797
+                      ],
+                      "handle_out": [
+                        479.10461840584895,
+                        189.10041244385238
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        513.3676100113629,
+                        203.8907565145816
+                      ],
+                      "handle_in": [
+                        505.6945596133628,
+                        202.16409193317185
+                      ],
+                      "handle_out": [
+                        521.3131887927058,
+                        205.67874808884798
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        559.9059420781343,
+                        203.7091290656715
+                      ],
+                      "handle_in": [
+                        552.085238401282,
+                        205.98195330855572
+                      ],
+                      "handle_out": [
+                        564.6497141189924,
+                        202.33051141914305
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        580.4841944700105,
+                        184.3855806940605
+                      ],
+                      "handle_in": [
+                        577.7073053026127,
+                        188.47126868299637
+                      ],
+                      "handle_out": [
+                        585.9035199688158,
+                        176.41202764104062
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        606.1653655985515,
+                        135.6467903625473
+                      ],
+                      "handle_in": [
+                        596.8382918629679,
+                        138.086530652478
+                      ],
+                      "handle_out": [
+                        615.918013398611,
+                        133.09573003581983
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        655.9361891535299,
+                        164.64913638112188
+                      ],
+                      "handle_in": [
+                        650.7041482010455,
+                        156.03242033763203
+                      ],
+                      "handle_out": [
+                        661.8731158291935,
+                        174.42673785630188
+                      ],
+                      "bone_weights": {},
+                      "width": 0.8175146656328027
+                    },
+                    {
+                      "pos": [
+                        663.2179627583869,
+                        229.60745193506088
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    }
+                  ]
+                },
+                {
+                  "id": "a7a50313",
+                  "name": "BrushStroke",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 0,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 0.92,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "ink",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        663.2179627583869,
+                        229.60745193506088
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        768.1194749241038,
+                        209.45054196089936
+                      ],
+                      "handle_in": [
+                        749.7396391720828,
+                        206.0399513036931
+                      ],
+                      "handle_out": [
+                        780.2780098008254,
+                        211.7066984366885
+                      ],
+                      "bone_weights": {},
+                      "width": 0.7385407751788714
+                    },
+                    {
+                      "pos": [
+                        818.9766790776605,
+                        258.5102794588891
+                      ],
+                      "handle_in": [
+                        810.9171383433056,
+                        249.13136611335833
+                      ],
+                      "handle_out": [
+                        820.822735417275,
+                        260.6585411292358
+                      ],
+                      "bone_weights": {},
+                      "width": 0.9947259190387155
+                    },
+                    {
+                      "pos": [
+                        823.6055556682321,
+                        274.01987169504037
+                      ],
+                      "handle_in": [
+                        823.5808931782902,
+                        271.18749743041684
+                      ],
+                      "handle_out": [
+                        823.6230172877952,
+                        276.0252589039487
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        819.2038567846744,
+                        284.60060092927705
+                      ],
+                      "handle_in": [
+                        820.8118939415964,
+                        283.40222733654025
+                      ],
+                      "handle_out": [
+                        815.0171758339765,
+                        287.72068299388184
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        792.2470187134329,
+                        297.3895074225027
+                      ],
+                      "handle_in": [
+                        797.3108103577072,
+                        296.1162346095583
+                      ],
+                      "handle_out": [
+                        785.2164804395488,
+                        299.15731184127714
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        751.0507656624753,
+                        301.73745886894665
+                      ],
+                      "handle_in": [
+                        758.2447197460538,
+                        302.6322356718159
+                      ],
+                      "handle_out": [
+                        741.5856530702051,
+                        300.56019764574233
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        698.9349442306132,
+                        285.7834450672497
+                      ],
+                      "handle_in": [
+                        708.3089251540806,
+                        287.54491661640446
+                      ],
+                      "handle_out": [
+                        693.0485674396888,
+                        284.67733173829464
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        664.7108649218067,
+                        285.51326554561786
+                      ],
+                      "handle_in": [
+                        670.536200562847,
+                        284.1210072755935
+                      ],
+                      "handle_out": [
+                        661.2872078011504,
+                        286.331521391063
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        648.7648741998104,
+                        297.77411808804254
+                      ],
+                      "handle_in": [
+                        650.7417647057864,
+                        294.86158059715814
+                      ],
+                      "handle_out": [
+                        646.7673003857362,
+                        300.717128136759
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        643.1331659950015,
+                        317.30352246746315
+                      ],
+                      "handle_in": [
+                        643.2279395193482,
+                        313.74787523122
+                      ],
+                      "handle_out": [
+                        643.0720964301016,
+                        319.5946879712428
+                      ],
+                      "bone_weights": {},
+                      "width": 0.9947259190387154
+                    },
+                    {
+                      "pos": [
+                        647.9193828828097,
+                        329.4946738580544
+                      ],
+                      "handle_in": [
+                        647.4077051402556,
+                        331.7288078614754
+                      ],
+                      "handle_out": [
+                        651.8673065105527,
+                        312.2568898269889
+                      ],
+                      "bone_weights": {},
+                      "width": 0.7385407751788716
+                    },
+                    {
+                      "pos": [
+                        663.2179627583869,
+                        229.60745193506088
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    }
+                  ]
+                },
+                {
+                  "id": "230f34b9",
+                  "name": "BrushStroke",
+                  "closed": true,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 0,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 0.92,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "fountain_pen",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        756.7477271871693,
+                        55.50414156815155
+                      ],
+                      "handle_in": [
+                        772.0812834708129,
+                        64.38181675764444
+                      ],
+                      "handle_out": [
+                        753.0774915261461,
+                        53.379183765491376
+                      ],
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        753.4053670650808,
+                        79.50683000802985
+                      ],
+                      "handle_in": [
+                        752.5751956774976,
+                        75.34787690204622
+                      ],
+                      "handle_out": [
+                        754.2967527040396,
+                        83.97245135709824
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        766.075696481305,
+                        102.23495817857048
+                      ],
+                      "handle_in": [
+                        762.8062488124464,
+                        99.06524930689284
+                      ],
+                      "handle_out": [
+                        770.6710032656468,
+                        106.6900790912393
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        796.9963889247798,
+                        121.76805046745238
+                      ],
+                      "handle_in": [
+                        790.9397675610674,
+                        119.69868234038108
+                      ],
+                      "handle_out": [
+                        802.634370950476,
+                        123.69438193252932
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        830.9403461102398,
+                        124.39728771100283
+                      ],
+                      "handle_in": [
+                        834.0333650860805,
+                        129.48951981986312
+                      ],
+                      "handle_out": [
+                        821.7422007026288,
+                        109.25380111992186
+                      ],
+                      "bone_weights": {},
+                      "width": 0.22
+                    }
+                  ]
+                },
+                {
+                  "id": "7587e989",
+                  "name": "BrushStroke",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 0,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 0.92,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "abr:Free_Wet_Ink_Photoshop_Brushes_2:5",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        999.1302542556784,
+                        62.45326691863034
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        983.7788654778786,
+                        99.61380355484118
+                      ],
+                      "handle_in": [
+                        984.6087304296703,
+                        92.62675844159416
+                      ],
+                      "handle_out": [
+                        982.7664118550548,
+                        108.1381533571404
+                      ],
+                      "bone_weights": {},
+                      "width": 0.9593833300103627
+                    },
+                    {
+                      "pos": [
+                        988.9226319255321,
+                        148.39630809145905
+                      ],
+                      "handle_in": [
+                        985.093745657288,
+                        140.71325974882973
+                      ],
+                      "handle_out": [
+                        992.1865443405259,
+                        154.94567913924558
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1021.2856598798228,
+                        174.87498771619352
+                      ],
+                      "handle_in": [
+                        1014.7666759161855,
+                        171.5507985735339
+                      ],
+                      "handle_out": [
+                        1033.798589909493,
+                        181.2556363540038
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1096.3856584807074,
+                        203.1943300078589
+                      ],
+                      "handle_in": [
+                        1083.5700836782346,
+                        197.4456660370879
+                      ],
+                      "handle_out": [
+                        1102.779607543653,
+                        206.0624545497255
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1130.6435472597254,
+                        223.9294980904904
+                      ],
+                      "handle_in": [
+                        1125.9170967917155,
+                        218.75558381011749
+                      ],
+                      "handle_out": [
+                        1134.108867303871,
+                        227.72288786233253
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1140.5688847660674,
+                        251.5604827852991
+                      ],
+                      "handle_in": [
+                        1141.7241297059632,
+                        246.55412102266956
+                      ],
+                      "handle_out": [
+                        1139.3379301931766,
+                        256.89493930826916
+                      ],
+                      "bone_weights": {},
+                      "width": 0.9593833300103629
+                    },
+                    {
+                      "pos": [
+                        1119.0317886211906,
+                        274.2501378416516
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    }
+                  ]
+                },
+                {
+                  "id": "e986d6bf",
+                  "name": "BrushStroke",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 282,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 0.92,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "abr:Free_Wet_Ink_Photoshop_Brushes_2:6",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        1119.0317886211906,
+                        274.2501378416516
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        1085.1279131136134,
+                        422.84625034064754
+                      ],
+                      "handle_in": [
+                        1089.4429427045961,
+                        396.5250086194345
+                      ],
+                      "handle_out": [
+                        1083.674115539332,
+                        431.7142677109903
+                      ],
+                      "bone_weights": {},
+                      "width": 0.9118684498790128
+                    },
+                    {
+                      "pos": [
+                        1086.2550852976096,
+                        474.18469514048144
+                      ],
+                      "handle_in": [
+                        1084.637873068015,
+                        465.3450184454808
+                      ],
+                      "handle_out": [
+                        1086.9609898561332,
+                        478.0431671212683
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1098.011593703618,
+                        493.2684058086716
+                      ],
+                      "handle_in": [
+                        1094.9599032856547,
+                        490.8040006339545
+                      ],
+                      "handle_out": [
+                        1105.4551555811925,
+                        499.27948488190987
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1144.8356928059568,
+                        521.4917061766757
+                      ],
+                      "handle_in": [
+                        1136.985931993483,
+                        516.0217024987105
+                      ],
+                      "handle_out": [
+                        1147.0399628969496,
+                        523.0277231067457
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1155.0110023676434,
+                        532.9877020372408
+                      ],
+                      "handle_in": [
+                        1153.8764908086955,
+                        530.5523297523281
+                      ],
+                      "handle_out": [
+                        1156.7876506441364,
+                        536.80150185134
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1161.0337705209795,
+                        556.2629248785909
+                      ],
+                      "handle_in": [
+                        1161.0705549443987,
+                        552.0557649069967
+                      ],
+                      "handle_out": [
+                        1160.971647593966,
+                        563.3681359313857
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        1154.4571863798633,
+                        596.3295255277079
+                      ],
+                      "handle_in": [
+                        1157.0633513569458,
+                        589.7192466020463
+                      ],
+                      "handle_out": [
+                        1153.4813842503288,
+                        598.8045508270268
+                      ],
+                      "bone_weights": {},
+                      "width": 0.9118684498790128
+                    },
+                    {
+                      "pos": [
+                        1141.8737873711752,
+                        604.8603214152316
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    }
+                  ]
+                },
+                {
+                  "id": "30494a38",
+                  "name": "BrushStroke",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 282,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 0.92,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "abr:Free_Wet_Ink_Photoshop_Brushes_2:0",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        998.9956780310575,
+                        403.7697314880027
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        947.493305852964,
+                        528.2506774937998
+                      ],
+                      "handle_in": [
+                        955.7055659872196,
+                        506.15223204162083
+                      ],
+                      "handle_out": [
+                        943.5566044091929,
+                        538.8439831970385
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        929.6695012650305,
+                        590.3201707856756
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    }
+                  ]
+                },
+                {
+                  "id": "df0107c3",
+                  "name": "BrushStroke",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 282,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 0.92,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "abr:Free_Wet_Ink_Photoshop_Brushes_2:6",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        951.6426618952587,
+                        257.1296526477656
+                      ],
+                      "handle_in": null,
+                      "handle_out": [
+                        951.6426618952587,
+                        257.1296526477656
+                      ],
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        918.780141737332,
+                        309.64977412413236
+                      ],
+                      "handle_in": [
+                        931.1929117998229,
+                        288.4670141980211
+                      ],
+                      "handle_out": [
+                        914.6425517165017,
+                        316.71069409950275
+                      ],
+                      "bone_weights": {},
+                      "width": 0.61
+                    },
+                    {
+                      "pos": [
+                        910.1014290979847,
+                        325.9109274653659
+                      ],
+                      "handle_in": [
+                        911.3979594771096,
+                        322.6433250055238
+                      ],
+                      "handle_out": [
+                        904.7027813720431,
+                        339.51696005290563
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        891.9529028002343,
+                        407.5637703411262
+                      ],
+                      "handle_in": [
+                        892.7702202835712,
+                        392.94865788266594
+                      ],
+                      "handle_out": [
+                        891.5779731010507,
+                        414.268190385111
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        903.4886421292713,
+                        444.15949938749213
+                      ],
+                      "handle_in": [
+                        902.131447449521,
+                        437.58319016371223
+                      ],
+                      "handle_out": [
+                        908.740697302117,
+                        469.60841942256275
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        929.6695012650305,
+                        590.3201707856756
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    }
+                  ]
+                },
+                {
+                  "id": "30a8d460",
+                  "name": "BrushStroke",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 282,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 0.92,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "abr:Free_Wet_Ink_Photoshop_Brushes_2:6",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        64.1502151278637,
+                        117.42101252758484
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        84.46686377393554,
+                        197.070253454989
+                      ],
+                      "handle_in": [
+                        80.14122302353576,
+                        183.35111187308257
+                      ],
+                      "handle_out": [
+                        88.34014289214113,
+                        209.35469122388903
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        110.92008385184775,
+                        265.7556727122553
+                      ],
+                      "handle_in": [
+                        105.34925297131653,
+                        254.14207956775326
+                      ],
+                      "handle_out": [
+                        115.06558982711879,
+                        274.39787004464125
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        139.75216021503692,
+                        312.32432479720035
+                      ],
+                      "handle_in": [
+                        133.9590807887768,
+                        304.6880282285784
+                      ],
+                      "handle_out": [
+                        142.62984434072183,
+                        316.1176181041992
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        160.0189660045475,
+                        330.47662640853196
+                      ],
+                      "handle_in": [
+                        155.6573824717236,
+                        328.566985309702
+                      ],
+                      "handle_out": [
+                        164.92248215653092,
+                        332.6235429818668
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        190.34457065298784,
+                        334.4753040307985
+                      ],
+                      "handle_in": [
+                        156.94159228390336,
+                        280.6487499249434
+                      ],
+                      "handle_out": [
+                        223.74754902207232,
+                        388.3018581366536
+                      ],
+                      "bone_weights": {},
+                      "width": 0.22
+                    },
+                    {
+                      "pos": [
+                        279.31531732270633,
+                        522.7143196437287
+                      ],
+                      "handle_in": [
+                        212.95893492841685,
+                        469.21038424659343
+                      ],
+                      "handle_out": [
+                        345.6716997169958,
+                        576.2182550408639
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        427.33165063259304,
+                        525.5607875919958
+                      ],
+                      "handle_in": [
+                        354.6401653799181,
+                        575.3565569009055
+                      ],
+                      "handle_out": [
+                        500.023135885268,
+                        475.765018283086
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        538.9277646536883,
+                        344.8722863976224
+                      ],
+                      "handle_in": [
+                        457.65355993193407,
+                        372.46864988234285
+                      ],
+                      "handle_out": [
+                        620.2019693754426,
+                        317.275922912902
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        717.5966674960011,
+                        427.0023465751371
+                      ],
+                      "handle_in": [
+                        658.693564687987,
+                        382.62329651430457
+                      ],
+                      "handle_out": [
+                        776.4997703040153,
+                        471.3813966359696
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        749.2959889680246,
+                        503.3688937577385
+                      ],
+                      "handle_in": [
+                        773.5027435466606,
+                        461.8139650644135
+                      ],
+                      "handle_out": [
+                        725.0892343893887,
+                        544.9238224510634
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        631.1439725723014,
+                        575.4128061941549
+                      ],
+                      "handle_in": [
+                        629.5827526388255,
+                        530.7593226788432
+                      ],
+                      "handle_out": [
+                        632.7051925057774,
+                        620.0662897094666
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        754.8717744447247,
+                        662.8456205981373
+                      ],
+                      "handle_in": [
+                        685.9975627409959,
+                        637.4392858844966
+                      ],
+                      "handle_out": [
+                        823.7459861484534,
+                        688.251955311778
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        877.1233000856183,
+                        666.149715885729
+                      ],
+                      "handle_in": [
+                        857.2987283600681,
+                        666.149715885729
+                      ],
+                      "handle_out": [
+                        896.9478718111685,
+                        666.149715885729
+                      ],
+                      "bone_weights": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "8f50af5c",
+                  "name": "PenPath",
+                  "closed": false,
+                  "liquid_op": "combine",
+                  "hidden_edges": [],
+                  "triangles": [],
+                  "rest_points": [],
+                  "start_frame": 0,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#1A1A2E",
+                    "stroke_width": 70.0,
+                    "stroke_enabled": true,
+                    "stroke_cap": "round",
+                    "stroke_join": "round",
+                    "stroke_dashed": false,
+                    "extra_strokes": [],
+                    "opacity": 1.0,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "glow_blur": 16.0,
+                    "glow_intensity": 1.0,
+                    "glow_spread": 0.0,
+                    "halo_only": false,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0,
+                    "drift_color": "#FF7043",
+                    "brush_preset": "abr:Free_Wet_Ink_Photoshop_Brushes_2:6",
+                    "gradient_enabled": false,
+                    "gradient_color2": "#1E88E5",
+                    "gradient_angle": 90.0,
+                    "gradient_type": "linear",
+                    "gradient_stops": [],
+                    "soft_edge": 0.0,
+                    "texture_path": "",
+                    "texture_repeat": "tile",
+                    "texture_scale": 1.0,
+                    "texture_rotation": 0.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        77.34694882557494,
+                        144.54858582065143
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        125.29328924496808,
+                        388.6390461375619
+                      ],
+                      "handle_in": [
+                        44.74343734038767,
+                        268.4244944314835
+                      ],
+                      "handle_out": [
+                        205.8431411495485,
+                        508.8535978436403
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        365.0249913419335,
+                        573.886270485217
+                      ],
+                      "handle_in": [
+                        316.2068992785515,
+                        653.2156700882128
+                      ],
+                      "handle_out": [
+                        413.84308340531555,
+                        494.5568708822211
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        299.6436180427611,
+                        105.31976184114806
+                      ],
+                      "handle_in": [
+                        148.30753264627674,
+                        218.8218258885114
+                      ],
+                      "handle_out": [
+                        450.97970343924544,
+                        -8.182302206215255
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        905.5110106150919,
+                        168.521756030348
+                      ],
+                      "handle_in": [
+                        813.9770879962505,
+                        54.40946583219244
+                      ],
+                      "handle_out": [
+                        997.0449332339333,
+                        282.63404622850356
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        626.5504845386231,
+                        512.8636554059893
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    }
+                  ]
+                }
+              ],
+              "point_tracks": {
+                "30a8d460:5:x": {
+                  "property_name": "30a8d460:5:x",
+                  "default_value": 190.34457065298784,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 190.34457065298784,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 205.40238609932038,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:5:y": {
+                  "property_name": "30a8d460:5:y",
+                  "default_value": 334.4753040307985,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 334.4753040307985,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 447.7994681076392,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:0:x": {
+                  "property_name": "30a8d460:0:x",
+                  "default_value": 64.1502151278637,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 64.1502151278637,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 60.38576126628038,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:0:y": {
+                  "property_name": "30a8d460:0:y",
+                  "default_value": 117.42101252758484,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 117.42101252758484,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 166.74946095751153,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:3:x": {
+                  "property_name": "30a8d460:3:x",
+                  "default_value": 139.75216021503692,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 139.75216021503692,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 135.9877063534536,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:3:y": {
+                  "property_name": "30a8d460:3:y",
+                  "default_value": 312.32432479720035,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 312.32432479720035,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 361.652773227127,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:3:hin_dx": {
+                  "property_name": "30a8d460:3:hin_dx",
+                  "default_value": -5.793079426260135,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": -5.793079426260135,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": -5.793079426260135,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:3:hin_dy": {
+                  "property_name": "30a8d460:3:hin_dy",
+                  "default_value": -7.636296568621958,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": -7.636296568621958,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": -7.636296568621901,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:3:hout_dx": {
+                  "property_name": "30a8d460:3:hout_dx",
+                  "default_value": 2.877684125684908,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 2.877684125684908,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 2.877684125684908,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:3:hout_dy": {
+                  "property_name": "30a8d460:3:hout_dy",
+                  "default_value": 3.793293306998862,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 3.793293306998862,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 3.793293306998862,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:2:x": {
+                  "property_name": "30a8d460:2:x",
+                  "default_value": 110.92008385184775,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 110.92008385184775,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 107.15562999026443,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:2:y": {
+                  "property_name": "30a8d460:2:y",
+                  "default_value": 265.7556727122553,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 265.7556727122553,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 315.08412114218197,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:2:hin_dx": {
+                  "property_name": "30a8d460:2:hin_dx",
+                  "default_value": -5.5708308805312186,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": -5.5708308805312186,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": -5.5708308805312186,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:2:hin_dy": {
+                  "property_name": "30a8d460:2:hin_dy",
+                  "default_value": -11.613593144502062,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": -11.613593144502062,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": -11.613593144502033,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:2:hout_dx": {
+                  "property_name": "30a8d460:2:hout_dx",
+                  "default_value": 4.1455059752710355,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 4.1455059752710355,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 4.1455059752710355,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:2:hout_dy": {
+                  "property_name": "30a8d460:2:hout_dy",
+                  "default_value": 8.642197332385933,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 8.642197332385933,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 8.64219733238599,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:1:x": {
+                  "property_name": "30a8d460:1:x",
+                  "default_value": 84.46686377393554,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 84.46686377393554,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 80.70240991235222,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:1:y": {
+                  "property_name": "30a8d460:1:y",
+                  "default_value": 197.070253454989,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 197.070253454989,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 246.39870188491568,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:1:hin_dx": {
+                  "property_name": "30a8d460:1:hin_dx",
+                  "default_value": -4.325640750399785,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": -4.325640750399785,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": -4.325640750399785,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:1:hin_dy": {
+                  "property_name": "30a8d460:1:hin_dy",
+                  "default_value": -13.719141581906428,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": -13.719141581906428,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": -13.719141581906428,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:1:hout_dx": {
+                  "property_name": "30a8d460:1:hout_dx",
+                  "default_value": 3.8732791182055877,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 3.8732791182055877,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 3.8732791182055877,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:1:hout_dy": {
+                  "property_name": "30a8d460:1:hout_dy",
+                  "default_value": 12.284437768900034,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 12.284437768900034,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 12.284437768900034,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:4:x": {
+                  "property_name": "30a8d460:4:x",
+                  "default_value": 160.0189660045475,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 160.0189660045475,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 156.2545121429642,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:4:y": {
+                  "property_name": "30a8d460:4:y",
+                  "default_value": 330.47662640853196,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 330.47662640853196,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 379.8050748384586,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:4:hin_dx": {
+                  "property_name": "30a8d460:4:hin_dx",
+                  "default_value": -4.361583532823914,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": -4.361583532823914,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": -4.361583532823914,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:4:hin_dy": {
+                  "property_name": "30a8d460:4:hin_dy",
+                  "default_value": -1.9096410988299795,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": -1.9096410988299795,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": -1.9096410988299795,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:4:hout_dx": {
+                  "property_name": "30a8d460:4:hout_dx",
+                  "default_value": 4.9035161519834105,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 4.9035161519834105,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 4.9035161519834105,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30a8d460:4:hout_dy": {
+                  "property_name": "30a8d460:4:hout_dy",
+                  "default_value": 2.146916573334863,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 2.146916573334863,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 282,
+                      "value": 2.14691657333492,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30494a38:1:x": {
+                  "property_name": "30494a38:1:x",
+                  "default_value": 947.493305852964,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 947.493305852964,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 353,
+                      "value": 947.493305852964,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 355,
+                      "value": 949.1453534967595,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 373,
+                      "value": 949.1453534967595,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "30494a38:1:y": {
+                  "property_name": "30494a38:1:y",
+                  "default_value": 528.2506774937998,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 528.2506774937998,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 353,
+                      "value": 524.946582206208,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 355,
+                      "value": 510.07815341204525,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 373,
+                      "value": 508.4261057682493,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "df0107c3:1:x": {
+                  "property_name": "df0107c3:1:x",
+                  "default_value": 918.780141737332,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 918.780141737332,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 373,
+                      "value": 912.1719511621484,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                },
+                "df0107c3:1:y": {
+                  "property_name": "df0107c3:1:y",
+                  "default_value": 309.64977412413236,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": [
+                    {
+                      "frame": 0,
+                      "value": 309.64977412413236,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    },
+                    {
+                      "frame": 373,
+                      "value": 294.7813453299696,
+                      "interpolation": "smooth",
+                      "bezier_handles": [
+                        0.42,
+                        0.0,
+                        0.58,
+                        1.0
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "bones": [
+            {
+              "id": "c11af153",
+              "name": "Bone 1",
+              "parent_id": null,
+              "position": [
+                705.3034335136628,
+                364.3663812815215
+              ],
+              "angle": 86.18592516570975,
+              "length": 35.99999999999998,
+              "strength": 27.0,
+              "min_angle": null,
+              "max_angle": null,
+              "color": "#F472B6",
+              "dynamics_enabled": false,
+              "dyn_angle_enabled": true,
+              "dyn_pos_enabled": false,
+              "dyn_scale_enabled": false,
+              "torque_force": 2.0,
+              "spring_force": 2.0,
+              "damping_force": 1.0,
+              "weight": 1.0,
+              "pos_torque_force": 2.0,
+              "pos_spring_force": 2.0,
+              "pos_damping_force": 1.0,
+              "pos_weight": 1.0,
+              "scale_torque_force": 2.0,
+              "scale_spring_force": 2.0,
+              "scale_damping_force": 1.0,
+              "scale_weight": 1.0,
+              "gravity": 1.0,
+              "wind_strength": 0.0,
+              "wind_direction": 0.0,
+              "angle_control_bone_id": null,
+              "angle_control_scale": 1.0,
+              "angle_control_delay": 0.0,
+              "offset_x": 0.0,
+              "offset_y": 0.0,
+              "squash_stretch": false,
+              "ignored_by_ik": false,
+              "arc_ik": false,
+              "max_ik_stretch": 1.0,
+              "ik_bend_dir": 0,
+              "shy": false,
+              "is_pin": false,
+              "independent_angle": false,
+              "target_bone_id": null,
+              "vitruvian_group": ""
+            },
+            {
+              "id": "ecda9c55",
+              "name": "Bone 2",
+              "parent_id": "c11af153",
+              "position": [
+                0.0,
+                0.0
+              ],
+              "angle": -4.347541589451907,
+              "length": 36.000000000000036,
+              "strength": 27.0,
+              "min_angle": null,
+              "max_angle": null,
+              "color": "#F472B6",
+              "dynamics_enabled": true,
+              "dyn_angle_enabled": true,
+              "dyn_pos_enabled": false,
+              "dyn_scale_enabled": false,
+              "torque_force": 2.0,
+              "spring_force": 2.0,
+              "damping_force": 1.0,
+              "weight": 1.0,
+              "pos_torque_force": 2.0,
+              "pos_spring_force": 2.0,
+              "pos_damping_force": 1.0,
+              "pos_weight": 1.0,
+              "scale_torque_force": 2.0,
+              "scale_spring_force": 2.0,
+              "scale_damping_force": 1.0,
+              "scale_weight": 1.0,
+              "gravity": 1.0,
+              "wind_strength": 0.0,
+              "wind_direction": 0.0,
+              "angle_control_bone_id": null,
+              "angle_control_scale": 1.0,
+              "angle_control_delay": 0.0,
+              "offset_x": 0.0,
+              "offset_y": 0.0,
+              "squash_stretch": false,
+              "ignored_by_ik": false,
+              "arc_ik": false,
+              "max_ik_stretch": 1.0,
+              "ik_bend_dir": 0,
+              "shy": false,
+              "is_pin": false,
+              "independent_angle": false,
+              "target_bone_id": null,
+              "vitruvian_group": ""
+            },
+            {
+              "id": "01741d5c",
+              "name": "Bone 3",
+              "parent_id": "ecda9c55",
+              "position": [
+                0.0,
+                0.0
+              ],
+              "angle": 0.4716026515277463,
+              "length": 36.00000000000001,
+              "strength": 27.0,
+              "min_angle": null,
+              "max_angle": null,
+              "color": "#F472B6",
+              "dynamics_enabled": true,
+              "dyn_angle_enabled": true,
+              "dyn_pos_enabled": false,
+              "dyn_scale_enabled": false,
+              "torque_force": 2.0,
+              "spring_force": 2.0,
+              "damping_force": 1.0,
+              "weight": 1.0,
+              "pos_torque_force": 2.0,
+              "pos_spring_force": 2.0,
+              "pos_damping_force": 1.0,
+              "pos_weight": 1.0,
+              "scale_torque_force": 2.0,
+              "scale_spring_force": 2.0,
+              "scale_damping_force": 1.0,
+              "scale_weight": 1.0,
+              "gravity": 1.0,
+              "wind_strength": 0.0,
+              "wind_direction": 0.0,
+              "angle_control_bone_id": null,
+              "angle_control_scale": 1.0,
+              "angle_control_delay": 0.0,
+              "offset_x": 0.0,
+              "offset_y": 0.0,
+              "squash_stretch": false,
+              "ignored_by_ik": false,
+              "arc_ik": false,
+              "max_ik_stretch": 1.0,
+              "ik_bend_dir": 0,
+              "shy": false,
+              "is_pin": false,
+              "independent_angle": false,
+              "target_bone_id": null,
+              "vitruvian_group": ""
+            },
+            {
+              "id": "38295816",
+              "name": "Bone 4",
+              "parent_id": "01741d5c",
+              "position": [
+                0.0,
+                0.0
+              ],
+              "angle": 4.558784744443869,
+              "length": 36.0,
+              "strength": 27.0,
+              "min_angle": null,
+              "max_angle": null,
+              "color": "#F472B6",
+              "dynamics_enabled": true,
+              "dyn_angle_enabled": true,
+              "dyn_pos_enabled": false,
+              "dyn_scale_enabled": false,
+              "torque_force": 2.0,
+              "spring_force": 2.0,
+              "damping_force": 1.0,
+              "weight": 1.0,
+              "pos_torque_force": 2.0,
+              "pos_spring_force": 2.0,
+              "pos_damping_force": 1.0,
+              "pos_weight": 1.0,
+              "scale_torque_force": 2.0,
+              "scale_spring_force": 2.0,
+              "scale_damping_force": 1.0,
+              "scale_weight": 1.0,
+              "gravity": 1.0,
+              "wind_strength": 0.0,
+              "wind_direction": 0.0,
+              "angle_control_bone_id": null,
+              "angle_control_scale": 1.0,
+              "angle_control_delay": 0.0,
+              "offset_x": 0.0,
+              "offset_y": 0.0,
+              "squash_stretch": false,
+              "ignored_by_ik": false,
+              "arc_ik": false,
+              "max_ik_stretch": 1.0,
+              "ik_bend_dir": 0,
+              "shy": false,
+              "is_pin": false,
+              "independent_angle": false,
+              "target_bone_id": null,
+              "vitruvian_group": ""
+            },
+            {
+              "id": "d89c9254",
+              "name": "Bone 5",
+              "parent_id": "38295816",
+              "position": [
+                0.0,
+                0.0
+              ],
+              "angle": 2.592316176892325,
+              "length": 35.99999999999995,
+              "strength": 27.0,
+              "min_angle": null,
+              "max_angle": null,
+              "color": "#F472B6",
+              "dynamics_enabled": true,
+              "dyn_angle_enabled": true,
+              "dyn_pos_enabled": false,
+              "dyn_scale_enabled": false,
+              "torque_force": 2.0,
+              "spring_force": 2.0,
+              "damping_force": 1.0,
+              "weight": 1.0,
+              "pos_torque_force": 2.0,
+              "pos_spring_force": 2.0,
+              "pos_damping_force": 1.0,
+              "pos_weight": 1.0,
+              "scale_torque_force": 2.0,
+              "scale_spring_force": 2.0,
+              "scale_damping_force": 1.0,
+              "scale_weight": 1.0,
+              "gravity": 1.0,
+              "wind_strength": 0.0,
+              "wind_direction": 0.0,
+              "angle_control_bone_id": null,
+              "angle_control_scale": 1.0,
+              "angle_control_delay": 0.0,
+              "offset_x": 0.0,
+              "offset_y": 0.0,
+              "squash_stretch": false,
+              "ignored_by_ik": false,
+              "arc_ik": false,
+              "max_ik_stretch": 1.0,
+              "ik_bend_dir": 0,
+              "shy": false,
+              "is_pin": false,
+              "independent_angle": false,
+              "target_bone_id": null,
+              "vitruvian_group": ""
+            },
+            {
+              "id": "38dff6c2",
+              "name": "Bone 6",
+              "parent_id": "d89c9254",
+              "position": [
+                0.0,
+                0.0
+              ],
+              "angle": -2.048081649789083,
+              "length": 36.00000000000002,
+              "strength": 27.0,
+              "min_angle": null,
+              "max_angle": null,
+              "color": "#F472B6",
+              "dynamics_enabled": true,
+              "dyn_angle_enabled": true,
+              "dyn_pos_enabled": false,
+              "dyn_scale_enabled": false,
+              "torque_force": 2.0,
+              "spring_force": 2.0,
+              "damping_force": 1.0,
+              "weight": 1.0,
+              "pos_torque_force": 2.0,
+              "pos_spring_force": 2.0,
+              "pos_damping_force": 1.0,
+              "pos_weight": 1.0,
+              "scale_torque_force": 2.0,
+              "scale_spring_force": 2.0,
+              "scale_damping_force": 1.0,
+              "scale_weight": 1.0,
+              "gravity": 1.0,
+              "wind_strength": 0.0,
+              "wind_direction": 0.0,
+              "angle_control_bone_id": null,
+              "angle_control_scale": 1.0,
+              "angle_control_delay": 0.0,
+              "offset_x": 0.0,
+              "offset_y": 0.0,
+              "squash_stretch": false,
+              "ignored_by_ik": false,
+              "arc_ik": false,
+              "max_ik_stretch": 1.0,
+              "ik_bend_dir": 0,
+              "shy": false,
+              "is_pin": false,
+              "independent_angle": false,
+              "target_bone_id": null,
+              "vitruvian_group": ""
+            },
+            {
+              "id": "5d7130e4",
+              "name": "Bone 7",
+              "parent_id": "38dff6c2",
+              "position": [
+                0.0,
+                0.0
+              ],
+              "angle": -5.266595759232217,
+              "length": 36.00000000000006,
+              "strength": 27.0,
+              "min_angle": null,
+              "max_angle": null,
+              "color": "#F472B6",
+              "dynamics_enabled": true,
+              "dyn_angle_enabled": true,
+              "dyn_pos_enabled": false,
+              "dyn_scale_enabled": false,
+              "torque_force": 2.0,
+              "spring_force": 2.0,
+              "damping_force": 1.0,
+              "weight": 1.0,
+              "pos_torque_force": 2.0,
+              "pos_spring_force": 2.0,
+              "pos_damping_force": 1.0,
+              "pos_weight": 1.0,
+              "scale_torque_force": 2.0,
+              "scale_spring_force": 2.0,
+              "scale_damping_force": 1.0,
+              "scale_weight": 1.0,
+              "gravity": 1.0,
+              "wind_strength": 0.0,
+              "wind_direction": 0.0,
+              "angle_control_bone_id": null,
+              "angle_control_scale": 1.0,
+              "angle_control_delay": 0.0,
+              "offset_x": 0.0,
+              "offset_y": 0.0,
+              "squash_stretch": false,
+              "ignored_by_ik": false,
+              "arc_ik": false,
+              "max_ik_stretch": 1.0,
+              "ik_bend_dir": 0,
+              "shy": false,
+              "is_pin": false,
+              "independent_angle": false,
+              "target_bone_id": null,
+              "vitruvian_group": ""
+            }
+          ],
+          "bone_tracks": {}
+        }
+      ],
+      "wind_angle": -180.0,
+      "wind_strength": 0.5,
+      "wind_radius": 280.0,
+      "global_wind": false,
+      "turbulence": 35.0,
+      "frequency": 18.0,
+      "stream_count": 8,
+      "wind_random": 0.0,
+      "wind_curve": 35.0,
+      "wind_pattern": "wave_curve",
+      "show_wind_fx": true,
+      "wind_color": "#7DD3FC"
+    }
+  ]
+}

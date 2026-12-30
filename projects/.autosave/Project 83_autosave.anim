@@ -1,0 +1,2873 @@
+{
+  "version": "1.0",
+  "id": "70737936",
+  "name": "Project 83",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 1440,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "noise_amp": {
+      "property_name": "noise_amp",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "layer_order_track": {
+    "property_name": "layer_order",
+    "default_value": "",
+    "loop_mode": "none",
+    "interval": 1,
+    "keyframes": []
+  },
+  "markers": {},
+  "subtitles": [],
+  "subtitle_speakers": {},
+  "subtitle_switches": {},
+  "subtitle_voices": {},
+  "beat_frames": [],
+  "dof_enabled": false,
+  "dof_focus_z": 0.0,
+  "dof_range": 250.0,
+  "video_volume": 1.0,
+  "voice_volume": 1.0,
+  "bg_volume": 1.0,
+  "sfx_volume": 1.0,
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "f5786ad9",
+      "name": "Vector Layer",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "clip_start_frame": 0,
+      "clip_end_frame": 0,
+      "chroma_key_enabled": false,
+      "chroma_key_color": "#00B140",
+      "chroma_key_tolerance": 0.28,
+      "chroma_key_softness": 0.12,
+      "face_smooth": 0.0,
+      "face_brighten": 0.0,
+      "color_lut": "none",
+      "color_exposure": 0.0,
+      "color_contrast": 0.0,
+      "color_saturation": 0.0,
+      "color_temperature": 0.0,
+      "color_highlights": 0.0,
+      "color_shadows": 0.0,
+      "color_brilliance": 0.0,
+      "color_sharpen": 0.0,
+      "color_clarity": 0.0,
+      "color_whites": 0.0,
+      "color_blacks": 0.0,
+      "color_hue": 0.0,
+      "color_fade": 0.0,
+      "color_vignette": 0.0,
+      "color_grain": 0.0,
+      "displacement_strength": 0.0,
+      "repeat_mode": "none",
+      "repeat_count": 8,
+      "repeat_radius": 0.0,
+      "repeat_cols": 3,
+      "repeat_rows": 3,
+      "repeat_spacing_x": 160.0,
+      "repeat_spacing_y": 160.0,
+      "repeat_mirror_axis": "x",
+      "label_color": "",
+      "solo": false,
+      "tags": [],
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "extrude_3d_depth": 0.0,
+      "face_camera": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "shadow_offset": 14.0,
+      "shadow_blur": 12.0,
+      "shadow_color": "#000000",
+      "shadow_direction": -45.0,
+      "shadow_opacity": 0.45,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "shading_offset": 18.0,
+      "shading_blur": 10.0,
+      "shading_color": "#000000",
+      "shading_direction": 315.0,
+      "shading_inverted": false,
+      "shading_contraction": 0.0,
+      "outline_enabled": false,
+      "outline_width": 5.0,
+      "outline_color": "#FFFFFF",
+      "outline_opacity": 1.0,
+      "fill_overlay_enabled": false,
+      "fill_overlay_color": "#38BDF8",
+      "fill_overlay_opacity": 0.7,
+      "fill_overlay_mode": "normal",
+      "gradient_overlay_enabled": false,
+      "gradient_overlay_start": "#38BDF8",
+      "gradient_overlay_end": "#8B5CF6",
+      "gradient_overlay_angle": 90.0,
+      "gradient_overlay_opacity": 0.65,
+      "outer_glow_enabled": false,
+      "outer_glow_color": "#38BDF8",
+      "outer_glow_radius": 18.0,
+      "outer_glow_intensity": 0.85,
+      "rim_light_enabled": false,
+      "rim_light_color": "#FFF3B0",
+      "rim_light_angle": 135.0,
+      "rim_light_width": 10.0,
+      "rim_light_blur": 8.0,
+      "rim_light_intensity": 0.85,
+      "inner_glow_enabled": false,
+      "inner_glow_color": "#FFFFFF",
+      "inner_glow_radius": 12.0,
+      "inner_glow_intensity": 0.65,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "clip_children": false,
+      "matte_layer_id": null,
+      "matte_mode": "none",
+      "mask_strokes": [],
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "motion_timing": {},
+      "children": [],
+      "backdrop_blur": 0.0,
+      "paths": [],
+      "point_tracks": {}
+    },
+    {
+      "id": "e58ed993",
+      "name": "Mesh Group (Code_Generated_Image)",
+      "layer_type": "group",
+      "visible": true,
+      "locked": false,
+      "clip_start_frame": 0,
+      "clip_end_frame": 0,
+      "chroma_key_enabled": false,
+      "chroma_key_color": "#00B140",
+      "chroma_key_tolerance": 0.28,
+      "chroma_key_softness": 0.12,
+      "face_smooth": 0.0,
+      "face_brighten": 0.0,
+      "color_lut": "none",
+      "color_exposure": 0.0,
+      "color_contrast": 0.0,
+      "color_saturation": 0.0,
+      "color_temperature": 0.0,
+      "color_highlights": 0.0,
+      "color_shadows": 0.0,
+      "color_brilliance": 0.0,
+      "color_sharpen": 0.0,
+      "color_clarity": 0.0,
+      "color_whites": 0.0,
+      "color_blacks": 0.0,
+      "color_hue": 0.0,
+      "color_fade": 0.0,
+      "color_vignette": 0.0,
+      "color_grain": 0.0,
+      "displacement_strength": 0.0,
+      "repeat_mode": "none",
+      "repeat_count": 8,
+      "repeat_radius": 0.0,
+      "repeat_cols": 3,
+      "repeat_rows": 3,
+      "repeat_spacing_x": 160.0,
+      "repeat_spacing_y": 160.0,
+      "repeat_mirror_axis": "x",
+      "label_color": "",
+      "solo": false,
+      "tags": [],
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "extrude_3d_depth": 0.0,
+      "face_camera": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "shadow_offset": 14.0,
+      "shadow_blur": 12.0,
+      "shadow_color": "#000000",
+      "shadow_direction": -45.0,
+      "shadow_opacity": 0.45,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "shading_offset": 18.0,
+      "shading_blur": 10.0,
+      "shading_color": "#000000",
+      "shading_direction": 315.0,
+      "shading_inverted": false,
+      "shading_contraction": 0.0,
+      "outline_enabled": false,
+      "outline_width": 5.0,
+      "outline_color": "#FFFFFF",
+      "outline_opacity": 1.0,
+      "fill_overlay_enabled": false,
+      "fill_overlay_color": "#38BDF8",
+      "fill_overlay_opacity": 0.7,
+      "fill_overlay_mode": "normal",
+      "gradient_overlay_enabled": false,
+      "gradient_overlay_start": "#38BDF8",
+      "gradient_overlay_end": "#8B5CF6",
+      "gradient_overlay_angle": 90.0,
+      "gradient_overlay_opacity": 0.65,
+      "outer_glow_enabled": false,
+      "outer_glow_color": "#38BDF8",
+      "outer_glow_radius": 18.0,
+      "outer_glow_intensity": 0.85,
+      "rim_light_enabled": false,
+      "rim_light_color": "#FFF3B0",
+      "rim_light_angle": 135.0,
+      "rim_light_width": 10.0,
+      "rim_light_blur": 8.0,
+      "rim_light_intensity": 0.85,
+      "inner_glow_enabled": false,
+      "inner_glow_color": "#FFFFFF",
+      "inner_glow_radius": 12.0,
+      "inner_glow_intensity": 0.65,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "clip_children": false,
+      "matte_layer_id": null,
+      "matte_mode": "none",
+      "mask_strokes": [],
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 268.6181661644425,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 150.83943176926394,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "motion_timing": {},
+      "children": [
+        {
+          "id": "782d0b4d",
+          "name": "Code_Generated_Image",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "clip_start_frame": 0,
+          "clip_end_frame": 0,
+          "chroma_key_enabled": false,
+          "chroma_key_color": "#00B140",
+          "chroma_key_tolerance": 0.28,
+          "chroma_key_softness": 0.12,
+          "face_smooth": 0.0,
+          "face_brighten": 0.0,
+          "color_lut": "none",
+          "color_exposure": 0.0,
+          "color_contrast": 0.0,
+          "color_saturation": 0.0,
+          "color_temperature": 0.0,
+          "color_highlights": 0.0,
+          "color_shadows": 0.0,
+          "color_brilliance": 0.0,
+          "color_sharpen": 0.0,
+          "color_clarity": 0.0,
+          "color_whites": 0.0,
+          "color_blacks": 0.0,
+          "color_hue": 0.0,
+          "color_fade": 0.0,
+          "color_vignette": 0.0,
+          "color_grain": 0.0,
+          "displacement_strength": 0.0,
+          "repeat_mode": "none",
+          "repeat_count": 8,
+          "repeat_radius": 0.0,
+          "repeat_cols": 3,
+          "repeat_rows": 3,
+          "repeat_spacing_x": 160.0,
+          "repeat_spacing_y": 160.0,
+          "repeat_mirror_axis": "x",
+          "label_color": "",
+          "solo": false,
+          "tags": [],
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": null,
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": "790fcafd",
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "extrude_3d_depth": 0.0,
+          "face_camera": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "shadow_offset": 14.0,
+          "shadow_blur": 12.0,
+          "shadow_color": "#000000",
+          "shadow_direction": -45.0,
+          "shadow_opacity": 0.45,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "shading_offset": 18.0,
+          "shading_blur": 10.0,
+          "shading_color": "#000000",
+          "shading_direction": 315.0,
+          "shading_inverted": false,
+          "shading_contraction": 0.0,
+          "outline_enabled": false,
+          "outline_width": 5.0,
+          "outline_color": "#FFFFFF",
+          "outline_opacity": 1.0,
+          "fill_overlay_enabled": false,
+          "fill_overlay_color": "#38BDF8",
+          "fill_overlay_opacity": 0.7,
+          "fill_overlay_mode": "normal",
+          "gradient_overlay_enabled": false,
+          "gradient_overlay_start": "#38BDF8",
+          "gradient_overlay_end": "#8B5CF6",
+          "gradient_overlay_angle": 90.0,
+          "gradient_overlay_opacity": 0.65,
+          "outer_glow_enabled": false,
+          "outer_glow_color": "#38BDF8",
+          "outer_glow_radius": 18.0,
+          "outer_glow_intensity": 0.85,
+          "rim_light_enabled": false,
+          "rim_light_color": "#FFF3B0",
+          "rim_light_angle": 135.0,
+          "rim_light_width": 10.0,
+          "rim_light_blur": 8.0,
+          "rim_light_intensity": 0.85,
+          "inner_glow_enabled": false,
+          "inner_glow_color": "#FFFFFF",
+          "inner_glow_radius": 12.0,
+          "inner_glow_intensity": 0.65,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "clip_children": false,
+          "matte_layer_id": null,
+          "matte_mode": "none",
+          "mask_strokes": [],
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "puppet:60619d21:x": {
+              "property_name": "puppet:60619d21:x",
+              "default_value": 236.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 236.0,
+                  "interpolation": "smooth",
+                  "bezier_handles": [
+                    0.42,
+                    0.0,
+                    0.58,
+                    1.0
+                  ]
+                },
+                {
+                  "frame": 6,
+                  "value": 239.1,
+                  "interpolation": "smooth",
+                  "bezier_handles": [
+                    0.42,
+                    0.0,
+                    0.58,
+                    1.0
+                  ]
+                },
+                {
+                  "frame": 10,
+                  "value": 236.0,
+                  "interpolation": "smooth",
+                  "bezier_handles": [
+                    0.42,
+                    0.0,
+                    0.58,
+                    1.0
+                  ]
+                },
+                {
+                  "frame": 16,
+                  "value": 246.3,
+                  "interpolation": "cycle",
+                  "bezier_handles": [
+                    0.42,
+                    0.0,
+                    0.58,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            "puppet:60619d21:y": {
+              "property_name": "puppet:60619d21:y",
+              "default_value": 114.4,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "value": 114.4,
+                  "interpolation": "smooth",
+                  "bezier_handles": [
+                    0.42,
+                    0.0,
+                    0.58,
+                    1.0
+                  ]
+                },
+                {
+                  "frame": 6,
+                  "value": 147.3,
+                  "interpolation": "smooth",
+                  "bezier_handles": [
+                    0.42,
+                    0.0,
+                    0.58,
+                    1.0
+                  ]
+                },
+                {
+                  "frame": 10,
+                  "value": 110.3,
+                  "interpolation": "smooth",
+                  "bezier_handles": [
+                    0.42,
+                    0.0,
+                    0.58,
+                    1.0
+                  ]
+                },
+                {
+                  "frame": 16,
+                  "value": 154.5,
+                  "interpolation": "cycle",
+                  "bezier_handles": [
+                    0.42,
+                    0.0,
+                    0.58,
+                    1.0
+                  ]
+                }
+              ]
+            }
+          },
+          "motion_handles": {},
+          "motion_timing": {},
+          "children": [],
+          "puppet_mesh": {
+            "enabled": true,
+            "mode": "normal",
+            "density": "normal",
+            "expansion": 4.0,
+            "show_mesh": true,
+            "rest_points": [
+              [
+                350.98571428571427,
+                53.042857142857144
+              ],
+              [
+                316.752380952381,
+                46.27142857142857
+              ],
+              [
+                282.5190476190476,
+                39.5
+              ],
+              [
+                248.28571428571428,
+                32.72857142857143
+              ],
+              [
+                224.5857142857143,
+                42.32142857142857
+              ],
+              [
+                200.88571428571427,
+                51.91428571428571
+              ],
+              [
+                174.92857142857142,
+                49.65714285714286
+              ],
+              [
+                150.1,
+                79.0
+              ],
+              [
+                126.96428571428571,
+                89.15714285714286
+              ],
+              [
+                103.82857142857142,
+                99.31428571428572
+              ],
+              [
+                86.9,
+                117.93571428571428
+              ],
+              [
+                69.97142857142858,
+                136.55714285714285
+              ],
+              [
+                63.2,
+                126.4
+              ],
+              [
+                51.91428571428571,
+                132.04285714285714
+              ],
+              [
+                60.19047619047619,
+                174.92857142857142
+              ],
+              [
+                68.46666666666667,
+                217.81428571428572
+              ],
+              [
+                76.74285714285715,
+                260.7
+              ],
+              [
+                102.7,
+                297.37857142857143
+              ],
+              [
+                128.65714285714284,
+                334.0571428571429
+              ],
+              [
+                136.55714285714285,
+                331.8
+              ],
+              [
+                138.25,
+                307.5357142857143
+              ],
+              [
+                139.94285714285715,
+                283.27142857142854
+              ],
+              [
+                158.0,
+                305.84285714285716
+              ],
+              [
+                183.95714285714286,
+                283.27142857142854
+              ],
+              [
+                174.92857142857142,
+                250.54285714285714
+              ],
+              [
+                165.9,
+                217.81428571428572
+              ],
+              [
+                172.67142857142858,
+                208.78571428571428
+              ],
+              [
+                203.70714285714286,
+                212.7357142857143
+              ],
+              [
+                234.74285714285713,
+                216.68571428571428
+              ],
+              [
+                249.4142857142857,
+                207.65714285714284
+              ],
+              [
+                278.1928571428571,
+                207.65714285714284
+              ],
+              [
+                306.9714285714286,
+                207.65714285714284
+              ],
+              [
+                320.51428571428573,
+                222.32857142857142
+              ],
+              [
+                326.5333333333333,
+                256.56190476190477
+              ],
+              [
+                332.552380952381,
+                290.7952380952381
+              ],
+              [
+                338.57142857142856,
+                325.0285714285714
+              ],
+              [
+                361.1428571428571,
+                307.5357142857143
+              ],
+              [
+                383.7142857142857,
+                290.04285714285714
+              ],
+              [
+                405.15714285714284,
+                251.67142857142858
+              ],
+              [
+                426.6,
+                213.3
+              ],
+              [
+                427.7285714285714,
+                182.82857142857142
+              ],
+              [
+                399.51428571428573,
+                163.64285714285714
+              ],
+              [
+                371.3,
+                144.45714285714286
+              ],
+              [
+                380.3285714285714,
+                103.82857142857142
+              ],
+              [
+                365.65714285714284,
+                78.43571428571428
+              ],
+              [
+                205.6564935064935,
+                66.20952380952382
+              ],
+              [
+                239.82142857142856,
+                66.20952380952382
+              ],
+              [
+                273.9863636363636,
+                66.20952380952382
+              ],
+              [
+                308.15129870129863,
+                66.20952380952382
+              ],
+              [
+                342.3162337662338,
+                66.20952380952382
+              ],
+              [
+                154.4090909090909,
+                99.6904761904762
+              ],
+              [
+                188.57402597402597,
+                99.6904761904762
+              ],
+              [
+                222.73896103896104,
+                99.6904761904762
+              ],
+              [
+                256.9038961038961,
+                99.6904761904762
+              ],
+              [
+                291.06883116883114,
+                99.6904761904762
+              ],
+              [
+                325.23376623376623,
+                99.6904761904762
+              ],
+              [
+                359.39870129870127,
+                99.6904761904762
+              ],
+              [
+                103.16168831168832,
+                133.17142857142858
+              ],
+              [
+                137.3266233766234,
+                133.17142857142858
+              ],
+              [
+                171.49155844155842,
+                133.17142857142858
+              ],
+              [
+                205.6564935064935,
+                133.17142857142858
+              ],
+              [
+                239.82142857142856,
+                133.17142857142858
+              ],
+              [
+                273.9863636363636,
+                133.17142857142858
+              ],
+              [
+                308.15129870129863,
+                133.17142857142858
+              ],
+              [
+                342.3162337662338,
+                133.17142857142858
+              ],
+              [
+                86.07922077922079,
+                166.65238095238098
+              ],
+              [
+                120.24415584415584,
+                166.65238095238098
+              ],
+              [
+                154.4090909090909,
+                166.65238095238098
+              ],
+              [
+                188.57402597402597,
+                166.65238095238098
+              ],
+              [
+                222.73896103896104,
+                166.65238095238098
+              ],
+              [
+                256.9038961038961,
+                166.65238095238098
+              ],
+              [
+                291.06883116883114,
+                166.65238095238098
+              ],
+              [
+                325.23376623376623,
+                166.65238095238098
+              ],
+              [
+                359.39870129870127,
+                166.65238095238098
+              ],
+              [
+                103.16168831168832,
+                200.13333333333335
+              ],
+              [
+                137.3266233766234,
+                200.13333333333335
+              ],
+              [
+                342.3162337662338,
+                200.13333333333335
+              ],
+              [
+                376.4811688311688,
+                200.13333333333335
+              ],
+              [
+                410.6461038961039,
+                200.13333333333335
+              ],
+              [
+                86.07922077922079,
+                233.6142857142857
+              ],
+              [
+                120.24415584415584,
+                233.6142857142857
+              ],
+              [
+                154.4090909090909,
+                233.6142857142857
+              ],
+              [
+                359.39870129870127,
+                233.6142857142857
+              ],
+              [
+                393.56363636363636,
+                233.6142857142857
+              ],
+              [
+                103.16168831168832,
+                267.09523809523813
+              ],
+              [
+                137.3266233766234,
+                267.09523809523813
+              ],
+              [
+                376.4811688311688,
+                267.09523809523813
+              ]
+            ],
+            "triangles": [
+              [
+                85,
+                84,
+                80
+              ],
+              [
+                20,
+                19,
+                18
+              ],
+              [
+                17,
+                20,
+                18
+              ],
+              [
+                84,
+                17,
+                16
+              ],
+              [
+                39,
+                78,
+                40
+              ],
+              [
+                76,
+                82,
+                32
+              ],
+              [
+                71,
+                30,
+                70
+              ],
+              [
+                6,
+                51,
+                7
+              ],
+              [
+                49,
+                1,
+                0
+              ],
+              [
+                44,
+                49,
+                0
+              ],
+              [
+                15,
+                79,
+                16
+              ],
+              [
+                84,
+                79,
+                80
+              ],
+              [
+                79,
+                84,
+                16
+              ],
+              [
+                74,
+                15,
+                14
+              ],
+              [
+                79,
+                74,
+                80
+              ],
+              [
+                74,
+                79,
+                15
+              ],
+              [
+                38,
+                37,
+                86
+              ],
+              [
+                37,
+                36,
+                86
+              ],
+              [
+                36,
+                34,
+                86
+              ],
+              [
+                34,
+                36,
+                35
+              ],
+              [
+                60,
+                59,
+                51
+              ],
+              [
+                30,
+                29,
+                70
+              ],
+              [
+                70,
+                29,
+                69
+              ],
+              [
+                29,
+                28,
+                69
+              ],
+              [
+                17,
+                21,
+                20
+              ],
+              [
+                21,
+                84,
+                85
+              ],
+              [
+                21,
+                17,
+                84
+              ],
+              [
+                24,
+                21,
+                85
+              ],
+              [
+                21,
+                24,
+                23
+              ],
+              [
+                34,
+                33,
+                86
+              ],
+              [
+                33,
+                82,
+                86
+              ],
+              [
+                82,
+                33,
+                32
+              ],
+              [
+                77,
+                82,
+                76
+              ],
+              [
+                62,
+                71,
+                70
+              ],
+              [
+                71,
+                31,
+                30
+              ],
+              [
+                31,
+                76,
+                32
+              ],
+              [
+                6,
+                45,
+                51
+              ],
+              [
+                45,
+                6,
+                5
+              ],
+              [
+                67,
+                68,
+                26
+              ],
+              [
+                68,
+                67,
+                59
+              ],
+              [
+                60,
+                68,
+                59
+              ],
+              [
+                68,
+                60,
+                69
+              ],
+              [
+                67,
+                58,
+                59
+              ],
+              [
+                11,
+                14,
+                13
+              ],
+              [
+                12,
+                11,
+                13
+              ],
+              [
+                11,
+                10,
+                57
+              ],
+              [
+                56,
+                44,
+                43
+              ],
+              [
+                42,
+                56,
+                43
+              ],
+              [
+                49,
+                56,
+                55
+              ],
+              [
+                56,
+                49,
+                44
+              ],
+              [
+                31,
+                72,
+                76
+              ],
+              [
+                72,
+                31,
+                71
+              ],
+              [
+                78,
+                41,
+                40
+              ],
+              [
+                77,
+                41,
+                78
+              ],
+              [
+                75,
+                67,
+                26
+              ],
+              [
+                74,
+                75,
+                80
+              ],
+              [
+                65,
+                74,
+                14
+              ],
+              [
+                11,
+                65,
+                14
+              ],
+              [
+                65,
+                11,
+                57
+              ],
+              [
+                46,
+                4,
+                3
+              ],
+              [
+                45,
+                4,
+                46
+              ],
+              [
+                4,
+                45,
+                5
+              ],
+              [
+                46,
+                47,
+                53
+              ],
+              [
+                47,
+                46,
+                3
+              ],
+              [
+                22,
+                21,
+                23
+              ],
+              [
+                81,
+                85,
+                80
+              ],
+              [
+                81,
+                24,
+                85
+              ],
+              [
+                75,
+                81,
+                80
+              ],
+              [
+                28,
+                27,
+                69
+              ],
+              [
+                27,
+                68,
+                69
+              ],
+              [
+                68,
+                27,
+                26
+              ],
+              [
+                73,
+                77,
+                76
+              ],
+              [
+                72,
+                73,
+                76
+              ],
+              [
+                41,
+                73,
+                42
+              ],
+              [
+                73,
+                41,
+                77
+              ],
+              [
+                77,
+                83,
+                82
+              ],
+              [
+                82,
+                83,
+                86
+              ],
+              [
+                83,
+                38,
+                86
+              ],
+              [
+                83,
+                77,
+                78
+              ],
+              [
+                83,
+                78,
+                39
+              ],
+              [
+                38,
+                83,
+                39
+              ],
+              [
+                60,
+                61,
+                69
+              ],
+              [
+                61,
+                70,
+                69
+              ],
+              [
+                61,
+                62,
+                70
+              ],
+              [
+                62,
+                61,
+                53
+              ],
+              [
+                52,
+                46,
+                53
+              ],
+              [
+                52,
+                45,
+                46
+              ],
+              [
+                45,
+                52,
+                51
+              ],
+              [
+                52,
+                60,
+                51
+              ],
+              [
+                52,
+                61,
+                60
+              ],
+              [
+                61,
+                52,
+                53
+              ],
+              [
+                56,
+                64,
+                55
+              ],
+              [
+                64,
+                56,
+                42
+              ],
+              [
+                73,
+                64,
+                42
+              ],
+              [
+                64,
+                73,
+                72
+              ],
+              [
+                58,
+                66,
+                57
+              ],
+              [
+                66,
+                58,
+                67
+              ],
+              [
+                66,
+                65,
+                57
+              ],
+              [
+                75,
+                66,
+                67
+              ],
+              [
+                66,
+                75,
+                74
+              ],
+              [
+                65,
+                66,
+                74
+              ],
+              [
+                48,
+                49,
+                55
+              ],
+              [
+                49,
+                48,
+                1
+              ],
+              [
+                2,
+                47,
+                3
+              ],
+              [
+                2,
+                48,
+                47
+              ],
+              [
+                48,
+                2,
+                1
+              ],
+              [
+                81,
+                25,
+                24
+              ],
+              [
+                25,
+                75,
+                26
+              ],
+              [
+                25,
+                81,
+                75
+              ],
+              [
+                9,
+                58,
+                57
+              ],
+              [
+                9,
+                8,
+                58
+              ],
+              [
+                10,
+                9,
+                57
+              ],
+              [
+                50,
+                8,
+                7
+              ],
+              [
+                8,
+                50,
+                58
+              ],
+              [
+                58,
+                50,
+                59
+              ],
+              [
+                51,
+                50,
+                7
+              ],
+              [
+                59,
+                50,
+                51
+              ],
+              [
+                63,
+                72,
+                71
+              ],
+              [
+                62,
+                63,
+                71
+              ],
+              [
+                63,
+                64,
+                72
+              ],
+              [
+                64,
+                63,
+                55
+              ],
+              [
+                47,
+                54,
+                53
+              ],
+              [
+                48,
+                54,
+                47
+              ],
+              [
+                54,
+                48,
+                55
+              ],
+              [
+                54,
+                62,
+                53
+              ],
+              [
+                54,
+                63,
+                62
+              ],
+              [
+                63,
+                54,
+                55
+              ]
+            ],
+            "pins": [
+              {
+                "id": "d61a527c",
+                "rest_x": 132.2260336959825,
+                "rest_y": 194.53447242602547,
+                "x": 149.7,
+                "y": 215.0,
+                "rotation": 0.0,
+                "depth": 0.0
+              },
+              {
+                "id": "60619d21",
+                "rest_x": 221.60099392280188,
+                "rest_y": 137.03941129708738,
+                "x": 236.0,
+                "y": 114.4,
+                "rotation": 0.0,
+                "depth": 0.0
+              },
+              {
+                "id": "1afd00be",
+                "rest_x": 353.09707061986137,
+                "rest_y": 191.48700555446374,
+                "x": 352.07103692387886,
+                "y": 191.45253312843826,
+                "rotation": 0.0,
+                "depth": 0.0
+              }
+            ]
+          },
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\projects\\Project 83\\images\\Code_Generated_Image.png",
+          "width": 474.0,
+          "height": 474.0
+        },
+        {
+          "id": "790fcafd",
+          "name": "Code_Generated_Image (Warp)",
+          "layer_type": "vector",
+          "visible": false,
+          "locked": false,
+          "clip_start_frame": 0,
+          "clip_end_frame": 0,
+          "chroma_key_enabled": false,
+          "chroma_key_color": "#00B140",
+          "chroma_key_tolerance": 0.28,
+          "chroma_key_softness": 0.12,
+          "face_smooth": 0.0,
+          "face_brighten": 0.0,
+          "color_lut": "none",
+          "color_exposure": 0.0,
+          "color_contrast": 0.0,
+          "color_saturation": 0.0,
+          "color_temperature": 0.0,
+          "color_highlights": 0.0,
+          "color_shadows": 0.0,
+          "color_brilliance": 0.0,
+          "color_sharpen": 0.0,
+          "color_clarity": 0.0,
+          "color_whites": 0.0,
+          "color_blacks": 0.0,
+          "color_hue": 0.0,
+          "color_fade": 0.0,
+          "color_vignette": 0.0,
+          "color_grain": 0.0,
+          "displacement_strength": 0.0,
+          "repeat_mode": "none",
+          "repeat_count": 8,
+          "repeat_radius": 0.0,
+          "repeat_cols": 3,
+          "repeat_rows": 3,
+          "repeat_spacing_x": 160.0,
+          "repeat_spacing_y": 160.0,
+          "repeat_mirror_axis": "x",
+          "label_color": "",
+          "solo": false,
+          "tags": [],
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": null,
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "extrude_3d_depth": 0.0,
+          "face_camera": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "shadow_offset": 14.0,
+          "shadow_blur": 12.0,
+          "shadow_color": "#000000",
+          "shadow_direction": -45.0,
+          "shadow_opacity": 0.45,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "shading_offset": 18.0,
+          "shading_blur": 10.0,
+          "shading_color": "#000000",
+          "shading_direction": 315.0,
+          "shading_inverted": false,
+          "shading_contraction": 0.0,
+          "outline_enabled": false,
+          "outline_width": 5.0,
+          "outline_color": "#FFFFFF",
+          "outline_opacity": 1.0,
+          "fill_overlay_enabled": false,
+          "fill_overlay_color": "#38BDF8",
+          "fill_overlay_opacity": 0.7,
+          "fill_overlay_mode": "normal",
+          "gradient_overlay_enabled": false,
+          "gradient_overlay_start": "#38BDF8",
+          "gradient_overlay_end": "#8B5CF6",
+          "gradient_overlay_angle": 90.0,
+          "gradient_overlay_opacity": 0.65,
+          "outer_glow_enabled": false,
+          "outer_glow_color": "#38BDF8",
+          "outer_glow_radius": 18.0,
+          "outer_glow_intensity": 0.85,
+          "rim_light_enabled": false,
+          "rim_light_color": "#FFF3B0",
+          "rim_light_angle": 135.0,
+          "rim_light_width": 10.0,
+          "rim_light_blur": 8.0,
+          "rim_light_intensity": 0.85,
+          "inner_glow_enabled": false,
+          "inner_glow_color": "#FFFFFF",
+          "inner_glow_radius": 12.0,
+          "inner_glow_intensity": 0.65,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "clip_children": false,
+          "matte_layer_id": null,
+          "matte_mode": "none",
+          "mask_strokes": [],
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "motion_timing": {},
+          "children": [],
+          "backdrop_blur": 0.0,
+          "paths": [
+            {
+              "id": "55be13a1",
+              "name": "TriMesh:Contour",
+              "closed": false,
+              "liquid_op": "combine",
+              "hidden_edges": [],
+              "triangles": [
+                [
+                  10,
+                  9,
+                  39
+                ],
+                [
+                  35,
+                  9,
+                  8
+                ],
+                [
+                  9,
+                  35,
+                  39
+                ],
+                [
+                  40,
+                  28,
+                  27
+                ],
+                [
+                  35,
+                  18,
+                  39
+                ],
+                [
+                  26,
+                  40,
+                  27
+                ],
+                [
+                  22,
+                  21,
+                  40
+                ],
+                [
+                  38,
+                  21,
+                  37
+                ],
+                [
+                  21,
+                  38,
+                  40
+                ],
+                [
+                  42,
+                  22,
+                  40
+                ],
+                [
+                  26,
+                  42,
+                  40
+                ],
+                [
+                  42,
+                  26,
+                  25
+                ],
+                [
+                  24,
+                  42,
+                  25
+                ],
+                [
+                  22,
+                  42,
+                  23
+                ],
+                [
+                  42,
+                  24,
+                  23
+                ],
+                [
+                  36,
+                  18,
+                  35
+                ],
+                [
+                  19,
+                  36,
+                  37
+                ],
+                [
+                  18,
+                  36,
+                  19
+                ],
+                [
+                  34,
+                  30,
+                  38
+                ],
+                [
+                  20,
+                  19,
+                  37
+                ],
+                [
+                  21,
+                  20,
+                  37
+                ],
+                [
+                  41,
+                  10,
+                  39
+                ],
+                [
+                  41,
+                  11,
+                  10
+                ],
+                [
+                  6,
+                  5,
+                  35
+                ],
+                [
+                  7,
+                  6,
+                  8
+                ],
+                [
+                  6,
+                  35,
+                  8
+                ],
+                [
+                  32,
+                  5,
+                  4
+                ],
+                [
+                  32,
+                  36,
+                  35
+                ],
+                [
+                  5,
+                  32,
+                  35
+                ],
+                [
+                  32,
+                  2,
+                  33
+                ],
+                [
+                  30,
+                  29,
+                  38
+                ],
+                [
+                  29,
+                  28,
+                  40
+                ],
+                [
+                  38,
+                  29,
+                  40
+                ],
+                [
+                  31,
+                  34,
+                  0
+                ],
+                [
+                  31,
+                  30,
+                  34
+                ],
+                [
+                  15,
+                  14,
+                  16
+                ],
+                [
+                  14,
+                  41,
+                  16
+                ],
+                [
+                  14,
+                  13,
+                  12
+                ],
+                [
+                  11,
+                  14,
+                  12
+                ],
+                [
+                  41,
+                  14,
+                  11
+                ],
+                [
+                  41,
+                  17,
+                  16
+                ],
+                [
+                  18,
+                  17,
+                  39
+                ],
+                [
+                  17,
+                  41,
+                  39
+                ],
+                [
+                  2,
+                  1,
+                  33
+                ],
+                [
+                  33,
+                  1,
+                  34
+                ],
+                [
+                  34,
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  32,
+                  4
+                ],
+                [
+                  3,
+                  2,
+                  32
+                ],
+                [
+                  33,
+                  34,
+                  38
+                ],
+                [
+                  33,
+                  38,
+                  37
+                ],
+                [
+                  32,
+                  33,
+                  37
+                ],
+                [
+                  36,
+                  32,
+                  37
+                ]
+              ],
+              "rest_points": [
+                [
+                  356.81666666666666,
+                  43.45
+                ],
+                [
+                  302.8333333333333,
+                  32.916666666666664
+                ],
+                [
+                  248.85,
+                  22.383333333333333
+                ],
+                [
+                  208.69166666666666,
+                  30.941666666666666
+                ],
+                [
+                  168.53333333333333,
+                  39.5
+                ],
+                [
+                  120.475,
+                  78.34166666666667
+                ],
+                [
+                  72.41666666666667,
+                  117.18333333333334
+                ],
+                [
+                  42.13333333333333,
+                  126.4
+                ],
+                [
+                  38.18333333333333,
+                  154.05
+                ],
+                [
+                  52.666666666666664,
+                  210.66666666666666
+                ],
+                [
+                  67.15,
+                  267.2833333333333
+                ],
+                [
+                  94.8,
+                  305.46666666666664
+                ],
+                [
+                  122.45,
+                  343.65
+                ],
+                [
+                  140.88333333333333,
+                  343.65
+                ],
+                [
+                  148.78333333333333,
+                  316.0
+                ],
+                [
+                  173.8,
+                  314.68333333333334
+                ],
+                [
+                  193.55,
+                  289.6666666666667
+                ],
+                [
+                  188.94166666666666,
+                  254.11666666666667
+                ],
+                [
+                  184.33333333333334,
+                  218.56666666666666
+                ],
+                [
+                  233.05,
+                  227.78333333333333
+                ],
+                [
+                  267.94166666666666,
+                  223.175
+                ],
+                [
+                  302.8333333333333,
+                  218.56666666666666
+                ],
+                [
+                  318.6333333333333,
+                  277.1583333333333
+                ],
+                [
+                  334.43333333333334,
+                  335.75
+                ],
+                [
+                  352.8666666666667,
+                  334.43333333333334
+                ],
+                [
+                  393.68333333333334,
+                  296.25
+                ],
+                [
+                  416.06666666666666,
+                  256.09166666666664
+                ],
+                [
+                  438.45,
+                  215.93333333333334
+                ],
+                [
+                  438.45,
+                  179.06666666666666
+                ],
+                [
+                  388.4166666666667,
+                  140.88333333333333
+                ],
+                [
+                  391.05,
+                  101.38333333333333
+                ],
+                [
+                  373.93333333333334,
+                  72.41666666666667
+                ],
+                [
+                  198.29,
+                  86.63666666666666
+                ],
+                [
+                  278.34333333333336,
+                  86.63666666666666
+                ],
+                [
+                  358.39666666666665,
+                  86.63666666666666
+                ],
+                [
+                  118.23666666666666,
+                  150.89
+                ],
+                [
+                  198.29,
+                  150.89
+                ],
+                [
+                  278.34333333333336,
+                  150.89
+                ],
+                [
+                  358.39666666666665,
+                  150.89
+                ],
+                [
+                  118.23666666666666,
+                  215.14333333333335
+                ],
+                [
+                  358.39666666666665,
+                  215.14333333333335
+                ],
+                [
+                  118.23666666666666,
+                  279.39666666666665
+                ],
+                [
+                  358.39666666666665,
+                  279.39666666666665
+                ]
+              ],
+              "start_frame": 0,
+              "style": {
+                "fill_color": "#4FC3F7",
+                "fill_enabled": false,
+                "stroke_color": "#2563EB",
+                "stroke_width": 1.4,
+                "stroke_enabled": true,
+                "stroke_cap": "round",
+                "stroke_join": "round",
+                "stroke_dashed": false,
+                "extra_strokes": [],
+                "opacity": 1.0,
+                "glow_enabled": false,
+                "glow_color": "#83D9FF",
+                "glow_width": 10.0,
+                "glow_blur": 16.0,
+                "glow_intensity": 1.0,
+                "glow_spread": 0.0,
+                "halo_only": false,
+                "shadow_enabled": false,
+                "shadow_color": "#000000",
+                "shadow_offset_x": 6.0,
+                "shadow_offset_y": 6.0,
+                "drift_color": "#FF7043",
+                "brush_preset": "ink",
+                "gradient_enabled": false,
+                "gradient_color2": "#1E88E5",
+                "gradient_angle": 90.0,
+                "gradient_type": "linear",
+                "gradient_stops": [],
+                "soft_edge": 0.0,
+                "texture_path": "",
+                "texture_repeat": "tile",
+                "texture_scale": 1.0,
+                "texture_rotation": 0.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    356.81666666666666,
+                    43.45
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    302.8333333333333,
+                    32.916666666666664
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    248.85,
+                    22.383333333333333
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    208.69166666666666,
+                    30.941666666666666
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    168.53333333333333,
+                    39.5
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    120.475,
+                    78.34166666666667
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    72.41666666666667,
+                    117.18333333333334
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    42.13333333333333,
+                    126.4
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    38.18333333333333,
+                    154.05
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    52.666666666666664,
+                    210.66666666666666
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    67.15,
+                    267.2833333333333
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    94.8,
+                    305.46666666666664
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    122.45,
+                    343.65
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    140.88333333333333,
+                    343.65
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    148.78333333333333,
+                    316.0
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    173.8,
+                    314.68333333333334
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    193.55,
+                    289.6666666666667
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    188.94166666666666,
+                    254.11666666666667
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    184.33333333333334,
+                    218.56666666666666
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    233.05,
+                    227.78333333333333
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    267.94166666666666,
+                    223.175
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    302.8333333333333,
+                    218.56666666666666
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    318.6333333333333,
+                    277.1583333333333
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    334.43333333333334,
+                    335.75
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    352.8666666666667,
+                    334.43333333333334
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    393.68333333333334,
+                    296.25
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    416.06666666666666,
+                    256.09166666666664
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    438.45,
+                    215.93333333333334
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    438.45,
+                    179.06666666666666
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    388.4166666666667,
+                    140.88333333333333
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    391.05,
+                    101.38333333333333
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    373.93333333333334,
+                    72.41666666666667
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    198.29,
+                    86.63666666666666
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    278.34333333333336,
+                    86.63666666666666
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    358.39666666666665,
+                    86.63666666666666
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    118.23666666666666,
+                    150.89
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    198.29,
+                    150.89
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    278.34333333333336,
+                    150.89
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    358.39666666666665,
+                    150.89
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    118.23666666666666,
+                    215.14333333333335
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    358.39666666666665,
+                    215.14333333333335
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    118.23666666666666,
+                    279.39666666666665
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    358.39666666666665,
+                    279.39666666666665
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {},
+          "mesh_enabled": true
+        }
+      ]
+    }
+  ]
+}

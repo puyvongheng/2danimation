@@ -1,0 +1,2109 @@
+{
+  "version": "1.0",
+  "id": "7714e673",
+  "name": "Project 9",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 1440,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "noise_amp": {
+      "property_name": "noise_amp",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "layer_order_track": {
+    "property_name": "layer_order",
+    "default_value": "",
+    "loop_mode": "none",
+    "interval": 1,
+    "keyframes": []
+  },
+  "markers": {},
+  "subtitles": [],
+  "subtitle_speakers": {},
+  "subtitle_switches": {},
+  "subtitle_voices": {},
+  "beat_frames": [],
+  "dof_enabled": false,
+  "dof_focus_z": 0.0,
+  "dof_range": 250.0,
+  "video_volume": 1.0,
+  "voice_volume": 1.0,
+  "bg_volume": 1.0,
+  "sfx_volume": 1.0,
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "d70ef02c",
+      "name": "Vector Layer",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "clip_start_frame": 0,
+      "clip_end_frame": 0,
+      "chroma_key_enabled": false,
+      "chroma_key_color": "#00B140",
+      "chroma_key_tolerance": 0.28,
+      "chroma_key_softness": 0.12,
+      "face_smooth": 0.0,
+      "face_brighten": 0.0,
+      "color_lut": "none",
+      "color_exposure": 0.0,
+      "color_contrast": 0.0,
+      "color_saturation": 0.0,
+      "color_temperature": 0.0,
+      "color_highlights": 0.0,
+      "color_shadows": 0.0,
+      "color_brilliance": 0.0,
+      "color_sharpen": 0.0,
+      "color_clarity": 0.0,
+      "color_whites": 0.0,
+      "color_blacks": 0.0,
+      "color_hue": 0.0,
+      "color_fade": 0.0,
+      "color_vignette": 0.0,
+      "color_grain": 0.0,
+      "displacement_strength": 0.0,
+      "repeat_mode": "none",
+      "repeat_count": 8,
+      "repeat_radius": 0.0,
+      "repeat_cols": 3,
+      "repeat_rows": 3,
+      "repeat_spacing_x": 160.0,
+      "repeat_spacing_y": 160.0,
+      "repeat_mirror_axis": "x",
+      "label_color": "",
+      "solo": false,
+      "tags": [],
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "extrude_3d_depth": 0.0,
+      "face_camera": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "shadow_offset": 14.0,
+      "shadow_blur": 12.0,
+      "shadow_color": "#000000",
+      "shadow_direction": -45.0,
+      "shadow_opacity": 0.45,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "shading_offset": 18.0,
+      "shading_blur": 10.0,
+      "shading_color": "#000000",
+      "shading_direction": 315.0,
+      "shading_inverted": false,
+      "shading_contraction": 0.0,
+      "outline_enabled": false,
+      "outline_width": 5.0,
+      "outline_color": "#FFFFFF",
+      "outline_opacity": 1.0,
+      "fill_overlay_enabled": false,
+      "fill_overlay_color": "#38BDF8",
+      "fill_overlay_opacity": 0.7,
+      "fill_overlay_mode": "normal",
+      "gradient_overlay_enabled": false,
+      "gradient_overlay_start": "#38BDF8",
+      "gradient_overlay_end": "#8B5CF6",
+      "gradient_overlay_angle": 90.0,
+      "gradient_overlay_opacity": 0.65,
+      "outer_glow_enabled": false,
+      "outer_glow_color": "#38BDF8",
+      "outer_glow_radius": 18.0,
+      "outer_glow_intensity": 0.85,
+      "rim_light_enabled": false,
+      "rim_light_color": "#FFF3B0",
+      "rim_light_angle": 135.0,
+      "rim_light_width": 10.0,
+      "rim_light_blur": 8.0,
+      "rim_light_intensity": 0.85,
+      "inner_glow_enabled": false,
+      "inner_glow_color": "#FFFFFF",
+      "inner_glow_radius": 12.0,
+      "inner_glow_intensity": 0.65,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "clip_children": false,
+      "matte_layer_id": null,
+      "matte_mode": "none",
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "motion_timing": {},
+      "children": [],
+      "backdrop_blur": 0.0,
+      "paths": [
+        {
+          "id": "2487bb13",
+          "name": "Rectangle",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#4FC3F7",
+            "fill_enabled": true,
+            "stroke_color": "#1A1A2E",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#1E88E5",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                122.92693521511306,
+                326.71711264780333
+              ],
+              "handle_in": null,
+              "handle_out": [
+                122.92693521511306,
+                313.7892399300472
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                146.3349194522982,
+                303.3091284106182
+              ],
+              "handle_in": [
+                133.40704673454206,
+                303.3091284106182
+              ],
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                262.43852126873645,
+                303.3091284106182
+              ],
+              "handle_in": null,
+              "handle_out": [
+                275.3663939864926,
+                303.3091284106182
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                285.8465055059216,
+                326.71711264780333
+              ],
+              "handle_in": [
+                285.8465055059216,
+                313.7892399300472
+              ],
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                285.8465055059216,
+                618.8487559278739
+              ],
+              "handle_in": null,
+              "handle_out": [
+                285.8465055059216,
+                631.77662864563
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                262.43852126873645,
+                642.256740165059
+              ],
+              "handle_in": [
+                275.3663939864926,
+                642.256740165059
+              ],
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                146.3349194522982,
+                642.256740165059
+              ],
+              "handle_in": null,
+              "handle_out": [
+                133.40704673454206,
+                642.256740165059
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                122.92693521511306,
+                618.8487559278739
+              ],
+              "handle_in": [
+                122.92693521511306,
+                631.77662864563
+              ],
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {
+        "2487bb13:1:x": {
+          "property_name": "2487bb13:1:x",
+          "default_value": 146.3349194522982,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 146.3349194522982,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 608.8766879790765,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 491.1231921157484,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -171.45180721008887,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:1:y": {
+          "property_name": "2487bb13:1:y",
+          "default_value": 303.3091284106182,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 303.3091284106182,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 273.3469085870213,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 408.4131557849997,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 26.15168871356002,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:1:hin_dx": {
+          "property_name": "2487bb13:1:hin_dx",
+          "default_value": -12.927872717756145,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": -12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": -6.460432719320238,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -6.460432719320238,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:1:hin_dy": {
+          "property_name": "2487bb13:1:hin_dy",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:7:x": {
+          "property_name": "2487bb13:7:x",
+          "default_value": 122.92693521511306,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 122.92693521511306,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 585.4687037418913,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 752.7402319493917,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 706.9822900069996,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:7:y": {
+          "property_name": "2487bb13:7:y",
+          "default_value": 618.8487559278739,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 618.8487559278739,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 588.886536104277,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 586.3730240937243,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 559.9737515059177,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:7:hin_dx": {
+          "property_name": "2487bb13:7:hin_dx",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 36.469301803905864,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:7:hin_dy": {
+          "property_name": "2487bb13:7:hin_dy",
+          "default_value": 12.927872717756145,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 6.460432719320124,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 21.040348375378926,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:4:x": {
+          "property_name": "2487bb13:4:x",
+          "default_value": 285.8465055059216,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 285.8465055059216,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 748.3882740326999,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 834.1558635465916,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 788.3979216041992,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:4:y": {
+          "property_name": "2487bb13:4:y",
+          "default_value": 618.8487559278739,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 618.8487559278739,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 588.886536104277,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 445.25505459525556,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 418.85578200744885,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:4:hout_dx": {
+          "property_name": "2487bb13:4:hout_dx",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 36.46930180390609,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:4:hout_dy": {
+          "property_name": "2487bb13:4:hout_dy",
+          "default_value": 12.927872717756145,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 6.460432719320238,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 21.040348375379153,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:0:x": {
+          "property_name": "2487bb13:0:x",
+          "default_value": 122.92693521511306,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 122.92693521511306,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 585.4687037418913,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 499.7011142279996,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -117.11594315544573,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:0:y": {
+          "property_name": "2487bb13:0:y",
+          "default_value": 326.71711264780333,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 326.71711264780333,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 296.7548928242064,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 440.38637433322793,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 84.52417984959465,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:0:hout_dx": {
+          "property_name": "2487bb13:0:hout_dx",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": -11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -36.469301803905864,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:0:hout_dy": {
+          "property_name": "2487bb13:0:hout_dy",
+          "default_value": -12.927872717756145,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": -12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": -6.460432719320181,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -21.04034837537887,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:3:x": {
+          "property_name": "2487bb13:3:x",
+          "default_value": 285.8465055059216,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 285.8465055059216,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 748.3882740326999,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 581.1167458251995,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -35.700311558245744,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:3:y": {
+          "property_name": "2487bb13:3:y",
+          "default_value": 326.71711264780333,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 326.71711264780333,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 296.7548928242064,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 299.2684048347592,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -56.593789648873894,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:3:hin_dx": {
+          "property_name": "2487bb13:3:hin_dx",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": -11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -36.46930180390575,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:3:hin_dy": {
+          "property_name": "2487bb13:3:hin_dy",
+          "default_value": -12.927872717756145,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": -12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": -6.460432719320181,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -21.04034837537887,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:6:x": {
+          "property_name": "2487bb13:6:x",
+          "default_value": 146.3349194522982,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 146.3349194522982,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 608.8766879790765,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 784.71345049762,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 784.71345049762,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:6:y": {
+          "property_name": "2487bb13:6:y",
+          "default_value": 642.256740165059,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 642.256740165059,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 612.2945203414621,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 577.795101981473,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 577.795101981473,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:6:hout_dx": {
+          "property_name": "2487bb13:6:hout_dx",
+          "default_value": -12.927872717756145,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": -12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": -6.460432719320124,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -6.460432719320124,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:6:hout_dy": {
+          "property_name": "2487bb13:6:hout_dy",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 11.197888286888656,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:2:x": {
+          "property_name": "2487bb13:2:x",
+          "default_value": 262.43852126873645,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 262.43852126873645,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 724.9802897955146,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 549.1435272769711,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -113.43147204886634,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:2:y": {
+          "property_name": "2487bb13:2:y",
+          "default_value": 303.3091284106182,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 303.3091284106182,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 273.3469085870213,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 307.84632694701054,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -74.41514012442929,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:2:hout_dx": {
+          "property_name": "2487bb13:2:hout_dx",
+          "default_value": 12.927872717756145,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 6.460432719320352,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 6.460432719320579,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:2:hout_dy": {
+          "property_name": "2487bb13:2:hout_dy",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": -11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -11.197888286888542,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:5:x": {
+          "property_name": "2487bb13:5:x",
+          "default_value": 262.43852126873645,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 262.43852126873645,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 724.9802897955146,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 842.7337856588429,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 842.7337856588431,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:5:y": {
+          "property_name": "2487bb13:5:y",
+          "default_value": 642.256740165059,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 642.256740165059,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 612.2945203414621,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 477.2282731434839,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 477.22827314348405,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:5:hin_dx": {
+          "property_name": "2487bb13:5:hin_dx",
+          "default_value": 12.927872717756145,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 12.927872717756145,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": 6.460432719320124,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": 6.460432719320011,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "2487bb13:5:hin_dy": {
+          "property_name": "2487bb13:5:hin_dy",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 14,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 22,
+              "value": -11.19788828688877,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 27,
+              "value": -11.197888286888883,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

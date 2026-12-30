@@ -1,0 +1,473 @@
+{
+  "version": "1.0",
+  "id": "69964aec",
+  "name": "\u178a\u17be\u1798\u1788\u17be (Tree)",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 120,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "keyframes": []
+    }
+  },
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "911f4242",
+      "name": "\u178a\u17be\u1798\u1788\u17be (Tree)",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "bound_bone_id": null,
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "pingpong",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -1.5,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 42,
+              "value": 1.5,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [],
+      "paths": [
+        {
+          "id": "48b90fe8",
+          "name": "Trunk",
+          "closed": true,
+          "style": {
+            "fill_color": "#5D4037",
+            "fill_enabled": true,
+            "stroke_color": "#3E2723",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": true,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                -14,
+                -40
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                14,
+                -40
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                14,
+                130
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -14,
+                130
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "91c8b48d",
+          "name": "Canopy1",
+          "closed": true,
+          "style": {
+            "fill_color": "#4CAF50",
+            "fill_enabled": true,
+            "stroke_color": "#2E7D32",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": true,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                0,
+                -135
+              ],
+              "handle_in": [
+                -39.7645019856,
+                -135
+              ],
+              "handle_out": [
+                39.7645019856,
+                -135
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                72,
+                -75
+              ],
+              "handle_in": [
+                72,
+                -108.137084988
+              ],
+              "handle_out": [
+                72,
+                -41.862915012
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                0,
+                -15
+              ],
+              "handle_in": [
+                39.7645019856,
+                -15
+              ],
+              "handle_out": [
+                -39.7645019856,
+                -15
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -72,
+                -75
+              ],
+              "handle_in": [
+                -72,
+                -41.862915012
+              ],
+              "handle_out": [
+                -72,
+                -108.137084988
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "ee4b3556",
+          "name": "Canopy2",
+          "closed": true,
+          "style": {
+            "fill_color": "#66BB6A",
+            "fill_enabled": true,
+            "stroke_color": "#2E7D32",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                -42,
+                -100
+              ],
+              "handle_in": [
+                -67.4050984908,
+                -100
+              ],
+              "handle_out": [
+                -16.5949015092,
+                -100
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                4,
+                -58
+              ],
+              "handle_in": [
+                4,
+                -81.19595949160001
+              ],
+              "handle_out": [
+                4,
+                -34.8040405084
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -42,
+                -16
+              ],
+              "handle_in": [
+                -16.5949015092,
+                -16
+              ],
+              "handle_out": [
+                -67.4050984908,
+                -16
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -88,
+                -58
+              ],
+              "handle_in": [
+                -88,
+                -34.8040405084
+              ],
+              "handle_out": [
+                -88,
+                -81.19595949160001
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "627737fe",
+          "name": "Canopy3",
+          "closed": true,
+          "style": {
+            "fill_color": "#43A047",
+            "fill_enabled": true,
+            "stroke_color": "#2E7D32",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                42,
+                -100
+              ],
+              "handle_in": [
+                16.5949015092,
+                -100
+              ],
+              "handle_out": [
+                67.4050984908,
+                -100
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                88,
+                -58
+              ],
+              "handle_in": [
+                88,
+                -81.19595949160001
+              ],
+              "handle_out": [
+                88,
+                -34.8040405084
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                42,
+                -16
+              ],
+              "handle_in": [
+                67.4050984908,
+                -16
+              ],
+              "handle_out": [
+                16.5949015092,
+                -16
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -4,
+                -58
+              ],
+              "handle_in": [
+                -4,
+                -34.8040405084
+              ],
+              "handle_out": [
+                -4,
+                -81.19595949160001
+              ],
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {}
+    }
+  ]
+}

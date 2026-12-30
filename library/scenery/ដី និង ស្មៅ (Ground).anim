@@ -1,0 +1,426 @@
+{
+  "version": "1.0",
+  "id": "ce7ce546",
+  "name": "\u178a\u17b8 \u1793\u17b7\u1784 \u179f\u17d2\u1798\u17c5 (Ground)",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 120,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "keyframes": []
+    }
+  },
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "d13ae602",
+      "name": "\u178a\u17b8 \u1793\u17b7\u1784 \u179f\u17d2\u1798\u17c5 (Ground)",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "bound_bone_id": null,
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [],
+      "paths": [
+        {
+          "id": "9256dfd6",
+          "name": "HillL",
+          "closed": true,
+          "style": {
+            "fill_color": "#A5D6A7",
+            "fill_enabled": true,
+            "stroke_color": "#1A1A2E",
+            "stroke_width": 3.0,
+            "stroke_enabled": false,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                -280,
+                -90
+              ],
+              "handle_in": [
+                -478.822509928,
+                -90
+              ],
+              "handle_out": [
+                -81.17749007200001,
+                -90
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                80,
+                -15
+              ],
+              "handle_in": [
+                80,
+                -56.421356235
+              ],
+              "handle_out": [
+                80,
+                26.421356234999998
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -280,
+                60
+              ],
+              "handle_in": [
+                -81.17749007200001,
+                60
+              ],
+              "handle_out": [
+                -478.822509928,
+                60
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -640,
+                -15
+              ],
+              "handle_in": [
+                -640,
+                26.421356234999998
+              ],
+              "handle_out": [
+                -640,
+                -56.421356235
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "f0ccd481",
+          "name": "HillR",
+          "closed": true,
+          "style": {
+            "fill_color": "#A5D6A7",
+            "fill_enabled": true,
+            "stroke_color": "#1A1A2E",
+            "stroke_width": 3.0,
+            "stroke_enabled": false,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                280,
+                -100
+              ],
+              "handle_in": [
+                70.131795076,
+                -100
+              ],
+              "handle_out": [
+                489.868204924,
+                -100
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                660,
+                -15
+              ],
+              "handle_in": [
+                660,
+                -61.944203732999995
+              ],
+              "handle_out": [
+                660,
+                31.944203732999995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                280,
+                70
+              ],
+              "handle_in": [
+                489.868204924,
+                70
+              ],
+              "handle_out": [
+                70.131795076,
+                70
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -100,
+                -15
+              ],
+              "handle_in": [
+                -100,
+                31.944203732999995
+              ],
+              "handle_out": [
+                -100,
+                -61.944203732999995
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "32256063",
+          "name": "Grass",
+          "closed": true,
+          "style": {
+            "fill_color": "#81C784",
+            "fill_enabled": true,
+            "stroke_color": "#1A1A2E",
+            "stroke_width": 3.0,
+            "stroke_enabled": false,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                -640,
+                -10
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                640,
+                -10
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                640,
+                210
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -640,
+                210
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "07ccac40",
+          "name": "DirtRoad",
+          "closed": true,
+          "style": {
+            "fill_color": "#D7CCC8",
+            "fill_enabled": true,
+            "stroke_color": "#1A1A2E",
+            "stroke_width": 3.0,
+            "stroke_enabled": false,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                -640,
+                65
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                640,
+                65
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                640,
+                150
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -640,
+                150
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {}
+    }
+  ]
+}

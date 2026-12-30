@@ -1,0 +1,4216 @@
+{
+  "version": "1.0",
+  "id": "ebcea606",
+  "name": "\u17a2\u17b6\u1792\u17b6\u178f\u17cb",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "total_frames": 120,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "keyframes": []
+    }
+  },
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "58072cc1",
+      "name": "CHAR_02_\u17a2\u17b6\u1792\u17b6\u178f\u17cb",
+      "layer_type": "bone",
+      "visible": true,
+      "locked": false,
+      "bound_bone_id": null,
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 960.0,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 700.0,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "keyframes": []
+        }
+      },
+      "children": [
+        {
+          "id": "a49291f5",
+          "name": "Arm_L",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_uarm_l",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "02144382",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#F5C542",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    24,
+                    -13
+                  ],
+                  "handle_in": [
+                    8.536027005600001,
+                    -13
+                  ],
+                  "handle_out": [
+                    39.463972994399995,
+                    -13
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    52,
+                    0
+                  ],
+                  "handle_in": [
+                    52,
+                    -7.179701747399999
+                  ],
+                  "handle_out": [
+                    52,
+                    7.179701747399999
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    24,
+                    13
+                  ],
+                  "handle_in": [
+                    39.463972994399995,
+                    13
+                  ],
+                  "handle_out": [
+                    8.536027005600001,
+                    13
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -4,
+                    0
+                  ],
+                  "handle_in": [
+                    -4,
+                    7.179701747399999
+                  ],
+                  "handle_out": [
+                    -4,
+                    -7.179701747399999
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "d302d474",
+          "name": "Hand_L",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_hand_l",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "3fb6d826",
+              "name": "Palm",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    8,
+                    -9
+                  ],
+                  "handle_in": [
+                    2.477152502,
+                    -9
+                  ],
+                  "handle_out": [
+                    13.522847498,
+                    -9
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    18,
+                    0
+                  ],
+                  "handle_in": [
+                    18,
+                    -4.9705627482
+                  ],
+                  "handle_out": [
+                    18,
+                    4.9705627482
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    8,
+                    9
+                  ],
+                  "handle_in": [
+                    13.522847498,
+                    9
+                  ],
+                  "handle_out": [
+                    2.477152502,
+                    9
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -2,
+                    0
+                  ],
+                  "handle_in": [
+                    -2,
+                    4.9705627482
+                  ],
+                  "handle_out": [
+                    -2,
+                    -4.9705627482
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "aae79619",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    21.5,
+                    -10.5
+                  ],
+                  "handle_in": [
+                    18.4624338761,
+                    -10.5
+                  ],
+                  "handle_out": [
+                    24.5375661239,
+                    -10.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    27.0,
+                    -8
+                  ],
+                  "handle_in": [
+                    27.0,
+                    -9.3807118745
+                  ],
+                  "handle_out": [
+                    27.0,
+                    -6.6192881255
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    21.5,
+                    -5.5
+                  ],
+                  "handle_in": [
+                    24.5375661239,
+                    -5.5
+                  ],
+                  "handle_out": [
+                    18.4624338761,
+                    -5.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    16.0,
+                    -8
+                  ],
+                  "handle_in": [
+                    16.0,
+                    -6.6192881255
+                  ],
+                  "handle_out": [
+                    16.0,
+                    -9.3807118745
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "f8c1bbac",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    22.55,
+                    -6.5
+                  ],
+                  "handle_in": [
+                    18.60116403893,
+                    -6.5
+                  ],
+                  "handle_out": [
+                    26.49883596107,
+                    -6.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    29.700000000000003,
+                    -4
+                  ],
+                  "handle_in": [
+                    29.700000000000003,
+                    -5.3807118745
+                  ],
+                  "handle_out": [
+                    29.700000000000003,
+                    -2.6192881255
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    22.55,
+                    -1.5
+                  ],
+                  "handle_in": [
+                    26.49883596107,
+                    -1.5
+                  ],
+                  "handle_out": [
+                    18.60116403893,
+                    -1.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    15.4,
+                    -4
+                  ],
+                  "handle_in": [
+                    15.4,
+                    -2.6192881255
+                  ],
+                  "handle_out": [
+                    15.4,
+                    -5.3807118745
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "0e3fbd9c",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    22.9,
+                    -2.5
+                  ],
+                  "handle_in": [
+                    18.64740742654,
+                    -2.5
+                  ],
+                  "handle_out": [
+                    27.152592573459998,
+                    -2.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    30.6,
+                    0
+                  ],
+                  "handle_in": [
+                    30.6,
+                    -1.3807118745
+                  ],
+                  "handle_out": [
+                    30.6,
+                    1.3807118745
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    22.9,
+                    2.5
+                  ],
+                  "handle_in": [
+                    27.152592573459998,
+                    2.5
+                  ],
+                  "handle_out": [
+                    18.64740742654,
+                    2.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    15.199999999999998,
+                    0
+                  ],
+                  "handle_in": [
+                    15.199999999999998,
+                    1.3807118745
+                  ],
+                  "handle_out": [
+                    15.199999999999998,
+                    -1.3807118745
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "286c105f",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    22.55,
+                    1.5
+                  ],
+                  "handle_in": [
+                    18.60116403893,
+                    1.5
+                  ],
+                  "handle_out": [
+                    26.49883596107,
+                    1.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    29.700000000000003,
+                    4
+                  ],
+                  "handle_in": [
+                    29.700000000000003,
+                    2.6192881255
+                  ],
+                  "handle_out": [
+                    29.700000000000003,
+                    5.3807118745
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    22.55,
+                    6.5
+                  ],
+                  "handle_in": [
+                    26.49883596107,
+                    6.5
+                  ],
+                  "handle_out": [
+                    18.60116403893,
+                    6.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    15.4,
+                    4
+                  ],
+                  "handle_in": [
+                    15.4,
+                    5.3807118745
+                  ],
+                  "handle_out": [
+                    15.4,
+                    2.6192881255
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "c9b48a16",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    21.85,
+                    5.5
+                  ],
+                  "handle_in": [
+                    18.508677263710002,
+                    5.5
+                  ],
+                  "handle_out": [
+                    25.19132273629,
+                    5.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    27.900000000000002,
+                    8
+                  ],
+                  "handle_in": [
+                    27.900000000000002,
+                    6.6192881255
+                  ],
+                  "handle_out": [
+                    27.900000000000002,
+                    9.3807118745
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    21.85,
+                    10.5
+                  ],
+                  "handle_in": [
+                    25.19132273629,
+                    10.5
+                  ],
+                  "handle_out": [
+                    18.508677263710002,
+                    10.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    15.8,
+                    8
+                  ],
+                  "handle_in": [
+                    15.8,
+                    9.3807118745
+                  ],
+                  "handle_out": [
+                    15.8,
+                    6.6192881255
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "57a52dcb",
+          "name": "Leg_L",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_leg_l",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "33185ef6",
+              "name": "Rectangle",
+              "closed": true,
+              "style": {
+                "fill_color": "#527C49",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    0,
+                    -16
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    44,
+                    -16
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    44,
+                    16
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    0,
+                    16
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "94cfb102",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    56,
+                    -12
+                  ],
+                  "handle_in": [
+                    46.0588745036,
+                    -12
+                  ],
+                  "handle_out": [
+                    65.9411254964,
+                    -12
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    74,
+                    0
+                  ],
+                  "handle_in": [
+                    74,
+                    -6.627416997599999
+                  ],
+                  "handle_out": [
+                    74,
+                    6.627416997599999
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    56,
+                    12
+                  ],
+                  "handle_in": [
+                    65.9411254964,
+                    12
+                  ],
+                  "handle_out": [
+                    46.0588745036,
+                    12
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    38,
+                    0
+                  ],
+                  "handle_in": [
+                    38,
+                    6.627416997599999
+                  ],
+                  "handle_out": [
+                    38,
+                    -6.627416997599999
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "b37db8dd",
+          "name": "Foot_L",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_foot_l",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "386a42d9",
+              "name": "FootBase",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    10,
+                    1
+                  ],
+                  "handle_in": [
+                    0.05887450360000024,
+                    1
+                  ],
+                  "handle_out": [
+                    19.941125496399998,
+                    1
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    28,
+                    10
+                  ],
+                  "handle_in": [
+                    28,
+                    5.0294372518
+                  ],
+                  "handle_out": [
+                    28,
+                    14.970562748199999
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    10,
+                    19
+                  ],
+                  "handle_in": [
+                    19.941125496399998,
+                    19
+                  ],
+                  "handle_out": [
+                    0.05887450360000024,
+                    19
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -8,
+                    10
+                  ],
+                  "handle_in": [
+                    -8,
+                    14.970562748199999
+                  ],
+                  "handle_out": [
+                    -8,
+                    5.0294372518
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "602feed5",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    2,
+                    14.5
+                  ],
+                  "handle_in": [
+                    0.3431457506000002,
+                    14.5
+                  ],
+                  "handle_out": [
+                    3.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    5.0,
+                    18
+                  ],
+                  "handle_in": [
+                    5.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    5.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    2,
+                    21.5
+                  ],
+                  "handle_in": [
+                    3.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    0.3431457506000002,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -1.0,
+                    18
+                  ],
+                  "handle_in": [
+                    -1.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    -1.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "02aea85a",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    8,
+                    14.5
+                  ],
+                  "handle_in": [
+                    6.3431457506,
+                    14.5
+                  ],
+                  "handle_out": [
+                    9.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    11.0,
+                    18
+                  ],
+                  "handle_in": [
+                    11.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    11.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    8,
+                    21.5
+                  ],
+                  "handle_in": [
+                    9.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    6.3431457506,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    5.0,
+                    18
+                  ],
+                  "handle_in": [
+                    5.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    5.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "a17a1fcf",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    14,
+                    14.5
+                  ],
+                  "handle_in": [
+                    12.3431457506,
+                    14.5
+                  ],
+                  "handle_out": [
+                    15.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    17.0,
+                    18
+                  ],
+                  "handle_in": [
+                    17.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    17.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    14,
+                    21.5
+                  ],
+                  "handle_in": [
+                    15.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    12.3431457506,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    11.0,
+                    18
+                  ],
+                  "handle_in": [
+                    11.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    11.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "c4f952dc",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    20,
+                    14.5
+                  ],
+                  "handle_in": [
+                    18.3431457506,
+                    14.5
+                  ],
+                  "handle_out": [
+                    21.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    23.0,
+                    18
+                  ],
+                  "handle_in": [
+                    23.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    23.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    20,
+                    21.5
+                  ],
+                  "handle_in": [
+                    21.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    18.3431457506,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    17.0,
+                    18
+                  ],
+                  "handle_in": [
+                    17.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    17.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "fd0284aa",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    25,
+                    14.5
+                  ],
+                  "handle_in": [
+                    23.3431457506,
+                    14.5
+                  ],
+                  "handle_out": [
+                    26.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    28.0,
+                    18
+                  ],
+                  "handle_in": [
+                    28.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    28.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    25,
+                    21.5
+                  ],
+                  "handle_in": [
+                    26.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    23.3431457506,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    22.0,
+                    18
+                  ],
+                  "handle_in": [
+                    22.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    22.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "02a22b7f",
+          "name": "Leg_R",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_leg_r",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "d02cb63a",
+              "name": "Rectangle",
+              "closed": true,
+              "style": {
+                "fill_color": "#527C49",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    0,
+                    -16
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    44,
+                    -16
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    44,
+                    16
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    0,
+                    16
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "b152e8d3",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    56,
+                    -12
+                  ],
+                  "handle_in": [
+                    46.0588745036,
+                    -12
+                  ],
+                  "handle_out": [
+                    65.9411254964,
+                    -12
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    74,
+                    0
+                  ],
+                  "handle_in": [
+                    74,
+                    -6.627416997599999
+                  ],
+                  "handle_out": [
+                    74,
+                    6.627416997599999
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    56,
+                    12
+                  ],
+                  "handle_in": [
+                    65.9411254964,
+                    12
+                  ],
+                  "handle_out": [
+                    46.0588745036,
+                    12
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    38,
+                    0
+                  ],
+                  "handle_in": [
+                    38,
+                    6.627416997599999
+                  ],
+                  "handle_out": [
+                    38,
+                    -6.627416997599999
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "6b6489a2",
+          "name": "Foot_R",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_foot_r",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "63c9f3e6",
+              "name": "FootBase",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    10,
+                    1
+                  ],
+                  "handle_in": [
+                    0.05887450360000024,
+                    1
+                  ],
+                  "handle_out": [
+                    19.941125496399998,
+                    1
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    28,
+                    10
+                  ],
+                  "handle_in": [
+                    28,
+                    5.0294372518
+                  ],
+                  "handle_out": [
+                    28,
+                    14.970562748199999
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    10,
+                    19
+                  ],
+                  "handle_in": [
+                    19.941125496399998,
+                    19
+                  ],
+                  "handle_out": [
+                    0.05887450360000024,
+                    19
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -8,
+                    10
+                  ],
+                  "handle_in": [
+                    -8,
+                    14.970562748199999
+                  ],
+                  "handle_out": [
+                    -8,
+                    5.0294372518
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "9cf3ddf8",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    2,
+                    14.5
+                  ],
+                  "handle_in": [
+                    0.3431457506000002,
+                    14.5
+                  ],
+                  "handle_out": [
+                    3.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    5.0,
+                    18
+                  ],
+                  "handle_in": [
+                    5.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    5.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    2,
+                    21.5
+                  ],
+                  "handle_in": [
+                    3.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    0.3431457506000002,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -1.0,
+                    18
+                  ],
+                  "handle_in": [
+                    -1.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    -1.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "670fdd06",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    8,
+                    14.5
+                  ],
+                  "handle_in": [
+                    6.3431457506,
+                    14.5
+                  ],
+                  "handle_out": [
+                    9.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    11.0,
+                    18
+                  ],
+                  "handle_in": [
+                    11.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    11.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    8,
+                    21.5
+                  ],
+                  "handle_in": [
+                    9.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    6.3431457506,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    5.0,
+                    18
+                  ],
+                  "handle_in": [
+                    5.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    5.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "10aed5ee",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    14,
+                    14.5
+                  ],
+                  "handle_in": [
+                    12.3431457506,
+                    14.5
+                  ],
+                  "handle_out": [
+                    15.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    17.0,
+                    18
+                  ],
+                  "handle_in": [
+                    17.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    17.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    14,
+                    21.5
+                  ],
+                  "handle_in": [
+                    15.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    12.3431457506,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    11.0,
+                    18
+                  ],
+                  "handle_in": [
+                    11.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    11.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "d1662b80",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    20,
+                    14.5
+                  ],
+                  "handle_in": [
+                    18.3431457506,
+                    14.5
+                  ],
+                  "handle_out": [
+                    21.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    23.0,
+                    18
+                  ],
+                  "handle_in": [
+                    23.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    23.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    20,
+                    21.5
+                  ],
+                  "handle_in": [
+                    21.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    18.3431457506,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    17.0,
+                    18
+                  ],
+                  "handle_in": [
+                    17.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    17.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "6238838b",
+              "name": "Toe",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 1.8,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    25,
+                    14.5
+                  ],
+                  "handle_in": [
+                    23.3431457506,
+                    14.5
+                  ],
+                  "handle_out": [
+                    26.6568542494,
+                    14.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    28.0,
+                    18
+                  ],
+                  "handle_in": [
+                    28.0,
+                    16.0670033757
+                  ],
+                  "handle_out": [
+                    28.0,
+                    19.9329966243
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    25,
+                    21.5
+                  ],
+                  "handle_in": [
+                    26.6568542494,
+                    21.5
+                  ],
+                  "handle_out": [
+                    23.3431457506,
+                    21.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    22.0,
+                    18
+                  ],
+                  "handle_in": [
+                    22.0,
+                    19.9329966243
+                  ],
+                  "handle_out": [
+                    22.0,
+                    16.0670033757
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "2f7f99a3",
+          "name": "Torso_Belly",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_spine",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "a4e25ae2",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#F5C542",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    42,
+                    -54
+                  ],
+                  "handle_in": [
+                    13.281193010400003,
+                    -54
+                  ],
+                  "handle_out": [
+                    70.7188069896,
+                    -54
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    94,
+                    0
+                  ],
+                  "handle_in": [
+                    94,
+                    -29.823376489199998
+                  ],
+                  "handle_out": [
+                    94,
+                    29.823376489199998
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    42,
+                    54
+                  ],
+                  "handle_in": [
+                    70.7188069896,
+                    54
+                  ],
+                  "handle_out": [
+                    13.281193010400003,
+                    54
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -10,
+                    0
+                  ],
+                  "handle_in": [
+                    -10,
+                    29.823376489199998
+                  ],
+                  "handle_out": [
+                    -10,
+                    -29.823376489199998
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "ca69dd04",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#8D6E63",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    18,
+                    30
+                  ],
+                  "handle_in": [
+                    5.8497355044,
+                    30
+                  ],
+                  "handle_out": [
+                    30.1502644956,
+                    30
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    40,
+                    48
+                  ],
+                  "handle_in": [
+                    40,
+                    38.0588745036
+                  ],
+                  "handle_out": [
+                    40,
+                    57.9411254964
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    18,
+                    66
+                  ],
+                  "handle_in": [
+                    30.1502644956,
+                    66
+                  ],
+                  "handle_out": [
+                    5.8497355044,
+                    66
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -4,
+                    48
+                  ],
+                  "handle_in": [
+                    -4,
+                    57.9411254964
+                  ],
+                  "handle_out": [
+                    -4,
+                    38.0588745036
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "62bed59b",
+          "name": "Head",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_head",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "50a1adcd",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    56,
+                    -76
+                  ],
+                  "handle_in": [
+                    50.477152502,
+                    -76
+                  ],
+                  "handle_out": [
+                    61.522847498,
+                    -76
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    66,
+                    -62
+                  ],
+                  "handle_in": [
+                    66,
+                    -69.7319864972
+                  ],
+                  "handle_out": [
+                    66,
+                    -54.2680135028
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    56,
+                    -48
+                  ],
+                  "handle_in": [
+                    61.522847498,
+                    -48
+                  ],
+                  "handle_out": [
+                    50.477152502,
+                    -48
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    46,
+                    -62
+                  ],
+                  "handle_in": [
+                    46,
+                    -54.2680135028
+                  ],
+                  "handle_out": [
+                    46,
+                    -69.7319864972
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "d97095fb",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    56,
+                    48
+                  ],
+                  "handle_in": [
+                    50.477152502,
+                    48
+                  ],
+                  "handle_out": [
+                    61.522847498,
+                    48
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    66,
+                    62
+                  ],
+                  "handle_in": [
+                    66,
+                    54.2680135028
+                  ],
+                  "handle_out": [
+                    66,
+                    69.7319864972
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    56,
+                    76
+                  ],
+                  "handle_in": [
+                    61.522847498,
+                    76
+                  ],
+                  "handle_out": [
+                    50.477152502,
+                    76
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    46,
+                    62
+                  ],
+                  "handle_in": [
+                    46,
+                    69.7319864972
+                  ],
+                  "handle_out": [
+                    46,
+                    54.2680135028
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "9c785c71",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    58,
+                    -64
+                  ],
+                  "handle_in": [
+                    24.862915012000002,
+                    -64
+                  ],
+                  "handle_out": [
+                    91.137084988,
+                    -64
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    118,
+                    0
+                  ],
+                  "handle_in": [
+                    118,
+                    -35.3462239872
+                  ],
+                  "handle_out": [
+                    118,
+                    35.3462239872
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    58,
+                    64
+                  ],
+                  "handle_in": [
+                    91.137084988,
+                    64
+                  ],
+                  "handle_out": [
+                    24.862915012000002,
+                    64
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -2,
+                    0
+                  ],
+                  "handle_in": [
+                    -2,
+                    35.3462239872
+                  ],
+                  "handle_out": [
+                    -2,
+                    -35.3462239872
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "d745bf20",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#29262B",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    96,
+                    -60
+                  ],
+                  "handle_in": [
+                    82.7451660048,
+                    -60
+                  ],
+                  "handle_out": [
+                    109.2548339952,
+                    -60
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    120,
+                    -8
+                  ],
+                  "handle_in": [
+                    120,
+                    -36.7188069896
+                  ],
+                  "handle_out": [
+                    120,
+                    20.718806989599997
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    96,
+                    44
+                  ],
+                  "handle_in": [
+                    109.2548339952,
+                    44
+                  ],
+                  "handle_out": [
+                    82.7451660048,
+                    44
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    72,
+                    -8
+                  ],
+                  "handle_in": [
+                    72,
+                    20.718806989599997
+                  ],
+                  "handle_out": [
+                    72,
+                    -36.7188069896
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "8889df06",
+              "name": "Rectangle",
+              "closed": true,
+              "style": {
+                "fill_color": "#29262B",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": false,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    78,
+                    -28
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    83,
+                    -28
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    83,
+                    -10
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    78,
+                    -10
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "1663f6e8",
+              "name": "Rectangle",
+              "closed": true,
+              "style": {
+                "fill_color": "#29262B",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": false,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    78,
+                    10
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    83,
+                    10
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    83,
+                    28
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    78,
+                    28
+                  ],
+                  "handle_in": null,
+                  "handle_out": null,
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "c1f4c616",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#FFFFFF",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    58,
+                    -27
+                  ],
+                  "handle_in": [
+                    53.0294372518,
+                    -27
+                  ],
+                  "handle_out": [
+                    62.9705627482,
+                    -27
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    67,
+                    -18
+                  ],
+                  "handle_in": [
+                    67,
+                    -22.9705627482
+                  ],
+                  "handle_out": [
+                    67,
+                    -13.029437251800001
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    58,
+                    -9
+                  ],
+                  "handle_in": [
+                    62.9705627482,
+                    -9
+                  ],
+                  "handle_out": [
+                    53.0294372518,
+                    -9
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    49,
+                    -18
+                  ],
+                  "handle_in": [
+                    49,
+                    -13.029437251800001
+                  ],
+                  "handle_out": [
+                    49,
+                    -22.9705627482
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "887992ec",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#FFFFFF",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    58,
+                    9
+                  ],
+                  "handle_in": [
+                    53.0294372518,
+                    9
+                  ],
+                  "handle_out": [
+                    62.9705627482,
+                    9
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    67,
+                    18
+                  ],
+                  "handle_in": [
+                    67,
+                    13.029437251800001
+                  ],
+                  "handle_out": [
+                    67,
+                    22.9705627482
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    58,
+                    27
+                  ],
+                  "handle_in": [
+                    62.9705627482,
+                    27
+                  ],
+                  "handle_out": [
+                    53.0294372518,
+                    27
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    49,
+                    18
+                  ],
+                  "handle_in": [
+                    49,
+                    22.9705627482
+                  ],
+                  "handle_out": [
+                    49,
+                    13.029437251800001
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "60196250",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#1A1A2E",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": false,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    58,
+                    -22.5
+                  ],
+                  "handle_in": [
+                    55.5147186259,
+                    -22.5
+                  ],
+                  "handle_out": [
+                    60.4852813741,
+                    -22.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    62.5,
+                    -18
+                  ],
+                  "handle_in": [
+                    62.5,
+                    -20.4852813741
+                  ],
+                  "handle_out": [
+                    62.5,
+                    -15.5147186259
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    58,
+                    -13.5
+                  ],
+                  "handle_in": [
+                    60.4852813741,
+                    -13.5
+                  ],
+                  "handle_out": [
+                    55.5147186259,
+                    -13.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    53.5,
+                    -18
+                  ],
+                  "handle_in": [
+                    53.5,
+                    -15.5147186259
+                  ],
+                  "handle_out": [
+                    53.5,
+                    -20.4852813741
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "c526541e",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#1A1A2E",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": false,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    58,
+                    13.5
+                  ],
+                  "handle_in": [
+                    55.5147186259,
+                    13.5
+                  ],
+                  "handle_out": [
+                    60.4852813741,
+                    13.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    62.5,
+                    18
+                  ],
+                  "handle_in": [
+                    62.5,
+                    15.5147186259
+                  ],
+                  "handle_out": [
+                    62.5,
+                    20.4852813741
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    58,
+                    22.5
+                  ],
+                  "handle_in": [
+                    60.4852813741,
+                    22.5
+                  ],
+                  "handle_out": [
+                    55.5147186259,
+                    22.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    53.5,
+                    18
+                  ],
+                  "handle_in": [
+                    53.5,
+                    20.4852813741
+                  ],
+                  "handle_out": [
+                    53.5,
+                    15.5147186259
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "dd5f8be6",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#D49B6A",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": false,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    44,
+                    -5
+                  ],
+                  "handle_in": [
+                    41.238576251,
+                    -5
+                  ],
+                  "handle_out": [
+                    46.761423749,
+                    -5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    49,
+                    0
+                  ],
+                  "handle_in": [
+                    49,
+                    -2.761423749
+                  ],
+                  "handle_out": [
+                    49,
+                    2.761423749
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    44,
+                    5
+                  ],
+                  "handle_in": [
+                    46.761423749,
+                    5
+                  ],
+                  "handle_out": [
+                    41.238576251,
+                    5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    39,
+                    0
+                  ],
+                  "handle_in": [
+                    39,
+                    2.761423749
+                  ],
+                  "handle_out": [
+                    39,
+                    -2.761423749
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "f1d915b7",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#FF8A80",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": false,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    38,
+                    -42
+                  ],
+                  "handle_in": [
+                    32.477152502,
+                    -42
+                  ],
+                  "handle_out": [
+                    43.522847498,
+                    -42
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    48,
+                    -32
+                  ],
+                  "handle_in": [
+                    48,
+                    -37.522847498
+                  ],
+                  "handle_out": [
+                    48,
+                    -26.477152502
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    38,
+                    -22
+                  ],
+                  "handle_in": [
+                    43.522847498,
+                    -22
+                  ],
+                  "handle_out": [
+                    32.477152502,
+                    -22
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    28,
+                    -32
+                  ],
+                  "handle_in": [
+                    28,
+                    -26.477152502
+                  ],
+                  "handle_out": [
+                    28,
+                    -37.522847498
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "e065cf73",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#FF8A80",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": false,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    38,
+                    22
+                  ],
+                  "handle_in": [
+                    32.477152502,
+                    22
+                  ],
+                  "handle_out": [
+                    43.522847498,
+                    22
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    48,
+                    32
+                  ],
+                  "handle_in": [
+                    48,
+                    26.477152502
+                  ],
+                  "handle_out": [
+                    48,
+                    37.522847498
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    38,
+                    42
+                  ],
+                  "handle_in": [
+                    43.522847498,
+                    42
+                  ],
+                  "handle_out": [
+                    32.477152502,
+                    42
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    28,
+                    32
+                  ],
+                  "handle_in": [
+                    28,
+                    37.522847498
+                  ],
+                  "handle_out": [
+                    28,
+                    26.477152502
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "43b109a6",
+          "name": "Mouth Switch",
+          "layer_type": "switch",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_head",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [
+            {
+              "id": "511464f0",
+              "name": "Rest",
+              "layer_type": "vector",
+              "visible": true,
+              "locked": false,
+              "bound_bone_id": null,
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 0.0,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": 0.0,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 0.0,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 1.0,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 1.0,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "keyframes": []
+                }
+              },
+              "children": [],
+              "paths": [
+                {
+                  "id": "05aac10f",
+                  "name": "Smile",
+                  "closed": false,
+                  "style": {
+                    "fill_color": "#B71C1C",
+                    "fill_enabled": false,
+                    "stroke_color": "#39302C",
+                    "stroke_width": 3.5,
+                    "stroke_enabled": true,
+                    "opacity": 1.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        24,
+                        -14
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        17,
+                        0
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        24,
+                        14
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    }
+                  ]
+                }
+              ],
+              "point_tracks": {}
+            },
+            {
+              "id": "74e64169",
+              "name": "Chewing_A",
+              "layer_type": "vector",
+              "visible": true,
+              "locked": false,
+              "bound_bone_id": null,
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 0.0,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": 0.0,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 0.0,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 1.0,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 1.0,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "keyframes": []
+                }
+              },
+              "children": [],
+              "paths": [
+                {
+                  "id": "7deb8967",
+                  "name": "Ellipse",
+                  "closed": true,
+                  "style": {
+                    "fill_color": "#C62828",
+                    "fill_enabled": true,
+                    "stroke_color": "#39302C",
+                    "stroke_width": 3.5,
+                    "stroke_enabled": true,
+                    "opacity": 1.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        22,
+                        -14
+                      ],
+                      "handle_in": [
+                        15.9248677522,
+                        -14
+                      ],
+                      "handle_out": [
+                        28.0751322478,
+                        -14
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        33,
+                        0
+                      ],
+                      "handle_in": [
+                        33,
+                        -7.731986497199999
+                      ],
+                      "handle_out": [
+                        33,
+                        7.731986497199999
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        22,
+                        14
+                      ],
+                      "handle_in": [
+                        28.0751322478,
+                        14
+                      ],
+                      "handle_out": [
+                        15.9248677522,
+                        14
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        11,
+                        0
+                      ],
+                      "handle_in": [
+                        11,
+                        7.731986497199999
+                      ],
+                      "handle_out": [
+                        11,
+                        -7.731986497199999
+                      ],
+                      "bone_weights": {}
+                    }
+                  ]
+                }
+              ],
+              "point_tracks": {}
+            }
+          ],
+          "active_child_track": {
+            "property_name": "active_child",
+            "default_value": "511464f0",
+            "keyframes": []
+          }
+        },
+        {
+          "id": "5fcb773b",
+          "name": "Arm_R",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_uarm_r",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "1eeaed6e",
+              "name": "Ellipse",
+              "closed": true,
+              "style": {
+                "fill_color": "#F5C542",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 3.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    24,
+                    -13
+                  ],
+                  "handle_in": [
+                    8.536027005600001,
+                    -13
+                  ],
+                  "handle_out": [
+                    39.463972994399995,
+                    -13
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    52,
+                    0
+                  ],
+                  "handle_in": [
+                    52,
+                    -7.179701747399999
+                  ],
+                  "handle_out": [
+                    52,
+                    7.179701747399999
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    24,
+                    13
+                  ],
+                  "handle_in": [
+                    39.463972994399995,
+                    13
+                  ],
+                  "handle_out": [
+                    8.536027005600001,
+                    13
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -4,
+                    0
+                  ],
+                  "handle_in": [
+                    -4,
+                    7.179701747399999
+                  ],
+                  "handle_out": [
+                    -4,
+                    -7.179701747399999
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "26b2b2dc",
+          "name": "Hand_R",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "c2_hand_r",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "keyframes": []
+            }
+          },
+          "children": [],
+          "paths": [
+            {
+              "id": "5b06c549",
+              "name": "Palm",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.5,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    8,
+                    -9
+                  ],
+                  "handle_in": [
+                    2.477152502,
+                    -9
+                  ],
+                  "handle_out": [
+                    13.522847498,
+                    -9
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    18,
+                    0
+                  ],
+                  "handle_in": [
+                    18,
+                    -4.9705627482
+                  ],
+                  "handle_out": [
+                    18,
+                    4.9705627482
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    8,
+                    9
+                  ],
+                  "handle_in": [
+                    13.522847498,
+                    9
+                  ],
+                  "handle_out": [
+                    2.477152502,
+                    9
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -2,
+                    0
+                  ],
+                  "handle_in": [
+                    -2,
+                    4.9705627482
+                  ],
+                  "handle_out": [
+                    -2,
+                    -4.9705627482
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "ae2fad3c",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    21.5,
+                    -10.5
+                  ],
+                  "handle_in": [
+                    18.4624338761,
+                    -10.5
+                  ],
+                  "handle_out": [
+                    24.5375661239,
+                    -10.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    27.0,
+                    -8
+                  ],
+                  "handle_in": [
+                    27.0,
+                    -9.3807118745
+                  ],
+                  "handle_out": [
+                    27.0,
+                    -6.6192881255
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    21.5,
+                    -5.5
+                  ],
+                  "handle_in": [
+                    24.5375661239,
+                    -5.5
+                  ],
+                  "handle_out": [
+                    18.4624338761,
+                    -5.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    16.0,
+                    -8
+                  ],
+                  "handle_in": [
+                    16.0,
+                    -6.6192881255
+                  ],
+                  "handle_out": [
+                    16.0,
+                    -9.3807118745
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "02caf861",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    22.55,
+                    -6.5
+                  ],
+                  "handle_in": [
+                    18.60116403893,
+                    -6.5
+                  ],
+                  "handle_out": [
+                    26.49883596107,
+                    -6.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    29.700000000000003,
+                    -4
+                  ],
+                  "handle_in": [
+                    29.700000000000003,
+                    -5.3807118745
+                  ],
+                  "handle_out": [
+                    29.700000000000003,
+                    -2.6192881255
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    22.55,
+                    -1.5
+                  ],
+                  "handle_in": [
+                    26.49883596107,
+                    -1.5
+                  ],
+                  "handle_out": [
+                    18.60116403893,
+                    -1.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    15.4,
+                    -4
+                  ],
+                  "handle_in": [
+                    15.4,
+                    -2.6192881255
+                  ],
+                  "handle_out": [
+                    15.4,
+                    -5.3807118745
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "d9429c32",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    22.9,
+                    -2.5
+                  ],
+                  "handle_in": [
+                    18.64740742654,
+                    -2.5
+                  ],
+                  "handle_out": [
+                    27.152592573459998,
+                    -2.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    30.6,
+                    0
+                  ],
+                  "handle_in": [
+                    30.6,
+                    -1.3807118745
+                  ],
+                  "handle_out": [
+                    30.6,
+                    1.3807118745
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    22.9,
+                    2.5
+                  ],
+                  "handle_in": [
+                    27.152592573459998,
+                    2.5
+                  ],
+                  "handle_out": [
+                    18.64740742654,
+                    2.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    15.199999999999998,
+                    0
+                  ],
+                  "handle_in": [
+                    15.199999999999998,
+                    1.3807118745
+                  ],
+                  "handle_out": [
+                    15.199999999999998,
+                    -1.3807118745
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "b290ab82",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    22.55,
+                    1.5
+                  ],
+                  "handle_in": [
+                    18.60116403893,
+                    1.5
+                  ],
+                  "handle_out": [
+                    26.49883596107,
+                    1.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    29.700000000000003,
+                    4
+                  ],
+                  "handle_in": [
+                    29.700000000000003,
+                    2.6192881255
+                  ],
+                  "handle_out": [
+                    29.700000000000003,
+                    5.3807118745
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    22.55,
+                    6.5
+                  ],
+                  "handle_in": [
+                    26.49883596107,
+                    6.5
+                  ],
+                  "handle_out": [
+                    18.60116403893,
+                    6.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    15.4,
+                    4
+                  ],
+                  "handle_in": [
+                    15.4,
+                    5.3807118745
+                  ],
+                  "handle_out": [
+                    15.4,
+                    2.6192881255
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "d3cb0c5e",
+              "name": "Finger",
+              "closed": true,
+              "style": {
+                "fill_color": "#F6C998",
+                "fill_enabled": true,
+                "stroke_color": "#39302C",
+                "stroke_width": 2.0,
+                "stroke_enabled": true,
+                "opacity": 1.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    21.85,
+                    5.5
+                  ],
+                  "handle_in": [
+                    18.508677263710002,
+                    5.5
+                  ],
+                  "handle_out": [
+                    25.19132273629,
+                    5.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    27.900000000000002,
+                    8
+                  ],
+                  "handle_in": [
+                    27.900000000000002,
+                    6.6192881255
+                  ],
+                  "handle_out": [
+                    27.900000000000002,
+                    9.3807118745
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    21.85,
+                    10.5
+                  ],
+                  "handle_in": [
+                    25.19132273629,
+                    10.5
+                  ],
+                  "handle_out": [
+                    18.508677263710002,
+                    10.5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    15.8,
+                    8
+                  ],
+                  "handle_in": [
+                    15.8,
+                    9.3807118745
+                  ],
+                  "handle_out": [
+                    15.8,
+                    6.6192881255
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        }
+      ],
+      "bones": [
+        {
+          "id": "c2_hip",
+          "name": "Hip",
+          "parent_id": null,
+          "position": [
+            0,
+            0
+          ],
+          "angle": -90,
+          "length": 38,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_spine",
+          "name": "Spine",
+          "parent_id": "c2_hip",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 0,
+          "length": 82,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_head",
+          "name": "Head",
+          "parent_id": "c2_spine",
+          "position": [
+            8,
+            0
+          ],
+          "angle": 0,
+          "length": 120,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_uarm_l",
+          "name": "UpperArm_L",
+          "parent_id": "c2_spine",
+          "position": [
+            -18,
+            -42
+          ],
+          "angle": -140,
+          "length": 46,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_hand_l",
+          "name": "Hand_L",
+          "parent_id": "c2_uarm_l",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 0,
+          "length": 24,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_uarm_r",
+          "name": "UpperArm_R",
+          "parent_id": "c2_spine",
+          "position": [
+            -18,
+            42
+          ],
+          "angle": 140,
+          "length": 46,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_hand_r",
+          "name": "Hand_R",
+          "parent_id": "c2_uarm_r",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 0,
+          "length": 24,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_leg_l",
+          "name": "Leg_L",
+          "parent_id": "c2_hip",
+          "position": [
+            0,
+            -24
+          ],
+          "angle": 180,
+          "length": 74,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_foot_l",
+          "name": "Foot_L",
+          "parent_id": "c2_leg_l",
+          "position": [
+            0,
+            0
+          ],
+          "angle": -90,
+          "length": 26,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_leg_r",
+          "name": "Leg_R",
+          "parent_id": "c2_hip",
+          "position": [
+            0,
+            24
+          ],
+          "angle": 180,
+          "length": 74,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "c2_foot_r",
+          "name": "Foot_R",
+          "parent_id": "c2_leg_r",
+          "position": [
+            0,
+            0
+          ],
+          "angle": -90,
+          "length": 26,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        }
+      ],
+      "bone_tracks": {}
+    }
+  ]
+}

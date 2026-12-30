@@ -1,0 +1,5348 @@
+{
+  "version": "1.0",
+  "id": "918dba7f",
+  "name": "Project 66",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 1440,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "noise_amp": {
+      "property_name": "noise_amp",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "layer_order_track": {
+    "property_name": "layer_order",
+    "default_value": "",
+    "loop_mode": "none",
+    "interval": 1,
+    "keyframes": []
+  },
+  "markers": {},
+  "subtitles": [],
+  "subtitle_speakers": {},
+  "subtitle_switches": {},
+  "subtitle_voices": {},
+  "beat_frames": [],
+  "dof_enabled": false,
+  "dof_focus_z": 0.0,
+  "dof_range": 250.0,
+  "video_volume": 1.0,
+  "voice_volume": 1.0,
+  "bg_volume": 1.0,
+  "sfx_volume": 1.0,
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "40ba58a8",
+      "name": "Vector Layer",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "clip_start_frame": 0,
+      "clip_end_frame": 0,
+      "chroma_key_enabled": false,
+      "chroma_key_color": "#00B140",
+      "chroma_key_tolerance": 0.28,
+      "chroma_key_softness": 0.12,
+      "face_smooth": 0.0,
+      "face_brighten": 0.0,
+      "color_lut": "none",
+      "color_exposure": 0.0,
+      "color_contrast": 0.0,
+      "color_saturation": 0.0,
+      "color_temperature": 0.0,
+      "color_highlights": 0.0,
+      "color_shadows": 0.0,
+      "color_brilliance": 0.0,
+      "color_sharpen": 0.0,
+      "color_clarity": 0.0,
+      "color_whites": 0.0,
+      "color_blacks": 0.0,
+      "color_hue": 0.0,
+      "color_fade": 0.0,
+      "color_vignette": 0.0,
+      "color_grain": 0.0,
+      "displacement_strength": 0.0,
+      "repeat_mode": "none",
+      "repeat_count": 8,
+      "repeat_radius": 0.0,
+      "repeat_cols": 3,
+      "repeat_rows": 3,
+      "repeat_spacing_x": 160.0,
+      "repeat_spacing_y": 160.0,
+      "repeat_mirror_axis": "x",
+      "label_color": "",
+      "solo": false,
+      "tags": [],
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "extrude_3d_depth": 0.0,
+      "face_camera": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "shadow_offset": 14.0,
+      "shadow_blur": 12.0,
+      "shadow_color": "#000000",
+      "shadow_direction": -45.0,
+      "shadow_opacity": 0.45,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "shading_offset": 18.0,
+      "shading_blur": 10.0,
+      "shading_color": "#000000",
+      "shading_direction": 315.0,
+      "shading_inverted": false,
+      "shading_contraction": 0.0,
+      "outline_enabled": false,
+      "outline_width": 5.0,
+      "outline_color": "#FFFFFF",
+      "outline_opacity": 1.0,
+      "fill_overlay_enabled": false,
+      "fill_overlay_color": "#38BDF8",
+      "fill_overlay_opacity": 0.7,
+      "fill_overlay_mode": "normal",
+      "gradient_overlay_enabled": false,
+      "gradient_overlay_start": "#38BDF8",
+      "gradient_overlay_end": "#8B5CF6",
+      "gradient_overlay_angle": 90.0,
+      "gradient_overlay_opacity": 0.65,
+      "outer_glow_enabled": false,
+      "outer_glow_color": "#38BDF8",
+      "outer_glow_radius": 18.0,
+      "outer_glow_intensity": 0.85,
+      "rim_light_enabled": false,
+      "rim_light_color": "#FFF3B0",
+      "rim_light_angle": 135.0,
+      "rim_light_width": 10.0,
+      "rim_light_blur": 8.0,
+      "rim_light_intensity": 0.85,
+      "inner_glow_enabled": false,
+      "inner_glow_color": "#FFFFFF",
+      "inner_glow_radius": 12.0,
+      "inner_glow_intensity": 0.65,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "clip_children": false,
+      "matte_layer_id": null,
+      "matte_mode": "none",
+      "mask_strokes": [],
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "motion_timing": {},
+      "children": [],
+      "backdrop_blur": 0.0,
+      "paths": [],
+      "point_tracks": {}
+    },
+    {
+      "id": "4646a8d5",
+      "name": "\ud83d\ude97 \u17a1\u17b6\u1793 (Sedan Car)",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "clip_start_frame": 0,
+      "clip_end_frame": 0,
+      "chroma_key_enabled": false,
+      "chroma_key_color": "#00B140",
+      "chroma_key_tolerance": 0.28,
+      "chroma_key_softness": 0.12,
+      "face_smooth": 0.0,
+      "face_brighten": 0.0,
+      "color_lut": "none",
+      "color_exposure": 0.0,
+      "color_contrast": 0.0,
+      "color_saturation": 0.0,
+      "color_temperature": 0.0,
+      "color_highlights": 0.0,
+      "color_shadows": 0.0,
+      "color_brilliance": 0.0,
+      "color_sharpen": 0.0,
+      "color_clarity": 0.0,
+      "color_whites": 0.0,
+      "color_blacks": 0.0,
+      "color_hue": 0.0,
+      "color_fade": 0.0,
+      "color_vignette": 0.0,
+      "color_grain": 0.0,
+      "displacement_strength": 0.0,
+      "repeat_mode": "none",
+      "repeat_count": 8,
+      "repeat_radius": 0.0,
+      "repeat_cols": 3,
+      "repeat_rows": 3,
+      "repeat_spacing_x": 160.0,
+      "repeat_spacing_y": 160.0,
+      "repeat_mirror_axis": "x",
+      "label_color": "",
+      "solo": false,
+      "tags": [],
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "extrude_3d_depth": 0.0,
+      "face_camera": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "shadow_offset": 14.0,
+      "shadow_blur": 12.0,
+      "shadow_color": "#000000",
+      "shadow_direction": -45.0,
+      "shadow_opacity": 0.45,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "shading_offset": 18.0,
+      "shading_blur": 10.0,
+      "shading_color": "#000000",
+      "shading_direction": 315.0,
+      "shading_inverted": false,
+      "shading_contraction": 0.0,
+      "outline_enabled": false,
+      "outline_width": 5.0,
+      "outline_color": "#ffffff",
+      "outline_opacity": 1.0,
+      "fill_overlay_enabled": false,
+      "fill_overlay_color": "#38bdf8",
+      "fill_overlay_opacity": 0.7,
+      "fill_overlay_mode": "normal",
+      "gradient_overlay_enabled": false,
+      "gradient_overlay_start": "#38bdf8",
+      "gradient_overlay_end": "#8b5cf6",
+      "gradient_overlay_angle": 90.0,
+      "gradient_overlay_opacity": 0.65,
+      "outer_glow_enabled": false,
+      "outer_glow_color": "#38bdf8",
+      "outer_glow_radius": 18.0,
+      "outer_glow_intensity": 0.85,
+      "rim_light_enabled": false,
+      "rim_light_color": "#fff3b0",
+      "rim_light_angle": 135.0,
+      "rim_light_width": 10.0,
+      "rim_light_blur": 8.0,
+      "rim_light_intensity": 0.85,
+      "inner_glow_enabled": false,
+      "inner_glow_color": "#ffffff",
+      "inner_glow_radius": 12.0,
+      "inner_glow_intensity": 0.65,
+      "motion_blur": true,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "clip_children": false,
+      "matte_layer_id": null,
+      "matte_mode": "none",
+      "mask_strokes": [],
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 149.12870235018278,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 149.12870235018278,
+              "interpolation": "ease_out",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 57,
+              "value": 813.1594670777048,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 306.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 306.0,
+              "interpolation": "ease_out",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 57,
+              "value": 306.00000000000006,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 80,
+              "value": 1.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "motion_timing": {},
+      "children": [],
+      "backdrop_blur": 0.0,
+      "paths": [
+        {
+          "id": "8efbe963",
+          "name": "Shadow",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#0F172A",
+            "fill_enabled": true,
+            "stroke_color": "#1E293B",
+            "stroke_width": 2.6,
+            "stroke_enabled": false,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 0.22,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#0F172A",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                0,
+                30
+              ],
+              "handle_in": [
+                -72.90158697359999,
+                30
+              ],
+              "handle_out": [
+                72.90158697359999,
+                30
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                132,
+                42
+              ],
+              "handle_in": [
+                132,
+                35.3725830024
+              ],
+              "handle_out": [
+                132,
+                48.6274169976
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                0,
+                54
+              ],
+              "handle_in": [
+                72.90158697359999,
+                54
+              ],
+              "handle_out": [
+                -72.90158697359999,
+                54
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -132,
+                42
+              ],
+              "handle_in": [
+                -132,
+                48.6274169976
+              ],
+              "handle_out": [
+                -132,
+                35.3725830024
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "cb061e68",
+          "name": "Chassis",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#2563EB",
+            "fill_enabled": true,
+            "stroke_color": "#1E3A8A",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#1D4ED8",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -124.0,
+                24.0
+              ],
+              "handle_in": [
+                -69.88,
+                30.6
+              ],
+              "handle_out": [
+                -178.12,
+                17.4
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -122.0,
+                -6.0
+              ],
+              "handle_in": [
+                -129.04,
+                2.3599999999999994
+              ],
+              "handle_out": [
+                -114.96,
+                -14.36
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -92.0,
+                -14.0
+              ],
+              "handle_in": [
+                -138.2,
+                -12.24
+              ],
+              "handle_out": [
+                -45.8,
+                -15.76
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                88.0,
+                -14.0
+              ],
+              "handle_in": [
+                40.48,
+                -16.64
+              ],
+              "handle_out": [
+                135.52,
+                -11.36
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                124.0,
+                -2.0
+              ],
+              "handle_in": [
+                116.08,
+                -10.36
+              ],
+              "handle_out": [
+                131.92,
+                6.359999999999999
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                124.0,
+                24.0
+              ],
+              "handle_in": [
+                178.56,
+                18.28
+              ],
+              "handle_out": [
+                69.44,
+                29.72
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "6a20886f",
+          "name": "Cabin",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#2563EB",
+            "fill_enabled": true,
+            "stroke_color": "#1E3A8A",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#1D4ED8",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -72.0,
+                -12.0
+              ],
+              "handle_in": [
+                -46.04,
+                -4.08
+              ],
+              "handle_out": [
+                -97.96000000000001,
+                -19.92
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -44.0,
+                -48.0
+              ],
+              "handle_in": [
+                -68.2,
+                -40.08
+              ],
+              "handle_out": [
+                -19.8,
+                -55.92
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                38.0,
+                -48.0
+              ],
+              "handle_in": [
+                12.04,
+                -55.92
+              ],
+              "handle_out": [
+                63.96,
+                -40.08
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                74.0,
+                -12.0
+              ],
+              "handle_in": [
+                98.2,
+                -19.92
+              ],
+              "handle_out": [
+                49.8,
+                -4.08
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "fdde4bad",
+          "name": "WinRear",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#BAE6FD",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 2.4,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#7DD3FC",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -60.0,
+                -14.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -38.0,
+                -41.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -4.0,
+                -41.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -4.0,
+                -14.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "c4b7d1cb",
+          "name": "WinFront",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#BAE6FD",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 2.4,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#7DD3FC",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                4.0,
+                -14.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                4.0,
+                -41.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                34.0,
+                -41.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                62.0,
+                -14.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "6900195e",
+          "name": "RearBumper",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -128,
+                12
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -112,
+                12
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -112,
+                24
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -128,
+                24
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "d8ba7901",
+          "name": "FrontBumper",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                112,
+                12
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                130,
+                12
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                130,
+                24
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                112,
+                24
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "984db355",
+          "name": "TailLight",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#EF4444",
+            "fill_enabled": true,
+            "stroke_color": "#7F1D1D",
+            "stroke_width": 1.5,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": true,
+            "glow_color": "#EF4444",
+            "glow_width": 10.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#EF4444",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -118,
+                -8
+              ],
+              "handle_in": [
+                -121.8659932486,
+                -8
+              ],
+              "handle_out": [
+                -114.1340067514,
+                -8
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -111,
+                -2
+              ],
+              "handle_in": [
+                -111,
+                -5.3137084988
+              ],
+              "handle_out": [
+                -111,
+                1.3137084987999996
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -118,
+                4
+              ],
+              "handle_in": [
+                -114.1340067514,
+                4
+              ],
+              "handle_out": [
+                -121.8659932486,
+                4
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -125,
+                -2
+              ],
+              "handle_in": [
+                -125,
+                1.3137084987999996
+              ],
+              "handle_out": [
+                -125,
+                -5.3137084988
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "60d9106a",
+          "name": "HeadLight",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#FEF08A",
+            "fill_enabled": true,
+            "stroke_color": "#CA8A04",
+            "stroke_width": 1.5,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": true,
+            "glow_color": "#FDE047",
+            "glow_width": 14.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#FEF08A",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                118,
+                -6
+              ],
+              "handle_in": [
+                113.5817220016,
+                -6
+              ],
+              "handle_out": [
+                122.4182779984,
+                -6
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                126,
+                0
+              ],
+              "handle_in": [
+                126,
+                -3.3137084987999996
+              ],
+              "handle_out": [
+                126,
+                3.3137084987999996
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                118,
+                6
+              ],
+              "handle_in": [
+                122.4182779984,
+                6
+              ],
+              "handle_out": [
+                113.5817220016,
+                6
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                110,
+                0
+              ],
+              "handle_in": [
+                110,
+                3.3137084987999996
+              ],
+              "handle_out": [
+                110,
+                -3.3137084987999996
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "45f0797d",
+          "name": "Handle",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -12,
+                -2
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                2,
+                -2
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                2,
+                2
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -12,
+                2
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "646d5d78",
+          "name": "Tire",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#1E293B",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 2.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#334155",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -74,
+                2
+              ],
+              "handle_in": [
+                -87.2548339952,
+                2
+              ],
+              "handle_out": [
+                -60.7451660048,
+                2
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -50,
+                26
+              ],
+              "handle_in": [
+                -50,
+                12.745166004800002
+              ],
+              "handle_out": [
+                -50,
+                39.2548339952
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -74,
+                50
+              ],
+              "handle_in": [
+                -60.7451660048,
+                50
+              ],
+              "handle_out": [
+                -87.2548339952,
+                50
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -98,
+                26
+              ],
+              "handle_in": [
+                -98,
+                39.2548339952
+              ],
+              "handle_out": [
+                -98,
+                12.745166004800002
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "5fbb6879",
+          "name": "Rim",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -74,
+                11.120000000000001
+              ],
+              "handle_in": [
+                -82.217997077024,
+                11.120000000000001
+              ],
+              "handle_out": [
+                -65.782002922976,
+                11.120000000000001
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -59.120000000000005,
+                26
+              ],
+              "handle_in": [
+                -59.120000000000005,
+                17.782002922976
+              ],
+              "handle_out": [
+                -59.120000000000005,
+                34.217997077023995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -74,
+                40.879999999999995
+              ],
+              "handle_in": [
+                -65.782002922976,
+                40.879999999999995
+              ],
+              "handle_out": [
+                -82.217997077024,
+                40.879999999999995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -88.88,
+                26
+              ],
+              "handle_in": [
+                -88.88,
+                34.217997077023995
+              ],
+              "handle_out": [
+                -88.88,
+                17.782002922976
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "9484bd9e",
+          "name": "Spoke0",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -87.44,
+                26.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -60.56,
+                26.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "96bff725",
+          "name": "Spoke1",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -84.8731884043993,
+                18.10016620918916
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -63.12681159560071,
+                33.89983379081084
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "09f560d8",
+          "name": "Spoke2",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -78.15318840439929,
+                13.217800420993136
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -69.84681159560071,
+                38.782199579006864
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "9b18fac6",
+          "name": "Spoke3",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -69.84681159560071,
+                13.217800420993134
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -78.15318840439929,
+                38.782199579006864
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "450b3c12",
+          "name": "Spoke4",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -63.12681159560071,
+                18.100166209189158
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -84.87318840439929,
+                33.89983379081084
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "582c571a",
+          "name": "Hub",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#475569",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 1.5,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#475569",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -74,
+                21.2
+              ],
+              "handle_in": [
+                -76.65096679904,
+                21.2
+              ],
+              "handle_out": [
+                -71.34903320096,
+                21.2
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -69.2,
+                26
+              ],
+              "handle_in": [
+                -69.2,
+                23.34903320096
+              ],
+              "handle_out": [
+                -69.2,
+                28.65096679904
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -74,
+                30.8
+              ],
+              "handle_in": [
+                -71.34903320096,
+                30.8
+              ],
+              "handle_out": [
+                -76.65096679904,
+                30.8
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -78.8,
+                26
+              ],
+              "handle_in": [
+                -78.8,
+                28.65096679904
+              ],
+              "handle_out": [
+                -78.8,
+                23.34903320096
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "8d02497b",
+          "name": "Tire",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#1E293B",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 2.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#334155",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                74,
+                2
+              ],
+              "handle_in": [
+                60.7451660048,
+                2
+              ],
+              "handle_out": [
+                87.2548339952,
+                2
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                98,
+                26
+              ],
+              "handle_in": [
+                98,
+                12.745166004800002
+              ],
+              "handle_out": [
+                98,
+                39.2548339952
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                74,
+                50
+              ],
+              "handle_in": [
+                87.2548339952,
+                50
+              ],
+              "handle_out": [
+                60.7451660048,
+                50
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                50,
+                26
+              ],
+              "handle_in": [
+                50,
+                39.2548339952
+              ],
+              "handle_out": [
+                50,
+                12.745166004800002
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "41991c1e",
+          "name": "Rim",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                74,
+                11.120000000000001
+              ],
+              "handle_in": [
+                65.782002922976,
+                11.120000000000001
+              ],
+              "handle_out": [
+                82.217997077024,
+                11.120000000000001
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                88.88,
+                26
+              ],
+              "handle_in": [
+                88.88,
+                17.782002922976
+              ],
+              "handle_out": [
+                88.88,
+                34.217997077023995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                74,
+                40.879999999999995
+              ],
+              "handle_in": [
+                82.217997077024,
+                40.879999999999995
+              ],
+              "handle_out": [
+                65.782002922976,
+                40.879999999999995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                59.120000000000005,
+                26
+              ],
+              "handle_in": [
+                59.120000000000005,
+                34.217997077023995
+              ],
+              "handle_out": [
+                59.120000000000005,
+                17.782002922976
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "7aaa1c25",
+          "name": "Spoke0",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                60.56,
+                26.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                87.44,
+                26.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "a2414104",
+          "name": "Spoke1",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                63.12681159560071,
+                18.10016620918916
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                84.8731884043993,
+                33.89983379081084
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "c84b0602",
+          "name": "Spoke2",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                69.84681159560071,
+                13.217800420993136
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                78.15318840439929,
+                38.782199579006864
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "4ee0b432",
+          "name": "Spoke3",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                78.15318840439929,
+                13.217800420993134
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                69.84681159560071,
+                38.782199579006864
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "931e92c7",
+          "name": "Spoke4",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                84.87318840439929,
+                18.100166209189158
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                63.12681159560071,
+                33.89983379081084
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "a550614f",
+          "name": "Hub",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#475569",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 1.5,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#475569",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                74,
+                21.2
+              ],
+              "handle_in": [
+                71.34903320096,
+                21.2
+              ],
+              "handle_out": [
+                76.65096679904,
+                21.2
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                78.8,
+                26
+              ],
+              "handle_in": [
+                78.8,
+                23.34903320096
+              ],
+              "handle_out": [
+                78.8,
+                28.65096679904
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                74,
+                30.8
+              ],
+              "handle_in": [
+                76.65096679904,
+                30.8
+              ],
+              "handle_out": [
+                71.34903320096,
+                30.8
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                69.2,
+                26
+              ],
+              "handle_in": [
+                69.2,
+                28.65096679904
+              ],
+              "handle_out": [
+                69.2,
+                23.34903320096
+              ],
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {}
+    },
+    {
+      "id": "715bfe77",
+      "name": "\ud83d\ude97 \u17a1\u17b6\u1793 (Sedan Car)",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "clip_start_frame": 0,
+      "clip_end_frame": 0,
+      "chroma_key_enabled": false,
+      "chroma_key_color": "#00B140",
+      "chroma_key_tolerance": 0.28,
+      "chroma_key_softness": 0.12,
+      "face_smooth": 0.0,
+      "face_brighten": 0.0,
+      "color_lut": "none",
+      "color_exposure": 0.0,
+      "color_contrast": 0.0,
+      "color_saturation": 0.0,
+      "color_temperature": 0.0,
+      "color_highlights": 0.0,
+      "color_shadows": 0.0,
+      "color_brilliance": 0.0,
+      "color_sharpen": 0.0,
+      "color_clarity": 0.0,
+      "color_whites": 0.0,
+      "color_blacks": 0.0,
+      "color_hue": 0.0,
+      "color_fade": 0.0,
+      "color_vignette": 0.0,
+      "color_grain": 0.0,
+      "displacement_strength": 0.0,
+      "repeat_mode": "none",
+      "repeat_count": 8,
+      "repeat_radius": 0.0,
+      "repeat_cols": 3,
+      "repeat_rows": 3,
+      "repeat_spacing_x": 160.0,
+      "repeat_spacing_y": 160.0,
+      "repeat_mirror_axis": "x",
+      "label_color": "",
+      "solo": false,
+      "tags": [],
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "extrude_3d_depth": 0.0,
+      "face_camera": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "shadow_offset": 14.0,
+      "shadow_blur": 12.0,
+      "shadow_color": "#000000",
+      "shadow_direction": -45.0,
+      "shadow_opacity": 0.45,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "shading_offset": 18.0,
+      "shading_blur": 10.0,
+      "shading_color": "#000000",
+      "shading_direction": 315.0,
+      "shading_inverted": false,
+      "shading_contraction": 0.0,
+      "outline_enabled": false,
+      "outline_width": 5.0,
+      "outline_color": "#FFFFFF",
+      "outline_opacity": 1.0,
+      "fill_overlay_enabled": false,
+      "fill_overlay_color": "#38BDF8",
+      "fill_overlay_opacity": 0.7,
+      "fill_overlay_mode": "normal",
+      "gradient_overlay_enabled": false,
+      "gradient_overlay_start": "#38BDF8",
+      "gradient_overlay_end": "#8B5CF6",
+      "gradient_overlay_angle": 90.0,
+      "gradient_overlay_opacity": 0.65,
+      "outer_glow_enabled": false,
+      "outer_glow_color": "#38BDF8",
+      "outer_glow_radius": 18.0,
+      "outer_glow_intensity": 0.85,
+      "rim_light_enabled": false,
+      "rim_light_color": "#FFF3B0",
+      "rim_light_angle": 135.0,
+      "rim_light_width": 10.0,
+      "rim_light_blur": 8.0,
+      "rim_light_intensity": 0.85,
+      "inner_glow_enabled": false,
+      "inner_glow_color": "#FFFFFF",
+      "inner_glow_radius": 12.0,
+      "inner_glow_intensity": 0.65,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "clip_children": false,
+      "matte_layer_id": null,
+      "matte_mode": "none",
+      "mask_strokes": [],
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 149.12870235018278,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 149.12870235018278,
+              "interpolation": "ease_in",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 57,
+              "value": 813.1594670777048,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 153.62921328681125,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 153.62921328681125,
+              "interpolation": "ease_in",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 57,
+              "value": 153.62921328681134,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "motion_timing": {},
+      "children": [],
+      "backdrop_blur": 0.0,
+      "paths": [
+        {
+          "id": "97bbd166",
+          "name": "Shadow",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#0F172A",
+            "fill_enabled": true,
+            "stroke_color": "#1E293B",
+            "stroke_width": 2.6,
+            "stroke_enabled": false,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 0.22,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#0F172A",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                0,
+                30
+              ],
+              "handle_in": [
+                -72.90158697359999,
+                30
+              ],
+              "handle_out": [
+                72.90158697359999,
+                30
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                132,
+                42
+              ],
+              "handle_in": [
+                132,
+                35.3725830024
+              ],
+              "handle_out": [
+                132,
+                48.6274169976
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                0,
+                54
+              ],
+              "handle_in": [
+                72.90158697359999,
+                54
+              ],
+              "handle_out": [
+                -72.90158697359999,
+                54
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -132,
+                42
+              ],
+              "handle_in": [
+                -132,
+                48.6274169976
+              ],
+              "handle_out": [
+                -132,
+                35.3725830024
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "4f1b08f8",
+          "name": "Chassis",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#2563EB",
+            "fill_enabled": true,
+            "stroke_color": "#1E3A8A",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#1D4ED8",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -124.0,
+                24.0
+              ],
+              "handle_in": [
+                -69.88,
+                30.6
+              ],
+              "handle_out": [
+                -178.12,
+                17.4
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -122.0,
+                -6.0
+              ],
+              "handle_in": [
+                -129.04,
+                2.3599999999999994
+              ],
+              "handle_out": [
+                -114.96,
+                -14.36
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -92.0,
+                -14.0
+              ],
+              "handle_in": [
+                -138.2,
+                -12.24
+              ],
+              "handle_out": [
+                -45.8,
+                -15.76
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                88.0,
+                -14.0
+              ],
+              "handle_in": [
+                40.48,
+                -16.64
+              ],
+              "handle_out": [
+                135.52,
+                -11.36
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                124.0,
+                -2.0
+              ],
+              "handle_in": [
+                116.08,
+                -10.36
+              ],
+              "handle_out": [
+                131.92,
+                6.359999999999999
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                124.0,
+                24.0
+              ],
+              "handle_in": [
+                178.56,
+                18.28
+              ],
+              "handle_out": [
+                69.44,
+                29.72
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "e976f59e",
+          "name": "Cabin",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#2563EB",
+            "fill_enabled": true,
+            "stroke_color": "#1E3A8A",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#1D4ED8",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -72.0,
+                -12.0
+              ],
+              "handle_in": [
+                -46.04,
+                -4.08
+              ],
+              "handle_out": [
+                -97.96000000000001,
+                -19.92
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -44.0,
+                -48.0
+              ],
+              "handle_in": [
+                -68.2,
+                -40.08
+              ],
+              "handle_out": [
+                -19.8,
+                -55.92
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                38.0,
+                -48.0
+              ],
+              "handle_in": [
+                12.04,
+                -55.92
+              ],
+              "handle_out": [
+                63.96,
+                -40.08
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                74.0,
+                -12.0
+              ],
+              "handle_in": [
+                98.2,
+                -19.92
+              ],
+              "handle_out": [
+                49.8,
+                -4.08
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "34870164",
+          "name": "WinRear",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#BAE6FD",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 2.4,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#7DD3FC",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -60.0,
+                -14.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -38.0,
+                -41.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -4.0,
+                -41.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -4.0,
+                -14.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "55e24e7b",
+          "name": "WinFront",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#BAE6FD",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 2.4,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#7DD3FC",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                4.0,
+                -14.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                4.0,
+                -41.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                34.0,
+                -41.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                62.0,
+                -14.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "b2e5b7ea",
+          "name": "RearBumper",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -128,
+                12
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -112,
+                12
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -112,
+                24
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -128,
+                24
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "f32243f4",
+          "name": "FrontBumper",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                112,
+                12
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                130,
+                12
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                130,
+                24
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                112,
+                24
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "270cab0d",
+          "name": "TailLight",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#EF4444",
+            "fill_enabled": true,
+            "stroke_color": "#7F1D1D",
+            "stroke_width": 1.5,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": true,
+            "glow_color": "#EF4444",
+            "glow_width": 10.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#EF4444",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -118,
+                -8
+              ],
+              "handle_in": [
+                -121.8659932486,
+                -8
+              ],
+              "handle_out": [
+                -114.1340067514,
+                -8
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -111,
+                -2
+              ],
+              "handle_in": [
+                -111,
+                -5.3137084988
+              ],
+              "handle_out": [
+                -111,
+                1.3137084987999996
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -118,
+                4
+              ],
+              "handle_in": [
+                -114.1340067514,
+                4
+              ],
+              "handle_out": [
+                -121.8659932486,
+                4
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -125,
+                -2
+              ],
+              "handle_in": [
+                -125,
+                1.3137084987999996
+              ],
+              "handle_out": [
+                -125,
+                -5.3137084988
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "55f0086f",
+          "name": "HeadLight",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#FEF08A",
+            "fill_enabled": true,
+            "stroke_color": "#CA8A04",
+            "stroke_width": 1.5,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": true,
+            "glow_color": "#FDE047",
+            "glow_width": 14.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#FEF08A",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                118,
+                -6
+              ],
+              "handle_in": [
+                113.5817220016,
+                -6
+              ],
+              "handle_out": [
+                122.4182779984,
+                -6
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                126,
+                0
+              ],
+              "handle_in": [
+                126,
+                -3.3137084987999996
+              ],
+              "handle_out": [
+                126,
+                3.3137084987999996
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                118,
+                6
+              ],
+              "handle_in": [
+                122.4182779984,
+                6
+              ],
+              "handle_out": [
+                113.5817220016,
+                6
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                110,
+                0
+              ],
+              "handle_in": [
+                110,
+                3.3137084987999996
+              ],
+              "handle_out": [
+                110,
+                -3.3137084987999996
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "5e21c22c",
+          "name": "Handle",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -12,
+                -2
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                2,
+                -2
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                2,
+                2
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -12,
+                2
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "ac97bc5e",
+          "name": "Tire",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#1E293B",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 2.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#334155",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -74,
+                2
+              ],
+              "handle_in": [
+                -87.2548339952,
+                2
+              ],
+              "handle_out": [
+                -60.7451660048,
+                2
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -50,
+                26
+              ],
+              "handle_in": [
+                -50,
+                12.745166004800002
+              ],
+              "handle_out": [
+                -50,
+                39.2548339952
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -74,
+                50
+              ],
+              "handle_in": [
+                -60.7451660048,
+                50
+              ],
+              "handle_out": [
+                -87.2548339952,
+                50
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -98,
+                26
+              ],
+              "handle_in": [
+                -98,
+                39.2548339952
+              ],
+              "handle_out": [
+                -98,
+                12.745166004800002
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "ab4c3763",
+          "name": "Rim",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -74,
+                11.120000000000001
+              ],
+              "handle_in": [
+                -82.217997077024,
+                11.120000000000001
+              ],
+              "handle_out": [
+                -65.782002922976,
+                11.120000000000001
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -59.120000000000005,
+                26
+              ],
+              "handle_in": [
+                -59.120000000000005,
+                17.782002922976
+              ],
+              "handle_out": [
+                -59.120000000000005,
+                34.217997077023995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -74,
+                40.879999999999995
+              ],
+              "handle_in": [
+                -65.782002922976,
+                40.879999999999995
+              ],
+              "handle_out": [
+                -82.217997077024,
+                40.879999999999995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -88.88,
+                26
+              ],
+              "handle_in": [
+                -88.88,
+                34.217997077023995
+              ],
+              "handle_out": [
+                -88.88,
+                17.782002922976
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "9c5ec297",
+          "name": "Spoke0",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -87.44,
+                26.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -60.56,
+                26.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "2657a6bb",
+          "name": "Spoke1",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -84.8731884043993,
+                18.10016620918916
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -63.12681159560071,
+                33.89983379081084
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "5c0f19ba",
+          "name": "Spoke2",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -78.15318840439929,
+                13.217800420993136
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -69.84681159560071,
+                38.782199579006864
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "e4cf36a9",
+          "name": "Spoke3",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -69.84681159560071,
+                13.217800420993134
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -78.15318840439929,
+                38.782199579006864
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "59d572e4",
+          "name": "Spoke4",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -63.12681159560071,
+                18.100166209189158
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -84.87318840439929,
+                33.89983379081084
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "d4cc4f07",
+          "name": "Hub",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#475569",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 1.5,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#475569",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                -74,
+                21.2
+              ],
+              "handle_in": [
+                -76.65096679904,
+                21.2
+              ],
+              "handle_out": [
+                -71.34903320096,
+                21.2
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -69.2,
+                26
+              ],
+              "handle_in": [
+                -69.2,
+                23.34903320096
+              ],
+              "handle_out": [
+                -69.2,
+                28.65096679904
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -74,
+                30.8
+              ],
+              "handle_in": [
+                -71.34903320096,
+                30.8
+              ],
+              "handle_out": [
+                -76.65096679904,
+                30.8
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -78.8,
+                26
+              ],
+              "handle_in": [
+                -78.8,
+                28.65096679904
+              ],
+              "handle_out": [
+                -78.8,
+                23.34903320096
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "a645cc6d",
+          "name": "Tire",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#1E293B",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 2.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": true,
+            "gradient_color2": "#334155",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                74,
+                2
+              ],
+              "handle_in": [
+                60.7451660048,
+                2
+              ],
+              "handle_out": [
+                87.2548339952,
+                2
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                98,
+                26
+              ],
+              "handle_in": [
+                98,
+                12.745166004800002
+              ],
+              "handle_out": [
+                98,
+                39.2548339952
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                74,
+                50
+              ],
+              "handle_in": [
+                87.2548339952,
+                50
+              ],
+              "handle_out": [
+                60.7451660048,
+                50
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                50,
+                26
+              ],
+              "handle_in": [
+                50,
+                39.2548339952
+              ],
+              "handle_out": [
+                50,
+                12.745166004800002
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "9896401b",
+          "name": "Rim",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#E2E8F0",
+            "fill_enabled": true,
+            "stroke_color": "#475569",
+            "stroke_width": 2.0,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#E2E8F0",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                74,
+                11.120000000000001
+              ],
+              "handle_in": [
+                65.782002922976,
+                11.120000000000001
+              ],
+              "handle_out": [
+                82.217997077024,
+                11.120000000000001
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                88.88,
+                26
+              ],
+              "handle_in": [
+                88.88,
+                17.782002922976
+              ],
+              "handle_out": [
+                88.88,
+                34.217997077023995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                74,
+                40.879999999999995
+              ],
+              "handle_in": [
+                82.217997077024,
+                40.879999999999995
+              ],
+              "handle_out": [
+                65.782002922976,
+                40.879999999999995
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                59.120000000000005,
+                26
+              ],
+              "handle_in": [
+                59.120000000000005,
+                34.217997077023995
+              ],
+              "handle_out": [
+                59.120000000000005,
+                17.782002922976
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "4ba76320",
+          "name": "Spoke0",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                60.56,
+                26.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                87.44,
+                26.0
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "dc2bbea4",
+          "name": "Spoke1",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                63.12681159560071,
+                18.10016620918916
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                84.8731884043993,
+                33.89983379081084
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "783fefd1",
+          "name": "Spoke2",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                69.84681159560071,
+                13.217800420993136
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                78.15318840439929,
+                38.782199579006864
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "05110004",
+          "name": "Spoke3",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                78.15318840439929,
+                13.217800420993134
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                69.84681159560071,
+                38.782199579006864
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "8f9f2f75",
+          "name": "Spoke4",
+          "closed": false,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#64748B",
+            "fill_enabled": false,
+            "stroke_color": "#64748B",
+            "stroke_width": 1.8,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#64748B",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                84.87318840439929,
+                18.100166209189158
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                63.12681159560071,
+                33.89983379081084
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "0252f694",
+          "name": "Hub",
+          "closed": true,
+          "liquid_op": "combine",
+          "hidden_edges": [],
+          "triangles": [],
+          "rest_points": [],
+          "start_frame": 0,
+          "style": {
+            "fill_color": "#475569",
+            "fill_enabled": true,
+            "stroke_color": "#0F172A",
+            "stroke_width": 1.5,
+            "stroke_enabled": true,
+            "stroke_cap": "round",
+            "stroke_join": "round",
+            "stroke_dashed": false,
+            "extra_strokes": [],
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#FEF08A",
+            "glow_width": 12.0,
+            "glow_blur": 16.0,
+            "glow_intensity": 1.0,
+            "glow_spread": 0.0,
+            "halo_only": false,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#475569",
+            "gradient_angle": 90.0,
+            "gradient_type": "linear",
+            "gradient_stops": [],
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                74,
+                21.2
+              ],
+              "handle_in": [
+                71.34903320096,
+                21.2
+              ],
+              "handle_out": [
+                76.65096679904,
+                21.2
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                78.8,
+                26
+              ],
+              "handle_in": [
+                78.8,
+                23.34903320096
+              ],
+              "handle_out": [
+                78.8,
+                28.65096679904
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                74,
+                30.8
+              ],
+              "handle_in": [
+                76.65096679904,
+                30.8
+              ],
+              "handle_out": [
+                71.34903320096,
+                30.8
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                69.2,
+                26
+              ],
+              "handle_in": [
+                69.2,
+                28.65096679904
+              ],
+              "handle_out": [
+                69.2,
+                23.34903320096
+              ],
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {}
+    }
+  ]
+}

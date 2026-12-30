@@ -1,0 +1,274 @@
+{
+  "version": "1.0",
+  "id": "5be1c117",
+  "name": "\u1796\u17d2\u179a\u17c7\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799 (Sun)",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 120,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "keyframes": []
+    }
+  },
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "884e1204",
+      "name": "\u1796\u17d2\u179a\u17c7\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799 (Sun)",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "bound_bone_id": null,
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "pingpong",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 36,
+              "value": 1.07,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "pingpong",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 36,
+              "value": 1.07,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [],
+      "paths": [
+        {
+          "id": "c037f791",
+          "name": "Sun",
+          "closed": true,
+          "style": {
+            "fill_color": "#FFEE58",
+            "fill_enabled": true,
+            "stroke_color": "#FBC02D",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "opacity": 1.0,
+            "glow_enabled": true,
+            "glow_color": "#FFF59D",
+            "glow_width": 28.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                0,
+                -52
+              ],
+              "handle_in": [
+                -28.718806989599997,
+                -52
+              ],
+              "handle_out": [
+                28.718806989599997,
+                -52
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                52,
+                0
+              ],
+              "handle_in": [
+                52,
+                -28.718806989599997
+              ],
+              "handle_out": [
+                52,
+                28.718806989599997
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                0,
+                52
+              ],
+              "handle_in": [
+                28.718806989599997,
+                52
+              ],
+              "handle_out": [
+                -28.718806989599997,
+                52
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                -52,
+                0
+              ],
+              "handle_in": [
+                -52,
+                28.718806989599997
+              ],
+              "handle_out": [
+                -52,
+                -28.718806989599997
+              ],
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {}
+    }
+  ]
+}

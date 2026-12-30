@@ -1,0 +1,1603 @@
+{
+  "version": "1.0",
+  "id": "922f263b",
+  "name": "Cartoon Rig Demo",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 96,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "keyframes": []
+    }
+  },
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "0d3b240b",
+      "name": "Background",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "bound_bone_id": null,
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [],
+      "paths": [
+        {
+          "id": "e23ff7e2",
+          "name": "Grass",
+          "closed": true,
+          "style": {
+            "fill_color": "#A5D6A7",
+            "fill_enabled": true,
+            "stroke_color": "#1A1A2E",
+            "stroke_width": 3.0,
+            "stroke_enabled": false,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0
+          },
+          "points": [
+            {
+              "pos": [
+                0,
+                560
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                1280,
+                560
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                1280,
+                720
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                0,
+                720
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {}
+    },
+    {
+      "id": "aac78f76",
+      "name": "Hero Rig",
+      "layer_type": "bone",
+      "visible": true,
+      "locked": false,
+      "bound_bone_id": null,
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 640.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 420.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [
+        {
+          "id": "7604d952",
+          "name": "Left Arm",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "b_arm_l",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "paths": [
+            {
+              "id": "e2df7861",
+              "name": "ArmLShape",
+              "closed": true,
+              "style": {
+                "fill_color": "#FFCC80",
+                "fill_enabled": true,
+                "stroke_color": "#1A1A2E",
+                "stroke_width": 3.0,
+                "stroke_enabled": true,
+                "opacity": 1.0,
+                "glow_enabled": false,
+                "glow_color": "#83D9FF",
+                "glow_width": 10.0,
+                "shadow_enabled": false,
+                "shadow_color": "#000000",
+                "shadow_offset_x": 6.0,
+                "shadow_offset_y": 6.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    38,
+                    -13
+                  ],
+                  "handle_in": [
+                    14.8040405084,
+                    -13
+                  ],
+                  "handle_out": [
+                    61.1959594916,
+                    -13
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    80,
+                    0
+                  ],
+                  "handle_in": [
+                    80,
+                    -7.179701747399999
+                  ],
+                  "handle_out": [
+                    80,
+                    7.179701747399999
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    38,
+                    13
+                  ],
+                  "handle_in": [
+                    61.1959594916,
+                    13
+                  ],
+                  "handle_out": [
+                    14.8040405084,
+                    13
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -4,
+                    0
+                  ],
+                  "handle_in": [
+                    -4,
+                    7.179701747399999
+                  ],
+                  "handle_out": [
+                    -4,
+                    -7.179701747399999
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "2fe6197e",
+          "name": "Torso",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "b_torso",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "paths": [
+            {
+              "id": "875b9e97",
+              "name": "TorsoShape",
+              "closed": true,
+              "style": {
+                "fill_color": "#42A5F5",
+                "fill_enabled": true,
+                "stroke_color": "#1A1A2E",
+                "stroke_width": 3.0,
+                "stroke_enabled": true,
+                "opacity": 1.0,
+                "glow_enabled": false,
+                "glow_color": "#83D9FF",
+                "glow_width": 10.0,
+                "shadow_enabled": false,
+                "shadow_color": "#000000",
+                "shadow_offset_x": 6.0,
+                "shadow_offset_y": 6.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    55,
+                    -38
+                  ],
+                  "handle_in": [
+                    22.9674845116,
+                    -38
+                  ],
+                  "handle_out": [
+                    87.03251548840001,
+                    -38
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    113,
+                    0
+                  ],
+                  "handle_in": [
+                    113,
+                    -20.9868204924
+                  ],
+                  "handle_out": [
+                    113,
+                    20.9868204924
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    55,
+                    38
+                  ],
+                  "handle_in": [
+                    87.03251548840001,
+                    38
+                  ],
+                  "handle_out": [
+                    22.9674845116,
+                    38
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -3,
+                    0
+                  ],
+                  "handle_in": [
+                    -3,
+                    20.9868204924
+                  ],
+                  "handle_out": [
+                    -3,
+                    -20.9868204924
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "950fa48c",
+          "name": "Head",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "b_head",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "paths": [
+            {
+              "id": "a6b490b9",
+              "name": "HeadBase",
+              "closed": true,
+              "style": {
+                "fill_color": "#FFE0B2",
+                "fill_enabled": true,
+                "stroke_color": "#1A1A2E",
+                "stroke_width": 3.0,
+                "stroke_enabled": true,
+                "opacity": 1.0,
+                "glow_enabled": false,
+                "glow_color": "#83D9FF",
+                "glow_width": 10.0,
+                "shadow_enabled": false,
+                "shadow_color": "#000000",
+                "shadow_offset_x": 6.0,
+                "shadow_offset_y": 6.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    45,
+                    -46
+                  ],
+                  "handle_in": [
+                    18.490332009600003,
+                    -46
+                  ],
+                  "handle_out": [
+                    71.5096679904,
+                    -46
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    93,
+                    0
+                  ],
+                  "handle_in": [
+                    93,
+                    -25.4050984908
+                  ],
+                  "handle_out": [
+                    93,
+                    25.4050984908
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    45,
+                    46
+                  ],
+                  "handle_in": [
+                    71.5096679904,
+                    46
+                  ],
+                  "handle_out": [
+                    18.490332009600003,
+                    46
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -3,
+                    0
+                  ],
+                  "handle_in": [
+                    -3,
+                    25.4050984908
+                  ],
+                  "handle_out": [
+                    -3,
+                    -25.4050984908
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "1136f32f",
+              "name": "EyeL",
+              "closed": true,
+              "style": {
+                "fill_color": "#263238",
+                "fill_enabled": true,
+                "stroke_color": "#1A1A2E",
+                "stroke_width": 3.0,
+                "stroke_enabled": false,
+                "opacity": 1.0,
+                "glow_enabled": false,
+                "glow_color": "#83D9FF",
+                "glow_width": 10.0,
+                "shadow_enabled": false,
+                "shadow_color": "#000000",
+                "shadow_offset_x": 6.0,
+                "shadow_offset_y": 6.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    58,
+                    -23
+                  ],
+                  "handle_in": [
+                    54.1340067514,
+                    -23
+                  ],
+                  "handle_out": [
+                    61.8659932486,
+                    -23
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    65,
+                    -14
+                  ],
+                  "handle_in": [
+                    65,
+                    -18.9705627482
+                  ],
+                  "handle_out": [
+                    65,
+                    -9.029437251800001
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    58,
+                    -5
+                  ],
+                  "handle_in": [
+                    61.8659932486,
+                    -5
+                  ],
+                  "handle_out": [
+                    54.1340067514,
+                    -5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    51,
+                    -14
+                  ],
+                  "handle_in": [
+                    51,
+                    -9.029437251800001
+                  ],
+                  "handle_out": [
+                    51,
+                    -18.9705627482
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            },
+            {
+              "id": "18720021",
+              "name": "EyeR",
+              "closed": true,
+              "style": {
+                "fill_color": "#263238",
+                "fill_enabled": true,
+                "stroke_color": "#1A1A2E",
+                "stroke_width": 3.0,
+                "stroke_enabled": false,
+                "opacity": 1.0,
+                "glow_enabled": false,
+                "glow_color": "#83D9FF",
+                "glow_width": 10.0,
+                "shadow_enabled": false,
+                "shadow_color": "#000000",
+                "shadow_offset_x": 6.0,
+                "shadow_offset_y": 6.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    58,
+                    5
+                  ],
+                  "handle_in": [
+                    54.1340067514,
+                    5
+                  ],
+                  "handle_out": [
+                    61.8659932486,
+                    5
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    65,
+                    14
+                  ],
+                  "handle_in": [
+                    65,
+                    9.029437251800001
+                  ],
+                  "handle_out": [
+                    65,
+                    18.9705627482
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    58,
+                    23
+                  ],
+                  "handle_in": [
+                    61.8659932486,
+                    23
+                  ],
+                  "handle_out": [
+                    54.1340067514,
+                    23
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    51,
+                    14
+                  ],
+                  "handle_in": [
+                    51,
+                    18.9705627482
+                  ],
+                  "handle_out": [
+                    51,
+                    9.029437251800001
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        },
+        {
+          "id": "38a557ee",
+          "name": "Mouth Switch",
+          "layer_type": "switch",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "b_head",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [
+            {
+              "id": "6fc31fb0",
+              "name": "Rest",
+              "layer_type": "vector",
+              "visible": true,
+              "locked": false,
+              "bound_bone_id": null,
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "paths": [
+                {
+                  "id": "7a49702a",
+                  "name": "Smile",
+                  "closed": false,
+                  "style": {
+                    "fill_color": "#4FC3F7",
+                    "fill_enabled": false,
+                    "stroke_color": "#B71C1C",
+                    "stroke_width": 3.5,
+                    "stroke_enabled": true,
+                    "opacity": 1.0,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        24,
+                        -12
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        18,
+                        0
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        24,
+                        12
+                      ],
+                      "handle_in": null,
+                      "handle_out": null,
+                      "bone_weights": {}
+                    }
+                  ]
+                }
+              ],
+              "point_tracks": {}
+            },
+            {
+              "id": "a1c434e8",
+              "name": "Open",
+              "layer_type": "vector",
+              "visible": true,
+              "locked": false,
+              "bound_bone_id": null,
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "paths": [
+                {
+                  "id": "c6ab7a60",
+                  "name": "OpenMouth",
+                  "closed": true,
+                  "style": {
+                    "fill_color": "#C62828",
+                    "fill_enabled": true,
+                    "stroke_color": "#4A0000",
+                    "stroke_width": 3.0,
+                    "stroke_enabled": true,
+                    "opacity": 1.0,
+                    "glow_enabled": false,
+                    "glow_color": "#83D9FF",
+                    "glow_width": 10.0,
+                    "shadow_enabled": false,
+                    "shadow_color": "#000000",
+                    "shadow_offset_x": 6.0,
+                    "shadow_offset_y": 6.0
+                  },
+                  "points": [
+                    {
+                      "pos": [
+                        20,
+                        -13
+                      ],
+                      "handle_in": [
+                        15.029437251800001,
+                        -13
+                      ],
+                      "handle_out": [
+                        24.9705627482,
+                        -13
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        29,
+                        0
+                      ],
+                      "handle_in": [
+                        29,
+                        -7.179701747399999
+                      ],
+                      "handle_out": [
+                        29,
+                        7.179701747399999
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        20,
+                        13
+                      ],
+                      "handle_in": [
+                        24.9705627482,
+                        13
+                      ],
+                      "handle_out": [
+                        15.029437251800001,
+                        13
+                      ],
+                      "bone_weights": {}
+                    },
+                    {
+                      "pos": [
+                        11,
+                        0
+                      ],
+                      "handle_in": [
+                        11,
+                        7.179701747399999
+                      ],
+                      "handle_out": [
+                        11,
+                        -7.179701747399999
+                      ],
+                      "bone_weights": {}
+                    }
+                  ]
+                }
+              ],
+              "point_tracks": {}
+            }
+          ],
+          "active_child_track": {
+            "property_name": "active_child",
+            "default_value": "6fc31fb0",
+            "loop_mode": "none",
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": "6fc31fb0",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              },
+              {
+                "frame": 16,
+                "value": "a1c434e8",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              },
+              {
+                "frame": 28,
+                "value": "6fc31fb0",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              },
+              {
+                "frame": 40,
+                "value": "a1c434e8",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              },
+              {
+                "frame": 52,
+                "value": "6fc31fb0",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "e814a5ea",
+          "name": "Right Arm",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "bound_bone_id": "b_arm_r",
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "paths": [
+            {
+              "id": "c6ffb68c",
+              "name": "ArmRShape",
+              "closed": true,
+              "style": {
+                "fill_color": "#FFCC80",
+                "fill_enabled": true,
+                "stroke_color": "#1A1A2E",
+                "stroke_width": 3.0,
+                "stroke_enabled": true,
+                "opacity": 1.0,
+                "glow_enabled": false,
+                "glow_color": "#83D9FF",
+                "glow_width": 10.0,
+                "shadow_enabled": false,
+                "shadow_color": "#000000",
+                "shadow_offset_x": 6.0,
+                "shadow_offset_y": 6.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    38,
+                    -13
+                  ],
+                  "handle_in": [
+                    14.8040405084,
+                    -13
+                  ],
+                  "handle_out": [
+                    61.1959594916,
+                    -13
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    80,
+                    0
+                  ],
+                  "handle_in": [
+                    80,
+                    -7.179701747399999
+                  ],
+                  "handle_out": [
+                    80,
+                    7.179701747399999
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    38,
+                    13
+                  ],
+                  "handle_in": [
+                    61.1959594916,
+                    13
+                  ],
+                  "handle_out": [
+                    14.8040405084,
+                    13
+                  ],
+                  "bone_weights": {}
+                },
+                {
+                  "pos": [
+                    -4,
+                    0
+                  ],
+                  "handle_in": [
+                    -4,
+                    7.179701747399999
+                  ],
+                  "handle_out": [
+                    -4,
+                    -7.179701747399999
+                  ],
+                  "bone_weights": {}
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        }
+      ],
+      "bones": [
+        {
+          "id": "b_torso",
+          "name": "Torso",
+          "parent_id": null,
+          "position": [
+            0,
+            40
+          ],
+          "angle": -90,
+          "length": 110,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "b_head",
+          "name": "Head",
+          "parent_id": "b_torso",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 0,
+          "length": 70,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "b_arm_l",
+          "name": "Arm_L",
+          "parent_id": "b_torso",
+          "position": [
+            -10,
+            -20
+          ],
+          "angle": -140,
+          "length": 75,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        },
+        {
+          "id": "b_arm_r",
+          "name": "Arm_R",
+          "parent_id": "b_torso",
+          "position": [
+            -10,
+            20
+          ],
+          "angle": 140,
+          "length": 75,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D"
+        }
+      ],
+      "bone_tracks": {
+        "b_arm_r:angle": {
+          "property_name": "b_arm_r:angle",
+          "default_value": 140.0,
+          "loop_mode": "none",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 140.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 18,
+              "value": 45.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 36,
+              "value": 75.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 54,
+              "value": 45.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 72,
+              "value": 140.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "b_head:angle": {
+          "property_name": "b_head:angle",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": -6.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 24,
+              "value": 8.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 48,
+              "value": -6.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

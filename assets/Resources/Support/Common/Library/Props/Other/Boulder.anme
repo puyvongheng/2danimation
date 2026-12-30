@@ -1,0 +1,310 @@
+application/x-vnd.lm_mohodoc
+version 19
+### Created in Moho version 6.1, � 1999-2009 Smith Micro Software, Inc.
+### Created: Wed Apr 28 17:27:28 2010
+
+### static values
+dimensions 400 300
+frame_range 1 0
+fps 24
+back_color 230 230 210 255
+noise_grain 0
+allow_3d false
+depth_sort false
+distance_sort false
+depth_of_field false 2 1 0.05
+stereo_separation -1
+extra_swf_frame false
+soundtrack ""
+
+### styles
+
+### animated values
+camera_track
+[
+	keys 1
+		0 1 -1 -1 0 0 1.7321
+]
+camera_zoom
+[
+	keys 1
+		0 1 -1 -1 1
+]
+camera_roll
+[
+	keys 1
+		0 1 -1 -1 0
+]
+camera_pan_tilt
+[
+	keys 1
+		0 1 -1 -1 0 0
+]
+
+### layers
+layer_type 1
+{
+	### generic layer values
+	name "Boulder"
+	quality_flags 2044
+	animated_layer_effects true
+	origin 0 0
+	parent_bone -1
+	visible true
+	render_only false
+	edit_only false
+	scale_compensation true
+	rotate_to_follow false
+	face_camera false
+	masking 0
+	blend_mode 0
+	camera_immune false
+	dof_immune false
+	timing_offset 0
+
+	### transforms
+	translation
+	[
+		keys 1
+			0 1 -1 -1 0 0 0
+	]
+	scale
+	[
+		keys 1
+			0 1 -1 -1 1 1 1
+	]
+	rotation_x
+	[
+		keys 1
+			0 1 -1 -1 0
+	]
+	rotation_y
+	[
+		keys 1
+			0 1 -1 -1 0
+	]
+	rotation_z
+	[
+		keys 1
+			0 1 -1 -1 0
+	]
+	flip_h
+	[
+		keys 1
+			0 0 -1 -1 false
+	]
+	flip_v
+	[
+		keys 1
+			0 0 -1 -1 false
+	]
+	shear
+	[
+		keys 1
+			0 1 -1 -1 0 0 0
+	]
+
+	### layer effects
+
+	### mesh layer values
+	noisy_shapes false
+	noisy_lines false
+	animated_noise false
+	extra_sketchy true
+	noise_amp 0.033333
+	noise_scale 0.133333
+	extra_lines 0
+	gap_filling false
+	exclude_lines_from_mask false
+	fill_texture ""
+	line_texture ""
+	mesh
+	[
+		points 7
+			[
+				keys 1
+					0 1 -1 -1 -0.12459 0.266697
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -0.004167
+			]
+			-1
+			false
+			1
+				0 0 
+			[
+				keys 1
+					0 1 -1 -1 0.470839 0.219536
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -0.004167
+			]
+			-1
+			false
+			1
+				0 2 
+			[
+				keys 1
+					0 1 -1 -1 0.187477 -0.310042
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -0.004167
+			]
+			-1
+			false
+			1
+				0 4 
+			[
+				keys 1
+					0 1 -1 -1 -0.407953 -0.231228
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -0.004167
+			]
+			-1
+			false
+			1
+				0 5 
+			[
+				keys 1
+					0 1 -1 -1 -0.432114 0.190419
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -0.004167
+			]
+			-1
+			false
+			1
+				0 6 
+			[
+				keys 1
+					0 1 -1 -1 0.279573 0.370469
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -0.004167
+			]
+			-1
+			false
+			1
+				0 1 
+			[
+				keys 1
+					0 1 -1 -1 0.381315 -0.167139
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -0.004167
+			]
+			-1
+			false
+			1
+				0 3 
+		curves 1
+			7 true
+				0 true
+				[
+					keys 1
+						0 1 -1 -1 0.391379
+				]
+				5 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				1 true
+				[
+					keys 1
+						0 1 -1 -1 0.391379
+				]
+				6 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				2 true
+				[
+					keys 1
+						0 1 -1 -1 0.391379
+				]
+				3 true
+				[
+					keys 1
+						0 1 -1 -1 0.391379
+				]
+				4 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+		shapes 1
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+				7
+					0 0 0
+					0 1 0
+					0 2 0
+					0 3 0
+					0 4 0
+					0 5 0
+					0 6 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.462745 0.427451 0.337255 1
+					]
+					false 0.004167
+					false
+					[
+						keys 1
+							0 1 -1 -1 0 0 0 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					0
+											[
+						keys 1
+							0 1 0.1 0.5 2.356194
+					]
+							[
+						keys 1
+							0 1 0.1 0.5 0.033333
+					]
+							[
+						keys 1
+							0 1 0.1 0.5 0
+					]
+							[
+						keys 1
+							0 1 0.1 0.5 0.27451 0.243137 0.172549 1
+					]
+		false 
+					-1
+					-1
+				""
+				""
+
+		groups 0
+	]
+}

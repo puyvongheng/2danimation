@@ -1,0 +1,1661 @@
+application/x-vnd.lm_mohodoc
+version 25
+### Created in Moho version 7.0, © 1999-2010 Smith Micro Software, Inc.
+### Created: Thu May 20 15:09:00 2010
+
+### static values
+dimensions 320 240
+frame_range 1 72
+fps 24
+back_color 234 234 234 255
+noise_grain 0
+allow_3d true
+depth_sort false
+distance_sort false
+depth_of_field false 2 1 0.05
+stereo_separation -1
+extra_swf_frame false
+soundtrack ""
+
+### styles
+
+### animated values
+camera_track
+[
+	keys 1
+		0 1 0.1 0.5 0 0 1.7321
+]
+camera_zoom
+[
+	keys 1
+		0 1 0.1 0.5 1
+]
+camera_roll
+[
+	keys 1
+		0 1 0.1 0.5 0
+]
+camera_pan_tilt
+[
+	keys 1
+		0 1 0.1 0.5 0 0
+]
+
+### layers
+layer_type 1
+{
+	### generic layer values
+	name "Mouths"
+	quality_flags 2044
+	animated_layer_effects true
+	origin 0 0
+	parent_bone -1
+	visible true
+	render_only false
+	edit_only false
+	scale_compensation true
+	rotate_to_follow false
+	face_camera false
+	masking 0
+	blend_mode 0
+	camera_immune false
+	dof_immune false
+	timing_offset 0
+	follow_layer -1
+	follow_curve -1
+	follow_bending false
+
+	### transforms
+	translation
+	[
+		keys 1
+			0 1 -1 -1 0.272785 -0.698329 0
+	]
+	scale
+	[
+		keys 1
+			0 1 -1 -1 1 1 1
+	]
+	rotation_x
+	[
+		keys 1
+			0 1 -1 -1 0
+	]
+	rotation_y
+	[
+		keys 1
+			0 1 -1 -1 0
+	]
+	rotation_z
+	[
+		keys 1
+			0 1 -1 -1 0
+	]
+	flip_h
+	[
+		keys 1
+			0 1 -1 -1 false
+	]
+	flip_v
+	[
+		keys 1
+			0 1 -1 -1 false
+	]
+	shear
+	[
+		keys 1
+			0 1 -1 -1 0 0 0
+	]
+	following
+	[
+		keys 1
+			0 1 0.1 0.5 0
+	]
+	physics_nudge
+	[
+		keys 1
+			0 1 0.1 0.5 0 0
+	]
+
+	### layer effects
+
+	### physics
+	physics_enabled true
+	physics_static false
+	physics_sleeping false
+	physics_respawn 0
+	physics_velocity 0 0
+	physics_density 1
+	physics_friction 0.3
+	physics_restitution 0.5
+	physics_pivot false
+	physics_enable_motor false
+	physics_motor_speed 
+	[
+		keys 1
+			0 1 0.1 0.5 3.141593
+	]
+	physics_motor_torque 10000
+	physics_force_field false
+	physics_force_field_vector 
+	[
+		keys 1
+			0 1 0.1 0.5 0 1
+	]
+
+	### mesh layer values
+	noisy_shapes false
+	noisy_lines false
+	animated_noise false
+	extra_sketchy true
+	noise_amp 0.014815
+	noise_scale 0.059259
+	extra_lines 0
+	gap_filling false
+	exclude_lines_from_mask false
+	fill_texture ""
+	line_texture ""
+	3d_mode 0
+	3d_options 
+	[
+		3d_shading_mode 1
+		3d_shading_density 50
+		3d_shading_color 64 64 64 255
+		3d_silhouette_edges true
+		3d_material_edges true
+		3d_crease_edges true
+		3d_crease_angle 1.047198
+		3d_edge_extension 0
+		3d_backface_removal false
+		3d_reset_z false
+	]
+	mesh
+	[
+		curve_interpretation 0
+		points 42
+			[
+				keys 1
+					0 1 -1 -1 -1.185185 0.888889
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				0 3 
+			[
+				keys 1
+					0 1 -1 -1 -1.111111 0.814815
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				0 4 
+			[
+				keys 1
+					0 1 -1 -1 -0.962963 0.814815
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				0 5 
+			[
+				keys 1
+					0 1 -1 -1 -0.888889 0.888889
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				0 6 
+			[
+				keys 1
+					0 1 -1 -1 -1.111111 0.740741
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				0 2 
+			[
+				keys 1
+					0 1 -1 -1 -0.962963 0.740741
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				0 1 
+			[
+				keys 1
+					0 1 -1 -1 -0.888889 0.888889
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				0 0 
+			[
+				keys 1
+					0 1 -1 -1 -0.666667 0.888889
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				1 0 
+			[
+				keys 1
+					0 1 -1 -1 -0.574163 0.804382
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				1 2 
+			[
+				keys 1
+					0 1 -1 -1 -0.37037 0.888889
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				1 5 
+			[
+				keys 1
+					0 1 -1 -1 -0.634326 0.835682
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				1 1 
+			[
+				keys 1
+					0 1 -1 -1 -0.444444 0.888889
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				1 4 2 0 
+			[
+				keys 1
+					0 1 -1 -1 -0.380803 0.818293
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				2 1 
+			[
+				keys 1
+					0 1 -1 -1 -0.377325 0.75813
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				2 2 
+			[
+				keys 1
+					0 1 -1 -1 -0.516447 0.825967
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				1 3 2 4 
+			[
+				keys 1
+					0 1 -1 -1 -0.453847 0.770323
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				2 3 
+			[
+				keys 1
+					0 1 -1 -1 -1.032894 0.780757
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				3 0 
+			[
+				keys 1
+					0 1 -1 -1 -0.958122 0.739024
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				3 1 
+			[
+				keys 1
+					0 1 -1 -1 -1.107666 0.742501
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				3 2 
+			[
+				keys 1
+					0 1 -1 -1 0.086944 0.829445
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				4 0 
+			[
+				keys 1
+					0 1 -1 -1 0.21736 0.770324
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				4 2 6 0 
+			[
+				keys 1
+					0 1 -1 -1 0.090422 0.69729
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				4 3 
+			[
+				keys 1
+					0 1 -1 -1 -0.036517 0.766846
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				4 4 7 1 
+			[
+				keys 1
+					0 1 -1 -1 0.090422 0.794668
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				5 0 
+			[
+				keys 1
+					0 1 -1 -1 0.151282 0.773801
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				5 1 6 1 
+			[
+				keys 1
+					0 1 -1 -1 0.086944 0.766846
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				5 2 
+			[
+				keys 1
+					0 1 -1 -1 0.012172 0.773801
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				5 3 7 0 
+			[
+				keys 1
+					0 1 -1 -1 0.043472 0.836401
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				4 5 
+			[
+				keys 1
+					0 1 -1 -1 0.126938 0.839878
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				4 1 
+			[
+				keys 1
+					0 1 -1 -1 0.435965 0.826753
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				8 0 9 5 
+			[
+				keys 1
+					0 1 -1 -1 0.535728 0.877539
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				8 1 
+			[
+				keys 1
+					0 1 -1 -1 0.630605 0.878263
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				8 3 
+			[
+				keys 1
+					0 1 -1 -1 0.720416 0.830432
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				8 4 9 0 
+			[
+				keys 1
+					0 1 -1 -1 0.638325 0.71565
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				8 5 
+			[
+				keys 1
+					0 1 -1 -1 0.548635 0.71565
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				8 6 
+			[
+				keys 1
+					0 1 -1 -1 0.559251 0.835197
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				9 3 
+			[
+				keys 1
+					0 1 -1 -1 0.61444 0.838877
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				9 2 
+			[
+				keys 1
+					0 1 -1 -1 0.668242 0.812157
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				9 9 9 1 
+			[
+				keys 1
+					0 1 -1 -1 0.481676 0.813709
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			2
+				9 6 9 4 
+			[
+				keys 1
+					0 1 -1 -1 0.580543 0.86252
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				8 2 
+			[
+				keys 1
+					0 1 -1 -1 0.563956 0.769634
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			false
+			1
+				9 7 
+			[
+				keys 1
+					0 1 -1 -1 0.620351 0.769634
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 -1
+			]
+			-2
+			true
+			1
+				9 8 
+		curves 10
+			7 false
+			-1 -1 16
+				6 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				5 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				4 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				0 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				1 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				2 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				3 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			6 false
+			-1 -1 16
+				7 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				10 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				8 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				14 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				11 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				9 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			5 false
+			-1 -1 16
+				11 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				12 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				13 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				15 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				14 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			3 true
+			-1 -1 16
+				16 true
+				[
+					keys 1
+						0 1 -1 -1 0.40361
+				]
+				17 true
+				[
+					keys 1
+						0 1 -1 -1 0.379519
+				]
+				18 true
+				[
+					keys 1
+						0 1 -1 -1 0.379519
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			6 true
+			-1 -1 16
+				19 true
+				[
+					keys 1
+						0 1 -1 -1 0.604085
+				]
+				28 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				20 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				21 true
+				[
+					keys 1
+						0 1 -1 -1 0.604085
+				]
+				22 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				27 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			4 true
+			-1 -1 16
+				23 true
+				[
+					keys 1
+						0 1 -1 -1 0.66667
+				]
+				24 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				25 true
+				[
+					keys 1
+						0 1 -1 -1 0.66667
+				]
+				26 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			2 false
+			-1 -1 16
+				20 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				24 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			2 false
+			-1 -1 16
+				26 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				22 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			7 true
+			-1 -1 16
+				29 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				30 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				39 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				31 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				32 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				33 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				34 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+			10 true
+			-1 -1 16
+				32 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				37 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				36 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				35 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				38 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				29 true
+				[
+					keys 1
+						0 1 -1 -1 0.001
+				]
+				38 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				40 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				41 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				37 true
+				[
+					keys 1
+						0 1 -1 -1 0.3
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 -0.1
+				]
+				[
+					keys 1
+						0 1 0.1 0.5 1.1
+				]
+		shapes 13
+			"" false false true false 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				5
+					1 0 1
+					1 1 1
+					1 2 1
+					1 3 0
+					1 4 1
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 1 1 1 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.784314 0.392157 0.392157 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				5
+					1 3 0
+					2 0 0
+					2 1 0
+					2 2 0
+					2 3 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.945098 0.796079 0.796079 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.741176 0.466667 0.466667 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false false true false 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				5
+					1 0 1
+					1 1 1
+					1 2 1
+					1 3 0
+					1 4 1
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.945098 0.796079 0.796079 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0 0 0 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				3
+					3 0 0
+					3 1 0
+					3 2 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.945098 0.796079 0.796079 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.901961 0.698039 0.698039 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false false true false 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				6
+					0 0 1
+					0 1 1
+					0 2 1
+					0 3 1
+					0 4 1
+					0 5 1
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 1 1 1 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0 0 0 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				6
+					4 0 0
+					4 2 0
+					4 3 0
+					4 4 0
+					4 5 0
+					4 1 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.945098 0.796079 0.796079 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.901961 0.698039 0.698039 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				4
+					5 0 0
+					5 1 0
+					5 2 0
+					5 3 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.945098 0.796079 0.796079 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.901961 0.698039 0.698039 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				10
+					4 0 0
+					4 2 0
+					4 3 0
+					4 4 0
+					5 0 0
+					5 1 0
+					5 2 0
+					5 3 0
+					4 5 0
+					4 1 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.945098 0.796079 0.796079 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.901961 0.698039 0.698039 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				4
+					5 0 0
+					5 1 0
+					5 2 0
+					5 3 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 1 1 1 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.945098 0.796079 0.796079 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				4
+					5 0 0
+					5 1 0
+					5 2 0
+					5 3 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 1 1 1 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.901961 0.698039 0.698039 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false false true false 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				1
+					7 0 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.917647 0.745098 0.745098 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.901961 0.698039 0.698039 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false false true false 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				1
+					6 0 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.917647 0.745098 0.745098 1
+					]
+					false 0.003704
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.901961 0.698039 0.698039 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+			"" false true true true 
+			[
+				keys 1
+					0 1 0.1 0.5 1
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0 0
+			]
+			[
+				keys 1
+					0 1 0.1 0.5 0.125
+			]
+				17
+					8 0 0
+					8 1 0
+					8 3 0
+					8 4 0
+					8 5 0
+					8 6 0
+					9 0 0
+					9 2 0
+					9 3 0
+					9 5 0
+					9 9 0
+					9 6 0
+					8 2 0
+					9 4 0
+					9 1 0
+					9 7 0
+					9 8 0
+				""
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.92549 0.768628 0.768628 1
+					]
+					false 0.004167
+					false
+					[
+						keys 1
+							0 1 -1 -1 0.890196 0.701961 0.701961 1
+					]
+					""
+					false
+					6.283185
+					0.25
+					true
+					true
+					-1
+					-1
+					-1
+				""
+				""
+
+		groups 0
+	]
+}

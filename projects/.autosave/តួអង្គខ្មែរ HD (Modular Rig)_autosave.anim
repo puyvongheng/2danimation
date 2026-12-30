@@ -1,0 +1,5640 @@
+{
+  "version": "1.0",
+  "id": "59a88f0a",
+  "name": "\u178f\u17bd\u17a2\u1784\u17d2\u1782\u1781\u17d2\u1798\u17c2\u179a HD (Modular Rig)",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 96,
+  "background_color": "#E3F2FD",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": [
+        {
+          "frame": 74,
+          "value": -12.593928110888783,
+          "interpolation": "smooth",
+          "bezier_handles": [
+            0.42,
+            0.0,
+            0.58,
+            1.0
+          ]
+        }
+      ]
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": [
+        {
+          "frame": 74,
+          "value": -12.593928110889124,
+          "interpolation": "smooth",
+          "bezier_handles": [
+            0.42,
+            0.0,
+            0.58,
+            1.0
+          ]
+        }
+      ]
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "noise_amp": {
+      "property_name": "noise_amp",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "markers": {},
+  "dof_enabled": false,
+  "dof_focus_z": 0.0,
+  "dof_range": 250.0,
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "753628ac",
+      "name": "Background",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "label_color": "",
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [],
+      "paths": [
+        {
+          "id": "beed2c5b",
+          "name": "Sun",
+          "closed": true,
+          "liquid_op": "combine",
+          "style": {
+            "fill_color": "#FFEE58",
+            "fill_enabled": true,
+            "stroke_color": "#FBC02D",
+            "stroke_width": 3.0,
+            "stroke_enabled": true,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#1E88E5",
+            "gradient_angle": 90.0,
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                180,
+                70
+              ],
+              "handle_in": [
+                152.38576251,
+                70
+              ],
+              "handle_out": [
+                207.61423749,
+                70
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                230,
+                120
+              ],
+              "handle_in": [
+                230,
+                92.38576251
+              ],
+              "handle_out": [
+                230,
+                147.61423749
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                180,
+                170
+              ],
+              "handle_in": [
+                207.61423749,
+                170
+              ],
+              "handle_out": [
+                152.38576251,
+                170
+              ],
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                130,
+                120
+              ],
+              "handle_in": [
+                130,
+                147.61423749
+              ],
+              "handle_out": [
+                130,
+                92.38576251
+              ],
+              "bone_weights": {}
+            }
+          ]
+        },
+        {
+          "id": "898fb3a1",
+          "name": "Ground",
+          "closed": true,
+          "liquid_op": "combine",
+          "style": {
+            "fill_color": "#81C784",
+            "fill_enabled": true,
+            "stroke_color": "#1A1A2E",
+            "stroke_width": 3.0,
+            "stroke_enabled": false,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#1E88E5",
+            "gradient_angle": 90.0,
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                0,
+                560
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                1280,
+                560
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                1280,
+                720
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                0,
+                720
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {}
+    },
+    {
+      "id": "6e8b7956",
+      "name": "\u178f\u17bd\u17a2\u1784\u17d2\u1782\u1781\u17d2\u1798\u17c2\u179a HD",
+      "layer_type": "bone",
+      "visible": true,
+      "locked": false,
+      "label_color": "",
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 640.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 420.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [
+        {
+          "id": "dc2d713c",
+          "name": "Back Hair",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u179f\u1780\u17cb\u1781\u17b6\u1784\u1780\u17d2\u179a\u17c4\u1799.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "884ee4dd",
+          "name": "Neck",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_torso",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 195.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1780.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "b16a1fe4",
+          "name": "UpperArm_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_uarm_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -36.4,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u178a\u17be\u1798\u178a\u17c3_\u1786\u17d2\u179c\u17c1\u1784.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "c4b3c5ed",
+          "name": "Forearm_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_farm_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -37.7,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1780\u17c6\u1797\u17bd\u1793\u178a\u17c3_\u1786\u17d2\u179c\u17c1\u1784.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "d27d6354",
+          "name": "Hand_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_hand_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -45.5,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1794\u17b6\u178f\u178a\u17c3_\u1786\u17d2\u179c\u17c1\u1784.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "dda6155c",
+          "name": "Thigh_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_thigh_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -35.1,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1797\u17d2\u179b\u17c5_\u1786\u17d2\u179c\u17c1\u1784.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "8624962f",
+          "name": "Shin_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_shin_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -35.1,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1780\u17c6\u1797\u17bd\u1793\u1787\u17be\u1784_\u1786\u17d2\u179c\u17c1\u1784.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "7d4ad268",
+          "name": "Foot_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_foot_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -88.4,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1794\u17d2\u179a\u17a2\u1794\u17cb\u1787\u17be\u1784_\u1786\u17d2\u179c\u17c1\u1784.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "46238756",
+          "name": "Thigh_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_thigh_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -35.1,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1797\u17d2\u179b\u17c5_\u179f\u17d2\u178f\u17b6\u17c6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "0107ad70",
+          "name": "Shin_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_shin_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -35.1,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1780\u17c6\u1797\u17bd\u1793\u1787\u17be\u1784_\u179f\u17d2\u178f\u17b6\u17c6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "5782ef0c",
+          "name": "Foot_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_foot_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -88.4,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1794\u17d2\u179a\u17a2\u1794\u17cb\u1787\u17be\u1784_\u179f\u17d2\u178f\u17b6\u17c6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "5c8834c7",
+          "name": "Torso",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_torso",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 195.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u178a\u1784\u1781\u17d2\u179b\u17bd\u1793\u1782\u17d2\u1798\u17b6\u1793\u178a\u17c3.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "6c6b6065",
+          "name": "Waist Krama",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_torso",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 195.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1780\u17d2\u179a\u1798\u17b6\u1785\u1784\u17d2\u1780\u17c1\u17c7.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "2d7de5b4",
+          "name": "Krama Tail",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_torso",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 195.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1780\u1793\u17d2\u1791\u17bb\u1799\u1780\u17d2\u179a\u1798\u17b6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "34835032",
+          "name": "Ear_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u178f\u17d2\u179a\u1785\u17c0\u1780\u1786\u17d2\u179c\u17c1\u1784.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "0d01aa87",
+          "name": "Ear_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u178f\u17d2\u179a\u1785\u17c0\u1780\u179f\u17d2\u178f\u17b6\u17c6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "6a0f790d",
+          "name": "Face",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1798\u17bb\u1781\u1791\u1791\u17c1.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "296edc26",
+          "name": "Eyes Switch",
+          "layer_type": "switch",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [
+            {
+              "id": "93cd20be",
+              "name": "Eyes Open",
+              "layer_type": "group",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [
+                {
+                  "id": "b7df1b7a",
+                  "name": "EyeWhite_L",
+                  "layer_type": "image",
+                  "visible": true,
+                  "locked": false,
+                  "label_color": "",
+                  "origin_x": 0.0,
+                  "origin_y": 0.0,
+                  "bound_bone_id": null,
+                  "mask_mode": "none",
+                  "curver_layer_id": null,
+                  "mesh_layer_id": null,
+                  "physics_mode": "none",
+                  "physics_bounce": 0.65,
+                  "auto_scale_z": false,
+                  "blend_mode": "normal",
+                  "layer_blur": 0.0,
+                  "drop_shadow": false,
+                  "perspective_shadow": false,
+                  "shading_enabled": false,
+                  "motion_blur": false,
+                  "wavy_noise": false,
+                  "follow_path_layer_id": null,
+                  "follow_path_rotate": true,
+                  "animated_layer_order": false,
+                  "layer_order_track": {
+                    "property_name": "layer_order",
+                    "default_value": "",
+                    "loop_mode": "none",
+                    "interval": 1,
+                    "keyframes": []
+                  },
+                  "tracks": {
+                    "x": {
+                      "property_name": "x",
+                      "default_value": 215.8,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "y": {
+                      "property_name": "y",
+                      "default_value": -133.12,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "z": {
+                      "property_name": "z",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotation": {
+                      "property_name": "rotation",
+                      "default_value": 90.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_x": {
+                      "property_name": "rotate_x",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_y": {
+                      "property_name": "rotate_y",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_x": {
+                      "property_name": "scale_x",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_y": {
+                      "property_name": "scale_y",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "opacity": {
+                      "property_name": "opacity",
+                      "default_value": 1.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "path_progress": {
+                      "property_name": "path_progress",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    }
+                  },
+                  "motion_handles": {},
+                  "children": [],
+                  "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1797\u17d2\u1793\u17c2\u1780\u179f_\u1786\u17d2\u179c\u17c1\u1784.png",
+                  "width": 2048.0,
+                  "height": 2048.0
+                },
+                {
+                  "id": "32d6a367",
+                  "name": "EyeWhite_R",
+                  "layer_type": "image",
+                  "visible": true,
+                  "locked": false,
+                  "label_color": "",
+                  "origin_x": 0.0,
+                  "origin_y": 0.0,
+                  "bound_bone_id": null,
+                  "mask_mode": "none",
+                  "curver_layer_id": null,
+                  "mesh_layer_id": null,
+                  "physics_mode": "none",
+                  "physics_bounce": 0.65,
+                  "auto_scale_z": false,
+                  "blend_mode": "normal",
+                  "layer_blur": 0.0,
+                  "drop_shadow": false,
+                  "perspective_shadow": false,
+                  "shading_enabled": false,
+                  "motion_blur": false,
+                  "wavy_noise": false,
+                  "follow_path_layer_id": null,
+                  "follow_path_rotate": true,
+                  "animated_layer_order": false,
+                  "layer_order_track": {
+                    "property_name": "layer_order",
+                    "default_value": "",
+                    "loop_mode": "none",
+                    "interval": 1,
+                    "keyframes": []
+                  },
+                  "tracks": {
+                    "x": {
+                      "property_name": "x",
+                      "default_value": 215.8,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "y": {
+                      "property_name": "y",
+                      "default_value": -133.12,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "z": {
+                      "property_name": "z",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotation": {
+                      "property_name": "rotation",
+                      "default_value": 90.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_x": {
+                      "property_name": "rotate_x",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_y": {
+                      "property_name": "rotate_y",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_x": {
+                      "property_name": "scale_x",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_y": {
+                      "property_name": "scale_y",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "opacity": {
+                      "property_name": "opacity",
+                      "default_value": 1.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "path_progress": {
+                      "property_name": "path_progress",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    }
+                  },
+                  "motion_handles": {},
+                  "children": [],
+                  "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1797\u17d2\u1793\u17c2\u1780\u179f_\u179f\u17d2\u178f\u17b6\u17c6.png",
+                  "width": 2048.0,
+                  "height": 2048.0
+                },
+                {
+                  "id": "8a4f50ef",
+                  "name": "Pupil_L",
+                  "layer_type": "image",
+                  "visible": true,
+                  "locked": false,
+                  "label_color": "",
+                  "origin_x": 0.0,
+                  "origin_y": 0.0,
+                  "bound_bone_id": null,
+                  "mask_mode": "none",
+                  "curver_layer_id": null,
+                  "mesh_layer_id": null,
+                  "physics_mode": "none",
+                  "physics_bounce": 0.65,
+                  "auto_scale_z": false,
+                  "blend_mode": "normal",
+                  "layer_blur": 0.0,
+                  "drop_shadow": false,
+                  "perspective_shadow": false,
+                  "shading_enabled": false,
+                  "motion_blur": false,
+                  "wavy_noise": false,
+                  "follow_path_layer_id": null,
+                  "follow_path_rotate": true,
+                  "animated_layer_order": false,
+                  "layer_order_track": {
+                    "property_name": "layer_order",
+                    "default_value": "",
+                    "loop_mode": "none",
+                    "interval": 1,
+                    "keyframes": []
+                  },
+                  "tracks": {
+                    "x": {
+                      "property_name": "x",
+                      "default_value": 215.8,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "y": {
+                      "property_name": "y",
+                      "default_value": -133.12,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "z": {
+                      "property_name": "z",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotation": {
+                      "property_name": "rotation",
+                      "default_value": 90.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_x": {
+                      "property_name": "rotate_x",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_y": {
+                      "property_name": "rotate_y",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_x": {
+                      "property_name": "scale_x",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_y": {
+                      "property_name": "scale_y",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "opacity": {
+                      "property_name": "opacity",
+                      "default_value": 1.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "path_progress": {
+                      "property_name": "path_progress",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    }
+                  },
+                  "motion_handles": {},
+                  "children": [],
+                  "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1782\u17d2\u179a\u17b6\u1794\u17cb\u1797\u17d2\u1793\u17c2\u1780_\u1786\u17d2\u179c\u17c1\u1784.png",
+                  "width": 2048.0,
+                  "height": 2048.0
+                },
+                {
+                  "id": "d59e51b9",
+                  "name": "Pupil_R",
+                  "layer_type": "image",
+                  "visible": true,
+                  "locked": false,
+                  "label_color": "",
+                  "origin_x": 0.0,
+                  "origin_y": 0.0,
+                  "bound_bone_id": null,
+                  "mask_mode": "none",
+                  "curver_layer_id": null,
+                  "mesh_layer_id": null,
+                  "physics_mode": "none",
+                  "physics_bounce": 0.65,
+                  "auto_scale_z": false,
+                  "blend_mode": "normal",
+                  "layer_blur": 0.0,
+                  "drop_shadow": false,
+                  "perspective_shadow": false,
+                  "shading_enabled": false,
+                  "motion_blur": false,
+                  "wavy_noise": false,
+                  "follow_path_layer_id": null,
+                  "follow_path_rotate": true,
+                  "animated_layer_order": false,
+                  "layer_order_track": {
+                    "property_name": "layer_order",
+                    "default_value": "",
+                    "loop_mode": "none",
+                    "interval": 1,
+                    "keyframes": []
+                  },
+                  "tracks": {
+                    "x": {
+                      "property_name": "x",
+                      "default_value": 215.8,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "y": {
+                      "property_name": "y",
+                      "default_value": -133.12,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "z": {
+                      "property_name": "z",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotation": {
+                      "property_name": "rotation",
+                      "default_value": 90.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_x": {
+                      "property_name": "rotate_x",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_y": {
+                      "property_name": "rotate_y",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_x": {
+                      "property_name": "scale_x",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_y": {
+                      "property_name": "scale_y",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "opacity": {
+                      "property_name": "opacity",
+                      "default_value": 1.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "path_progress": {
+                      "property_name": "path_progress",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    }
+                  },
+                  "motion_handles": {},
+                  "children": [],
+                  "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1782\u17d2\u179a\u17b6\u1794\u17cb\u1797\u17d2\u1793\u17c2\u1780_\u179f\u17d2\u178f\u17b6\u17c6.png",
+                  "width": 2048.0,
+                  "height": 2048.0
+                }
+              ]
+            },
+            {
+              "id": "bfd8675c",
+              "name": "Eyes Closed",
+              "layer_type": "group",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [
+                {
+                  "id": "e3ac743b",
+                  "name": "EyeClosed_L",
+                  "layer_type": "image",
+                  "visible": true,
+                  "locked": false,
+                  "label_color": "",
+                  "origin_x": 0.0,
+                  "origin_y": 0.0,
+                  "bound_bone_id": null,
+                  "mask_mode": "none",
+                  "curver_layer_id": null,
+                  "mesh_layer_id": null,
+                  "physics_mode": "none",
+                  "physics_bounce": 0.65,
+                  "auto_scale_z": false,
+                  "blend_mode": "normal",
+                  "layer_blur": 0.0,
+                  "drop_shadow": false,
+                  "perspective_shadow": false,
+                  "shading_enabled": false,
+                  "motion_blur": false,
+                  "wavy_noise": false,
+                  "follow_path_layer_id": null,
+                  "follow_path_rotate": true,
+                  "animated_layer_order": false,
+                  "layer_order_track": {
+                    "property_name": "layer_order",
+                    "default_value": "",
+                    "loop_mode": "none",
+                    "interval": 1,
+                    "keyframes": []
+                  },
+                  "tracks": {
+                    "x": {
+                      "property_name": "x",
+                      "default_value": 215.8,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "y": {
+                      "property_name": "y",
+                      "default_value": -133.12,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "z": {
+                      "property_name": "z",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotation": {
+                      "property_name": "rotation",
+                      "default_value": 90.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_x": {
+                      "property_name": "rotate_x",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_y": {
+                      "property_name": "rotate_y",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_x": {
+                      "property_name": "scale_x",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_y": {
+                      "property_name": "scale_y",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "opacity": {
+                      "property_name": "opacity",
+                      "default_value": 1.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "path_progress": {
+                      "property_name": "path_progress",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    }
+                  },
+                  "motion_handles": {},
+                  "children": [],
+                  "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1797\u17d2\u1793\u17c2\u1780\u1794\u17b7\u1791_\u1786\u17d2\u179c\u17c1\u1784.png",
+                  "width": 2048.0,
+                  "height": 2048.0
+                },
+                {
+                  "id": "03ad20c2",
+                  "name": "EyeClosed_R",
+                  "layer_type": "image",
+                  "visible": true,
+                  "locked": false,
+                  "label_color": "",
+                  "origin_x": 0.0,
+                  "origin_y": 0.0,
+                  "bound_bone_id": null,
+                  "mask_mode": "none",
+                  "curver_layer_id": null,
+                  "mesh_layer_id": null,
+                  "physics_mode": "none",
+                  "physics_bounce": 0.65,
+                  "auto_scale_z": false,
+                  "blend_mode": "normal",
+                  "layer_blur": 0.0,
+                  "drop_shadow": false,
+                  "perspective_shadow": false,
+                  "shading_enabled": false,
+                  "motion_blur": false,
+                  "wavy_noise": false,
+                  "follow_path_layer_id": null,
+                  "follow_path_rotate": true,
+                  "animated_layer_order": false,
+                  "layer_order_track": {
+                    "property_name": "layer_order",
+                    "default_value": "",
+                    "loop_mode": "none",
+                    "interval": 1,
+                    "keyframes": []
+                  },
+                  "tracks": {
+                    "x": {
+                      "property_name": "x",
+                      "default_value": 215.8,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "y": {
+                      "property_name": "y",
+                      "default_value": -133.12,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "z": {
+                      "property_name": "z",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotation": {
+                      "property_name": "rotation",
+                      "default_value": 90.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_x": {
+                      "property_name": "rotate_x",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "rotate_y": {
+                      "property_name": "rotate_y",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_x": {
+                      "property_name": "scale_x",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "scale_y": {
+                      "property_name": "scale_y",
+                      "default_value": 0.13,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "opacity": {
+                      "property_name": "opacity",
+                      "default_value": 1.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    },
+                    "path_progress": {
+                      "property_name": "path_progress",
+                      "default_value": 0.0,
+                      "loop_mode": "none",
+                      "interval": 1,
+                      "keyframes": []
+                    }
+                  },
+                  "motion_handles": {},
+                  "children": [],
+                  "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1797\u17d2\u1793\u17c2\u1780\u1794\u17b7\u1791_\u179f\u17d2\u178f\u17b6\u17c6.png",
+                  "width": 2048.0,
+                  "height": 2048.0
+                }
+              ]
+            }
+          ],
+          "active_child_track": {
+            "property_name": "active_child",
+            "default_value": "93cd20be",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": "93cd20be",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              },
+              {
+                "frame": 36,
+                "value": "bfd8675c",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              },
+              {
+                "frame": 40,
+                "value": "93cd20be",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "915ee57d",
+          "name": "Eyebrow_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1785\u17b7\u1789\u17d2\u1785\u17be\u1798_\u1786\u17d2\u179c\u17c1\u1784.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "79ca408a",
+          "name": "Eyebrow_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1785\u17b7\u1789\u17d2\u1785\u17be\u1798_\u179f\u17d2\u178f\u17b6\u17c6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "cedc5f37",
+          "name": "Nose",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1785\u17d2\u179a\u1798\u17bb\u17c7.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "05a6049d",
+          "name": "Mouth Switch",
+          "layer_type": "switch",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [
+            {
+              "id": "2a6b10df",
+              "name": "Rest",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 215.8,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -133.12,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1798\u17b6\u178f\u17cb\u1794\u17b7\u1791.png",
+              "width": 2048.0,
+              "height": 2048.0
+            },
+            {
+              "id": "25249507",
+              "name": "Open (Ah)",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 215.8,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -133.12,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1798\u17b6\u178f\u17cb\u17a2\u17b6.png",
+              "width": 2048.0,
+              "height": 2048.0
+            },
+            {
+              "id": "f08f46a9",
+              "name": "Smile",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 215.8,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -133.12,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1798\u17b6\u178f\u17cb\u1789\u1789\u17b9\u1798.png",
+              "width": 2048.0,
+              "height": 2048.0
+            },
+            {
+              "id": "44941cb9",
+              "name": "Ee",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 215.8,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -133.12,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1798\u17b6\u178f\u17cb\u17a2\u17ca\u17b8.png",
+              "width": 2048.0,
+              "height": 2048.0
+            },
+            {
+              "id": "4b5e0c5f",
+              "name": "Oo",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 215.8,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -133.12,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.13,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1798\u17b6\u178f\u17cb\u17a2\u17bc.png",
+              "width": 2048.0,
+              "height": 2048.0
+            }
+          ],
+          "active_child_track": {
+            "property_name": "active_child",
+            "default_value": "f08f46a9",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": "f08f46a9",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "094e1b36",
+          "name": "Front Hair",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u179f\u1780\u17cb\u1781\u17b6\u1784\u1798\u17bb\u1781.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "1c08d7d2",
+          "name": "Head Krama",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 215.8,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1780\u17d2\u179a\u1798\u17b6\u1780\u17d2\u1794\u17b6\u179b.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "2b5f82b1",
+          "name": "UpperArm_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_uarm_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -36.4,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u178a\u17be\u1798\u178a\u17c3_\u179f\u17d2\u178f\u17b6\u17c6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "99b8e472",
+          "name": "Forearm_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_farm_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -37.7,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1780\u17c6\u1797\u17bd\u1793\u178a\u17c3_\u179f\u17d2\u178f\u17b6\u17c6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        },
+        {
+          "id": "c200c66c",
+          "name": "Hand_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "km_hand_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -45.5,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 133.12,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.13,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Khmer_Moho_Modular_HD\\PNG\\\u1794\u17b6\u178f\u178a\u17c3_\u179f\u17d2\u178f\u17b6\u17c6.png",
+          "width": 2048.0,
+          "height": 2048.0
+        }
+      ],
+      "bones": [
+        {
+          "id": "km_torso",
+          "name": "Torso",
+          "parent_id": null,
+          "position": [
+            0,
+            0
+          ],
+          "angle": -90.0,
+          "length": 162.5,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_head",
+          "name": "Head",
+          "parent_id": "km_torso",
+          "position": [
+            1.3,
+            0
+          ],
+          "angle": 0.0,
+          "length": 169.0,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_uarm_l",
+          "name": "UpperArm_L",
+          "parent_id": "km_torso",
+          "position": [
+            -23.400000000000002,
+            -41.6
+          ],
+          "angle": -155.0,
+          "length": 80.60000000000001,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_farm_l",
+          "name": "Forearm_L",
+          "parent_id": "km_uarm_l",
+          "position": [
+            0,
+            0
+          ],
+          "angle": -15.0,
+          "length": 88.4,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_hand_l",
+          "name": "Hand_L",
+          "parent_id": "km_farm_l",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 0.0,
+          "length": 54.6,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_uarm_r",
+          "name": "UpperArm_R",
+          "parent_id": "km_torso",
+          "position": [
+            -23.400000000000002,
+            41.6
+          ],
+          "angle": 155.0,
+          "length": 80.60000000000001,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_farm_r",
+          "name": "Forearm_R",
+          "parent_id": "km_uarm_r",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 15.0,
+          "length": 88.4,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_hand_r",
+          "name": "Hand_R",
+          "parent_id": "km_farm_r",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 0.0,
+          "length": 54.6,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_thigh_l",
+          "name": "Thigh_L",
+          "parent_id": null,
+          "position": [
+            -23.400000000000002,
+            2.6
+          ],
+          "angle": 96.0,
+          "length": 101.4,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_shin_l",
+          "name": "Shin_L",
+          "parent_id": "km_thigh_l",
+          "position": [
+            0,
+            0
+          ],
+          "angle": -6.0,
+          "length": 96.2,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_foot_l",
+          "name": "Foot_L",
+          "parent_id": "km_shin_l",
+          "position": [
+            0,
+            0
+          ],
+          "angle": -10.0,
+          "length": 46.800000000000004,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_thigh_r",
+          "name": "Thigh_R",
+          "parent_id": null,
+          "position": [
+            23.400000000000002,
+            2.6
+          ],
+          "angle": 84.0,
+          "length": 101.4,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_shin_r",
+          "name": "Shin_R",
+          "parent_id": "km_thigh_r",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 6.0,
+          "length": 96.2,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "km_foot_r",
+          "name": "Foot_R",
+          "parent_id": "km_shin_r",
+          "position": [
+            0,
+            0
+          ],
+          "angle": 10.0,
+          "length": 46.800000000000004,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        }
+      ],
+      "bone_tracks": {
+        "km_uarm_r:angle": {
+          "property_name": "km_uarm_r:angle",
+          "default_value": 155.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 155.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 18,
+              "value": 60.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 48,
+              "value": 60.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 72,
+              "value": 155.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "km_farm_r:angle": {
+          "property_name": "km_farm_r:angle",
+          "default_value": 15.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 15.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 18,
+              "value": -45.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 28,
+              "value": -10.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 38,
+              "value": -45.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 48,
+              "value": -10.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 72,
+              "value": 15.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "km_uarm_l:angle": {
+          "property_name": "km_uarm_l:angle",
+          "default_value": -155.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 74,
+              "value": -82.77296134046881,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "km_farm_l:angle": {
+          "property_name": "km_farm_l:angle",
+          "default_value": -15.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 74,
+              "value": 259.3576736693892,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

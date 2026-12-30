@@ -1,0 +1,2117 @@
+{
+  "version": "1.0",
+  "id": "8a3f1dbe",
+  "name": "Project 65",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 1440,
+  "background_color": "#F5F7FA",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "noise_amp": {
+      "property_name": "noise_amp",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "layer_order_track": {
+    "property_name": "layer_order",
+    "default_value": "",
+    "loop_mode": "none",
+    "interval": 1,
+    "keyframes": []
+  },
+  "markers": {},
+  "subtitles": [],
+  "subtitle_speakers": {},
+  "subtitle_switches": {},
+  "subtitle_voices": {},
+  "beat_frames": [],
+  "dof_enabled": false,
+  "dof_focus_z": 0.0,
+  "dof_range": 250.0,
+  "video_volume": 1.0,
+  "voice_volume": 1.0,
+  "bg_volume": 1.0,
+  "sfx_volume": 1.0,
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "062b64c0",
+      "name": "Bone Rig 2",
+      "layer_type": "bone",
+      "visible": true,
+      "locked": false,
+      "clip_start_frame": 0,
+      "clip_end_frame": 0,
+      "chroma_key_enabled": false,
+      "chroma_key_color": "#00B140",
+      "chroma_key_tolerance": 0.28,
+      "chroma_key_softness": 0.12,
+      "face_smooth": 0.0,
+      "face_brighten": 0.0,
+      "color_lut": "none",
+      "color_exposure": 0.0,
+      "color_contrast": 0.0,
+      "color_saturation": 0.0,
+      "color_temperature": 0.0,
+      "color_highlights": 0.0,
+      "color_shadows": 0.0,
+      "color_brilliance": 0.0,
+      "color_sharpen": 0.0,
+      "color_clarity": 0.0,
+      "color_whites": 0.0,
+      "color_blacks": 0.0,
+      "color_hue": 0.0,
+      "color_fade": 0.0,
+      "color_vignette": 0.0,
+      "color_grain": 0.0,
+      "displacement_strength": 0.0,
+      "repeat_mode": "none",
+      "repeat_count": 8,
+      "repeat_radius": 0.0,
+      "repeat_cols": 3,
+      "repeat_rows": 3,
+      "repeat_spacing_x": 160.0,
+      "repeat_spacing_y": 160.0,
+      "repeat_mirror_axis": "x",
+      "label_color": "",
+      "solo": false,
+      "tags": [],
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "extrude_3d_depth": 0.0,
+      "face_camera": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "shadow_offset": 14.0,
+      "shadow_blur": 12.0,
+      "shadow_color": "#000000",
+      "shadow_direction": -45.0,
+      "shadow_opacity": 0.45,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "shading_offset": 18.0,
+      "shading_blur": 10.0,
+      "shading_color": "#000000",
+      "shading_direction": 315.0,
+      "shading_inverted": false,
+      "shading_contraction": 0.0,
+      "outline_enabled": false,
+      "outline_width": 5.0,
+      "outline_color": "#FFFFFF",
+      "outline_opacity": 1.0,
+      "fill_overlay_enabled": false,
+      "fill_overlay_color": "#38BDF8",
+      "fill_overlay_opacity": 0.7,
+      "fill_overlay_mode": "normal",
+      "gradient_overlay_enabled": false,
+      "gradient_overlay_start": "#38BDF8",
+      "gradient_overlay_end": "#8B5CF6",
+      "gradient_overlay_angle": 90.0,
+      "gradient_overlay_opacity": 0.65,
+      "outer_glow_enabled": false,
+      "outer_glow_color": "#38BDF8",
+      "outer_glow_radius": 18.0,
+      "outer_glow_intensity": 0.85,
+      "rim_light_enabled": false,
+      "rim_light_color": "#FFF3B0",
+      "rim_light_angle": 135.0,
+      "rim_light_width": 10.0,
+      "rim_light_blur": 8.0,
+      "rim_light_intensity": 0.85,
+      "inner_glow_enabled": false,
+      "inner_glow_color": "#FFFFFF",
+      "inner_glow_radius": 12.0,
+      "inner_glow_intensity": 0.65,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "clip_children": false,
+      "matte_layer_id": null,
+      "matte_mode": "none",
+      "mask_strokes": [],
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "wind_direction": {
+          "property_name": "wind_direction",
+          "default_value": -9.2,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 38,
+              "value": -34.4,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 68,
+              "value": -50.3,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 95,
+              "value": -28.2,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 108,
+              "value": -27.2,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "wind_strength": {
+          "property_name": "wind_strength",
+          "default_value": 20.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 38,
+              "value": 174.7,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 68,
+              "value": 133.4,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 95,
+              "value": 200.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "wind_turbulent_amp": {
+          "property_name": "wind_turbulent_amp",
+          "default_value": 40.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 108,
+              "value": 82.8,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "wind_turbulent_freq": {
+          "property_name": "wind_turbulent_freq",
+          "default_value": 20.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 95,
+              "value": 22.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "gravity_strength": {
+          "property_name": "gravity_strength",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 95,
+              "value": 36.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "gravity_direction": {
+          "property_name": "gravity_direction",
+          "default_value": 270.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "motion_timing": {},
+      "children": [
+        {
+          "id": "8a695061",
+          "name": "Vector Layer",
+          "layer_type": "vector",
+          "visible": true,
+          "locked": false,
+          "clip_start_frame": 0,
+          "clip_end_frame": 0,
+          "chroma_key_enabled": false,
+          "chroma_key_color": "#00B140",
+          "chroma_key_tolerance": 0.28,
+          "chroma_key_softness": 0.12,
+          "face_smooth": 0.0,
+          "face_brighten": 0.0,
+          "color_lut": "none",
+          "color_exposure": 0.0,
+          "color_contrast": 0.0,
+          "color_saturation": 0.0,
+          "color_temperature": 0.0,
+          "color_highlights": 0.0,
+          "color_shadows": 0.0,
+          "color_brilliance": 0.0,
+          "color_sharpen": 0.0,
+          "color_clarity": 0.0,
+          "color_whites": 0.0,
+          "color_blacks": 0.0,
+          "color_hue": 0.0,
+          "color_fade": 0.0,
+          "color_vignette": 0.0,
+          "color_grain": 0.0,
+          "displacement_strength": 0.0,
+          "repeat_mode": "none",
+          "repeat_count": 8,
+          "repeat_radius": 0.0,
+          "repeat_cols": 3,
+          "repeat_rows": 3,
+          "repeat_spacing_x": 160.0,
+          "repeat_spacing_y": 160.0,
+          "repeat_mirror_axis": "x",
+          "label_color": "",
+          "solo": false,
+          "tags": [],
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": null,
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "extrude_3d_depth": 0.0,
+          "face_camera": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "shadow_offset": 14.0,
+          "shadow_blur": 12.0,
+          "shadow_color": "#000000",
+          "shadow_direction": -45.0,
+          "shadow_opacity": 0.45,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "shading_offset": 18.0,
+          "shading_blur": 10.0,
+          "shading_color": "#000000",
+          "shading_direction": 315.0,
+          "shading_inverted": false,
+          "shading_contraction": 0.0,
+          "outline_enabled": false,
+          "outline_width": 5.0,
+          "outline_color": "#FFFFFF",
+          "outline_opacity": 1.0,
+          "fill_overlay_enabled": false,
+          "fill_overlay_color": "#38BDF8",
+          "fill_overlay_opacity": 0.7,
+          "fill_overlay_mode": "normal",
+          "gradient_overlay_enabled": false,
+          "gradient_overlay_start": "#38BDF8",
+          "gradient_overlay_end": "#8B5CF6",
+          "gradient_overlay_angle": 90.0,
+          "gradient_overlay_opacity": 0.65,
+          "outer_glow_enabled": false,
+          "outer_glow_color": "#38BDF8",
+          "outer_glow_radius": 18.0,
+          "outer_glow_intensity": 0.85,
+          "rim_light_enabled": false,
+          "rim_light_color": "#FFF3B0",
+          "rim_light_angle": 135.0,
+          "rim_light_width": 10.0,
+          "rim_light_blur": 8.0,
+          "rim_light_intensity": 0.85,
+          "inner_glow_enabled": false,
+          "inner_glow_color": "#FFFFFF",
+          "inner_glow_radius": 12.0,
+          "inner_glow_intensity": 0.65,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "clip_children": false,
+          "matte_layer_id": null,
+          "matte_mode": "none",
+          "mask_strokes": [],
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "motion_timing": {},
+          "children": [],
+          "backdrop_blur": 0.0,
+          "paths": [
+            {
+              "id": "d1ef8393",
+              "name": "Rectangle",
+              "closed": true,
+              "liquid_op": "combine",
+              "hidden_edges": [],
+              "triangles": [],
+              "rest_points": [],
+              "start_frame": 0,
+              "style": {
+                "fill_color": "#4FC3F7",
+                "fill_enabled": true,
+                "stroke_color": "#1A1A2E",
+                "stroke_width": 3.0,
+                "stroke_enabled": true,
+                "stroke_cap": "round",
+                "stroke_join": "round",
+                "stroke_dashed": false,
+                "extra_strokes": [],
+                "opacity": 1.0,
+                "glow_enabled": false,
+                "glow_color": "#83D9FF",
+                "glow_width": 10.0,
+                "glow_blur": 16.0,
+                "glow_intensity": 1.0,
+                "glow_spread": 0.0,
+                "halo_only": false,
+                "shadow_enabled": false,
+                "shadow_color": "#000000",
+                "shadow_offset_x": 6.0,
+                "shadow_offset_y": 6.0,
+                "drift_color": "#FF7043",
+                "brush_preset": "ink",
+                "gradient_enabled": false,
+                "gradient_color2": "#1E88E5",
+                "gradient_angle": 90.0,
+                "gradient_type": "linear",
+                "gradient_stops": [],
+                "soft_edge": 0.0,
+                "texture_path": "",
+                "texture_repeat": "tile",
+                "texture_scale": 1.0,
+                "texture_rotation": 0.0
+              },
+              "points": [
+                {
+                  "pos": [
+                    379.1637563823536,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    378.4695146476243,
+                    175.9421998292621
+                  ],
+                  "handle_out": [
+                    379.3253787967879,
+                    172.26587427944568
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    382.866648328666,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    382.15384162900085,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    383.5794550283311,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    386.5695402749784,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    385.8567335753133,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    387.28234697464353,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    390.27243222129084,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    389.5596255216257,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    390.98523892095596,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    393.9753241676033,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    393.26251746793815,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    394.6881308672684,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    397.6782161139157,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    396.9654094142506,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    398.39102281358083,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    401.38110806022814,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    400.668301360563,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    402.09391475989327,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    405.0840000065406,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    404.37119330687545,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    405.7968067062057,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    408.786891952853,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    408.0740852531879,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    409.49969865251813,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    412.48978389916545,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    411.7769771995003,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    413.20259059883057,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    416.1926758454779,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    415.47986914581276,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    416.905482545143,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    419.8955677917903,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    419.1827610921252,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    420.60837449145544,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    423.5984597381027,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    422.88565303843757,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    424.3112664377678,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    427.30135168441507,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    426.58854498474994,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    428.0141583840802,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    431.0042436307275,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    430.2914369310624,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    431.7170503303926,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    434.70713557703994,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    433.9943288773748,
+                    172.96011601417496
+                  ],
+                  "handle_out": [
+                    435.41994227670506,
+                    172.96011601417496
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    172.96011601417496
+                  ],
+                  "handle_in": [
+                    438.24840510891806,
+                    172.26587427944568
+                  ],
+                  "handle_out": [
+                    439.1042692580817,
+                    175.9421998292621
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    188.8657200562897
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    185.8038912781826
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    191.9275488343968
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    204.77132409840442
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    201.70949532029732
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    207.8331528765115
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    220.67692814051912
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    217.61509936241205
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    223.73875691862622
+                  ],
+                  "bone_weights": {
+                    "d8306edb": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    236.58253218263386
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    233.52070340452676
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    239.64436096074095
+                  ],
+                  "bone_weights": {
+                    "d8306edb": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    252.4881362247486
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    249.4263074466415
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    255.54996500285566
+                  ],
+                  "bone_weights": {
+                    "ffaba9b5": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    268.3937402668633
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    265.3319114887562
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    271.4555690449704
+                  ],
+                  "bone_weights": {
+                    "ffaba9b5": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    284.299344308978
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    281.2375155308709
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    287.3611730870851
+                  ],
+                  "bone_weights": {
+                    "ffaba9b5": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    300.20494835109275
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    297.14311957298565
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    303.26677712919985
+                  ],
+                  "bone_weights": {
+                    "02dc6341": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    316.1105523932075
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    313.0487236151004
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    319.1723811713146
+                  ],
+                  "bone_weights": {
+                    "02dc6341": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    332.0161564353222
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    328.9543276572151
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    335.0779852134293
+                  ],
+                  "bone_weights": {
+                    "b32cee6c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    347.9217604774369
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    344.8599316993298
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    350.983589255544
+                  ],
+                  "bone_weights": {
+                    "b32cee6c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    363.8273645195517
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    360.7655357414446
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    366.8891932976588
+                  ],
+                  "bone_weights": {
+                    "f9fe2e4c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    379.7329685616664
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    376.6711397835593
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    382.7947973397735
+                  ],
+                  "bone_weights": {
+                    "f9fe2e4c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    395.6385726037811
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    392.576743825674
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    398.7004013818882
+                  ],
+                  "bone_weights": {
+                    "f9fe2e4c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    411.54417664589585
+                  ],
+                  "handle_in": [
+                    438.41002752335237,
+                    408.48234786778875
+                  ],
+                  "handle_out": [
+                    438.41002752335237,
+                    414.60600542400294
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    438.41002752335237,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    439.1042692580817,
+                    424.4676968729234
+                  ],
+                  "handle_out": [
+                    438.24840510891806,
+                    428.14402242273985
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    434.70713557703994,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    435.41994227670506,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    433.9943288773748,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    431.0042436307275,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    431.7170503303926,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    430.2914369310624,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    427.30135168441507,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    428.0141583840802,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    426.58854498474994,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    423.5984597381027,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    424.3112664377678,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    422.88565303843757,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    419.8955677917903,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    420.60837449145544,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    419.1827610921252,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    416.1926758454779,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    416.905482545143,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    415.47986914581276,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    412.48978389916545,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    413.20259059883057,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    411.7769771995003,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    408.786891952853,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    409.49969865251813,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    408.0740852531879,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    405.0840000065406,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    405.7968067062057,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    404.37119330687545,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    401.38110806022814,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    402.09391475989327,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    400.668301360563,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    397.6782161139157,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    398.39102281358083,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    396.9654094142506,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    393.9753241676033,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    394.6881308672684,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    393.26251746793815,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    390.27243222129084,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    390.98523892095596,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    389.5596255216257,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    386.5695402749784,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    387.28234697464353,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    385.8567335753133,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    382.866648328666,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    383.5794550283311,
+                    427.44978068801055
+                  ],
+                  "handle_out": [
+                    382.15384162900085,
+                    427.44978068801055
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    427.44978068801055
+                  ],
+                  "handle_in": [
+                    379.3253787967879,
+                    428.14402242273985
+                  ],
+                  "handle_out": [
+                    378.4695146476243,
+                    424.4676968729234
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    411.54417664589585
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    414.60600542400294
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    408.48234786778875
+                  ],
+                  "bone_weights": {
+                    "1d95e71a": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    395.6385726037811
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    398.7004013818882
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    392.576743825674
+                  ],
+                  "bone_weights": {
+                    "f9fe2e4c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    379.7329685616664
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    382.7947973397735
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    376.6711397835593
+                  ],
+                  "bone_weights": {
+                    "f9fe2e4c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    363.8273645195517
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    366.8891932976588
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    360.7655357414446
+                  ],
+                  "bone_weights": {
+                    "f9fe2e4c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    347.9217604774369
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    350.983589255544
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    344.8599316993298
+                  ],
+                  "bone_weights": {
+                    "b32cee6c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    332.0161564353222
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    335.0779852134293
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    328.9543276572151
+                  ],
+                  "bone_weights": {
+                    "b32cee6c": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    316.1105523932075
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    319.1723811713146
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    313.0487236151004
+                  ],
+                  "bone_weights": {
+                    "02dc6341": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    300.20494835109275
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    303.26677712919985
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    297.14311957298565
+                  ],
+                  "bone_weights": {
+                    "02dc6341": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    284.299344308978
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    287.3611730870851
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    281.2375155308709
+                  ],
+                  "bone_weights": {
+                    "ffaba9b5": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    268.3937402668633
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    271.4555690449704
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    265.3319114887562
+                  ],
+                  "bone_weights": {
+                    "ffaba9b5": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    252.4881362247486
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    255.54996500285566
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    249.4263074466415
+                  ],
+                  "bone_weights": {
+                    "ffaba9b5": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    236.58253218263386
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    239.64436096074095
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    233.52070340452676
+                  ],
+                  "bone_weights": {
+                    "d8306edb": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    220.67692814051912
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    223.73875691862622
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    217.61509936241205
+                  ],
+                  "bone_weights": {
+                    "d8306edb": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    204.77132409840442
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    207.8331528765115
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    201.70949532029732
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                },
+                {
+                  "pos": [
+                    379.1637563823536,
+                    188.8657200562897
+                  ],
+                  "handle_in": [
+                    379.1637563823536,
+                    191.9275488343968
+                  ],
+                  "handle_out": [
+                    379.1637563823536,
+                    185.8038912781826
+                  ],
+                  "bone_weights": {
+                    "881f4fae": 1.0
+                  }
+                }
+              ]
+            }
+          ],
+          "point_tracks": {}
+        }
+      ],
+      "bones": [
+        {
+          "id": "881f4fae",
+          "name": "Bone 1",
+          "parent_id": null,
+          "position": [
+            407.73550181151336,
+            175.21795375172036
+          ],
+          "angle": 89.23610153907008,
+          "length": 37.61575158305571,
+          "strength": 15.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#F472B6",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "ignored_by_ik": false,
+          "arc_ik": false,
+          "max_ik_stretch": 1.0,
+          "ik_bend_dir": 0,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "d8306edb",
+          "name": "Bone 2",
+          "parent_id": "881f4fae",
+          "position": [
+            0.0,
+            0.0
+          ],
+          "angle": -0.06641702532800764,
+          "length": 34.60704959224525,
+          "strength": 13.8,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#F472B6",
+          "dynamics_enabled": true,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "ignored_by_ik": false,
+          "arc_ik": false,
+          "max_ik_stretch": 1.0,
+          "ik_bend_dir": 0,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "ffaba9b5",
+          "name": "Bone 3",
+          "parent_id": "d8306edb",
+          "position": [
+            0.0,
+            0.0
+          ],
+          "angle": 1.6487709479465025,
+          "length": 35.10849646407086,
+          "strength": 14.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#F472B6",
+          "dynamics_enabled": true,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "ignored_by_ik": false,
+          "arc_ik": false,
+          "max_ik_stretch": 1.0,
+          "ik_bend_dir": 0,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "02dc6341",
+          "name": "Bone 4",
+          "parent_id": "ffaba9b5",
+          "position": [
+            1.2140051608791949,
+            -0.8876814147405375
+          ],
+          "angle": -0.8184554616885862,
+          "length": 32.80758055833786,
+          "strength": 13.1,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#F472B6",
+          "dynamics_enabled": true,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "ignored_by_ik": false,
+          "arc_ik": false,
+          "max_ik_stretch": 1.0,
+          "ik_bend_dir": 0,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "b32cee6c",
+          "name": "Bone 5",
+          "parent_id": "02dc6341",
+          "position": [
+            -0.0836030534817376,
+            -2.2760218372893064
+          ],
+          "angle": 2.1475854282984983,
+          "length": 39.9878700208798,
+          "strength": 16.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#F472B6",
+          "dynamics_enabled": true,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "ignored_by_ik": false,
+          "arc_ik": false,
+          "max_ik_stretch": 1.0,
+          "ik_bend_dir": 0,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "f9fe2e4c",
+          "name": "Bone 6",
+          "parent_id": "b32cee6c",
+          "position": [
+            0.9251506255050388,
+            -0.8705459283056243
+          ],
+          "angle": -2.1475854282984983,
+          "length": 37.29814088082304,
+          "strength": 14.9,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#F472B6",
+          "dynamics_enabled": true,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "ignored_by_ik": false,
+          "arc_ik": false,
+          "max_ik_stretch": 1.0,
+          "ik_bend_dir": 0,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "1d95e71a",
+          "name": "Bone 7",
+          "parent_id": "f9fe2e4c",
+          "position": [
+            0.23763163366368223,
+            -1.1811287883195973
+          ],
+          "angle": 0.8425242607404186,
+          "length": 33.78321536820668,
+          "strength": 13.5,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#F472B6",
+          "dynamics_enabled": true,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "ignored_by_ik": false,
+          "arc_ik": false,
+          "max_ik_stretch": 1.0,
+          "ik_bend_dir": 0,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        }
+      ],
+      "bone_tracks": {
+        "881f4fae:x": {
+          "property_name": "881f4fae:x",
+          "default_value": 407.73550181151336,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 407.73550181151336,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 17,
+              "value": 168.89453913103284,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "881f4fae:y": {
+          "property_name": "881f4fae:y",
+          "default_value": 175.21795375172036,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 175.21795375172036,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 17,
+              "value": 193.39063569480038,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

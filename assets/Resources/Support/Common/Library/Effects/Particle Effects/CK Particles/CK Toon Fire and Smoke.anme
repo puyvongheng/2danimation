@@ -1,0 +1,4724 @@
+application/x-vnd.lm_mohodoc
+version 44
+### Created in Moho version 10.0, © 1999-2014 Smith Micro Software, Inc.
+### Created: Wed Jan 29 22:24:53 2014
+#escaped_quotes
+
+### static values
+dimensions 1280 720
+frame_range 1 240
+fps 12
+render_scale 1
+back_color 234 234 234 255
+noise_grain 0
+allow_3d true
+depth_sort false
+distance_sort false
+depth_of_field false 2 1 0.008333
+global_render_style 0 0 0 true
+stereo_mode 0
+stereo_separation -1
+extra_swf_frame false
+color_palette ""
+soundtrack ""
+
+### styles
+style
+"CK Toon Fire & Smoke - Flame"
+	true
+	[
+		keys 1
+			0 0 0.1 0.5 0 0 0 0 1 0.309804 0.003922 1
+	]
+	true 0.00823
+	true
+	[
+		keys 1
+			0 0 0.1 0.5 0 0 0 0 0 0 0 1
+	]
+	1
+	""
+	false
+	6.283185
+	0.25
+	true
+	true
+	-1
+	-1
+	-1
+style
+"CK Toon Fire & Smoke - Black toon Smoke "
+	true
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0 0 0 1
+	]
+	true 0.00823
+	true
+	[
+		keys 1
+			0 0 0.1 0.5 0 0 0 0 0 0 0 1
+	]
+	1
+	""
+	false
+	6.283185
+	0.25
+	true
+	true
+	-1
+	-1
+	-1
+style
+"CK Toon Fire & Smoke - Flame 2"
+	true
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 1 0.509804 0.027451 1
+	]
+	true 0.00823
+	true
+	[
+		keys 1
+			0 0 0.1 0.5 0 0 0 0 0 0 0 1
+	]
+	1
+	""
+	false
+	6.283185
+	0.25
+	true
+	true
+	-1
+	-1
+	-1
+
+### layer comps
+
+### animated values
+camera_track
+[
+	keys 1
+		0 1 0.1 0.5 1 0 0 0 0 0 1.7321
+]
+camera_zoom
+[
+	keys 1
+		0 1 0.1 0.5 1 0 0 0 1
+]
+camera_roll
+[
+	keys 1
+		0 1 0.1 0.5 1 0 0 0 0
+]
+camera_pan_tilt
+[
+	keys 1
+		0 1 0.1 0.5 1 0 0 0 0 0
+]
+
+### layers
+layer_type 3
+{
+	### generic layer values
+	name "CK toon Fire n Smoke"
+	uuid "6b4763b5-bb14-4b5a-a432-892014555667"
+	quality_flags 4094
+	animated_layer_effects false
+	origin 0 0
+	parent_bone -1
+	visible true
+	render_only false
+	edit_only false
+	scale_compensation true
+	rotate_to_follow false
+	face_camera false
+	masking 0
+	mask_expansion false
+	blend_mode 0
+	camera_immune false
+	dof_immune false
+	metadata
+		"FlexiBoneSubset"	""
+		"FlexiBoneElbow"	"FALSE"
+		"DocumentThumbnail"	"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VJUcXV/96qWzAkoooqQCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAzte1iHQdFudSmG4Qr8qZxvY8AfnXgF9fXOpXst5eTNNPM253bqT/QdgO1emfF+7ZNO02zA+WWV5SfdQAP/AEM15ZW0FpcQUUUVYBRRRQAUUUUAFFFdP4I8JTeI9TWWaIjTbdszuTgOeuwepPGfQfUZTdgPSvh7ph03wfaB12yXObhxnP3vu/8AjoWumpAABgDAFLWDdxhRRRSAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAZN/qJP8AdP8AKn0yb/USf7p/lT6r7KAKKKKkAooooAKji6v/AL1SVHF1f/eqlswJKKKKkAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAOA+LliZtGsr5QT9mmKNgdA46n8VA/GvJ6+itY0uHWdJudOuOI7hNuf7p6g/gQD+FfP8AqenXGk6lPYXS7ZoHKtgHB9CM9iOR7GtoPSwirRRRVgFFFFABRRRQB3Pg74d/23awarf3SrZSElYYs73wSpBPReR2zkeler2dlbafaR2lnCkMEQwiIMAf56571keB7OSx8GaZDJjcYjJx6OxcfowrerCTbYwoooqQCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBk3+ok/3T/Kn0yb/USf7p/lT6r7KAKKKKkAooooAKji6v8A71SVHF1f/eqlswJKKKKkAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKyfEPiTT/AA1ZC5vnYlztihTBeQ98D0Hc/wBSM+T638RNe1aVhBcNp9vn5YrZsN1PV+pP0wOOlUotge1zTRW8LTTypFGgyzuwVVHqSa5TxFpPhvxsEih1azGoRj93LBKkjbe6lQfmHP4H6nPjM881zM01xK80rnLPIxZmPuTTKtQt1EaGuaJeeHtTfT70L5iqGDpnY4I6qSBkdR9Qaz6e00rQpC0rmKMkohY7VJxkgds4H5CmVoAUUUUAFWtKtxeavZ2pUMJrhI8HvlgKq11/w00U6n4mW7dAYLAeaxI43nIQfXOT/wABpN2QHtFFFFc4wooooAKKKKACiiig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"
+		"LM_Message_end"	"TRUE"
+	timing_offset 0
+	follow_layer -1
+	follow_curve -1
+	follow_bending false
+	random_num 8653
+
+	### transforms
+	translation
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 -0.149084 -0.593674 0
+	]
+	scale
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 1 1 1
+	]
+	rotation_x
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	rotation_y
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	rotation_z
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	flip_h
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	flip_v
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	shear
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0 0 0
+	]
+	following
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	physics_nudge
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0 0
+	]
+
+	### layer effects
+	visibility
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 true
+	]
+	blur
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	alpha
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 1
+	]
+	ambient_occlusion
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	threshold
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+
+	### layer shadow
+	layer_shadow_on
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	layer_shadow_angle
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 5.497787
+	]
+	layer_shadow_offset
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.033333
+	]
+	layer_shadow_blur
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.016667
+	]
+	layer_shadow_expansion
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	layer_shadow_color
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+	]
+	layer_shadow_noise_amp
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	layer_shadow_noise_scale
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 64
+	]
+	layer_shadow_threshold
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+
+	### layer shading
+	layer_shading_on
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	layer_shading_angle
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 5.497787
+	]
+	layer_shading_offset
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.033333
+	]
+	layer_shading_blur
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.066667
+	]
+	layer_shading_contraction
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	layer_shading_color
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+	]
+	layer_shading_noise_amp
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	layer_shading_noise_scale
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 64
+	]
+	layer_shading_threshold
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+
+	### perspective shadow
+	perspective_shadow_on
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	perspective_shadow_blur
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.012346
+	]
+	perspective_shadow_scale
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 1
+	]
+	perspective_shadow_shear
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0
+	]
+	perspective_shadow_color
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+	]
+	perspective_shadow_threshold
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+
+	### motion blur
+	motion_blur_on
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	motion_blur_frames
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 2
+	]
+	motion_blur_skip
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 1
+	]
+	motion_blur_alpha_start
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.3
+	]
+	motion_blur_alpha_end
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.1
+	]
+	motion_blur_radius
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.008333
+	]
+
+	### layer outline
+	layer_outline_on
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	layer_outline_width
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.004115
+	]
+	layer_outline_color
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0 0 0 1
+	]
+
+	### layer color
+	layer_color_on
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	layer_color
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+	]
+
+	### physics
+	physics_enabled true
+	physics_static false
+	physics_sleeping false
+	physics_respawn 0
+	physics_velocity 0 0
+	physics_density 1
+	physics_friction 0.3
+	physics_restitution 0.5
+	physics_pivot false
+	physics_enable_motor false
+	physics_motor_speed 
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 3.141593
+	]
+	physics_motor_torque 10000
+	physics_force_field false
+	physics_force_field_vector 
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 0 1
+	]
+
+	### group layer values
+	expanded false
+	group_mask 0
+	depth_sort false
+	distance_sort false
+	layer_ordering
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 ""
+	]
+	enable_physics 
+	[
+		keys 1
+			0 1 0.1 0.5 1 0 0 0 false
+	]
+	gravity 0 -10
+	use_baked_physics false
+
+	### sub-layers
+	layer_type 6
+	{
+		### generic layer values
+		name "Black smoke"
+		uuid "b305493d-4d57-4366-9e15-8233959f5929"
+		quality_flags 2046
+		animated_layer_effects false
+		origin 0 0
+		parent_bone -2
+		visible true
+		render_only false
+		edit_only false
+		scale_compensation true
+		rotate_to_follow false
+		face_camera false
+		masking 0
+		mask_expansion false
+		blend_mode 0
+		camera_immune false
+		dof_immune false
+		metadata
+			"label_col"	"0"
+			"NewLayerScript"	"TRUE"
+			"hsv_image_sec"	""
+			"layer_script_sec"	""
+			"FlexiBoneSubset"	""
+			"FlexiBoneElbow"	"FALSE"
+			"DocumentThumbnail"	""
+			"LM_Message_end"	"TRUE"
+		timing_offset 0
+		follow_layer -1
+		follow_curve -1
+		follow_bending false
+		random_num 4235
+
+		### transforms
+		translation
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.075041 -0.157612 0
+		]
+		scale
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.915308 0.915308 0.915308
+		]
+		rotation_x
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		rotation_y
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		rotation_z
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		flip_h
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		flip_v
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		shear
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0 0
+		]
+		following
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		physics_nudge
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0
+		]
+
+		### layer effects
+		visibility
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 true
+		]
+		blur
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		alpha
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.8
+		]
+		ambient_occlusion
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		threshold
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+
+		### layer shadow
+		layer_shadow_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		layer_shadow_angle
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 5.497787
+		]
+		layer_shadow_offset
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.033333
+		]
+		layer_shadow_blur
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.004167
+		]
+		layer_shadow_expansion
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		layer_shadow_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+		]
+		layer_shadow_noise_amp
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		layer_shadow_noise_scale
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 64
+		]
+		layer_shadow_threshold
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+
+		### layer shading
+		layer_shading_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		layer_shading_angle
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 5.497787
+		]
+		layer_shading_offset
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		layer_shading_blur
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.020833
+		]
+		layer_shading_contraction
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.013889
+		]
+		layer_shading_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+		]
+		layer_shading_noise_amp
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		layer_shading_noise_scale
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 64
+		]
+		layer_shading_threshold
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+
+		### perspective shadow
+		perspective_shadow_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		perspective_shadow_blur
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.004167
+		]
+		perspective_shadow_scale
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 1
+		]
+		perspective_shadow_shear
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		perspective_shadow_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+		]
+		perspective_shadow_threshold
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+
+		### motion blur
+		motion_blur_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		motion_blur_frames
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 2
+		]
+		motion_blur_skip
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 1
+		]
+		motion_blur_alpha_start
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.3
+		]
+		motion_blur_alpha_end
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.1
+		]
+		motion_blur_radius
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.008333
+		]
+
+		### layer outline
+		layer_outline_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		layer_outline_width
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.006944
+		]
+		layer_outline_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0 0 1
+		]
+
+		### layer color
+		layer_color_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		layer_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+		]
+
+		### physics
+		physics_enabled true
+		physics_static false
+		physics_sleeping false
+		physics_respawn 0
+		physics_velocity 0 0
+		physics_density 1
+		physics_friction 0.3
+		physics_restitution 0.5
+		physics_pivot false
+		physics_enable_motor false
+		physics_motor_speed 
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 3.141593
+		]
+		physics_motor_torque 10000
+		physics_force_field false
+		physics_force_field_vector 
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 1
+		]
+
+		### actions
+		action "smoker" 0
+
+		### particle layer values
+		expanded false
+		num_particles 800
+		preview_particles 800
+		use_base_as_source false
+		particle_lifetime 500
+		seed 5354660
+		orient_particles false
+		free_floating true
+		evenly_spaced false
+		random_start_time false
+		source_shape 0.5 0.1 0
+		start_dir 1.460139
+		start_spread 0.174533
+		velocity 0.5
+		velocity_spread 0.2
+		damping 0.5
+		accel_angle 1.570796
+		accel_rate 0.8
+		start_full true
+		particle_activation 
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 true
+		]
+
+		### sub-layers
+		layer_type 1
+		{
+			### generic layer values
+			name "puff"
+			uuid "8f2451b8-df94-4007-8efd-8bf914aa5794"
+			quality_flags 4092
+			animated_layer_effects false
+			origin 0 0
+			parent_bone -1
+			visible true
+			render_only false
+			edit_only false
+			scale_compensation true
+			rotate_to_follow false
+			face_camera false
+			masking 0
+			mask_expansion false
+			blend_mode 0
+			camera_immune false
+			dof_immune false
+			metadata
+				"FlexiBoneSubset"	""
+				"FlexiBoneElbow"	"FALSE"
+				"label_col"	"0"
+				"LM_Message_end"	"TRUE"
+			timing_offset 0
+			follow_layer -1
+			follow_curve -1
+			follow_bending false
+			random_num 12510
+
+			### transforms
+			translation
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0
+			]
+			scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1 1 1
+			]
+			rotation_x
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_y
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_z
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			flip_h
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			flip_v
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0
+			]
+			following
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			physics_nudge
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0
+			]
+
+			### layer effects
+			visibility
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+			blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			alpha
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			ambient_occlusion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+
+			### layer shadow
+			layer_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shadow_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shadow_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			layer_shadow_expansion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shadow_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### layer shading
+			layer_shading_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shading_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shading_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shading_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.016667
+			]
+			layer_shading_contraction
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shading_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shading_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### perspective shadow
+			perspective_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			perspective_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			perspective_shadow_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			perspective_shadow_shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			perspective_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			perspective_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### motion blur
+			motion_blur_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			motion_blur_frames
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 2
+			]
+			motion_blur_skip
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			motion_blur_alpha_start
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.3
+			]
+			motion_blur_alpha_end
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.1
+			]
+			motion_blur_radius
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.008333
+			]
+
+			### layer outline
+			layer_outline_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_outline_width
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004115
+			]
+			layer_outline_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 1
+			]
+
+			### layer color
+			layer_color_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+			]
+
+			### physics
+			physics_enabled true
+			physics_static false
+			physics_sleeping false
+			physics_respawn 0
+			physics_velocity 0 0
+			physics_density 1
+			physics_friction 0.3
+			physics_restitution 0.5
+			physics_pivot false
+			physics_enable_motor false
+			physics_motor_speed 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 3.141593
+			]
+			physics_motor_torque 10000
+			physics_force_field false
+			physics_force_field_vector 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 1
+			]
+
+			### mesh layer values
+			noisy_shapes false
+			noisy_lines false
+			animated_noise false
+			extra_sketchy false
+			noise_amp 0.008333
+			noise_scale 0.066667
+			noise_interval 1
+			extra_lines 0
+			gap_filling false
+			exclude_lines_from_mask false
+			fill_texture ""
+			line_texture ""
+			3d_mode 0
+			3d_options 
+			[
+				3d_shading_mode 1
+				3d_shading_density 50
+				3d_shading_color 64 64 64 255
+				3d_silhouette_edges true
+				3d_material_edges true
+				3d_crease_edges true
+				3d_crease_angle 1.047198
+				3d_edge_extension 0
+				3d_backface_removal false
+				3d_reset_z false
+			]
+			mesh
+			[
+				curve_interpretation 1
+				points 4
+					[
+						keys 5
+							0 1 0.1 0.5 1 0 0 0 0.058511 0.09579
+							6 1 0.1 0.5 1 0 0 0 0.013268 0.114
+							18 1 0.1 0.5 1 0 0 0 -0.043316 0.212172
+							36 1 0.1 0.5 1 0 0 0 0.044854 -0.062153
+							48 1 0.1 0.5 1 0 0 0 0.044854 -0.062153
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					-2
+					true
+					1
+						0 0 
+					[
+						keys 5
+							0 1 0.1 0.5 1 0 0 0 0.087313 -0.055469
+							6 1 0.1 0.5 1 0 0 0 0.160656 0.065604
+							18 1 0.1 0.5 1 0 0 0 0.212555 0.207143
+							36 1 0.1 0.5 1 0 0 0 0.058218 -0.060744
+							48 1 0.1 0.5 1 0 0 0 0.058218 -0.060744
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					-2
+					true
+					1
+						0 1 
+					[
+						keys 3
+							0 1 0.1 0.5 1 0 0 0 -0.071426 -0.067254
+							18 1 0.1 0.5 1 0 0 0 0.11502 -0.113849
+							48 1 0.1 0.5 1 0 0 0 0.055949 -0.074407
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					-2
+					true
+					1
+						0 2 
+					[
+						keys 3
+							0 1 0.1 0.5 1 0 0 0 -0.010743 -0.013186
+							18 1 0.1 0.5 1 0 0 0 -0.038957 -0.087154
+							48 1 0.1 0.5 1 0 0 0 0.033217 -0.070466
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					-2
+					true
+					1
+						0 3 
+				curves 1
+					4 true
+					-1 -1 16
+						0 true
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0.423994
+						]
+						1 true
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0.361273
+						]
+						2 true
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0.423994
+						]
+						3 true
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0.361273
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 -0.1
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1.1
+						]
+				shapes 1
+					"S1" false true false true 
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 0
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 0 0
+					]
+					[
+						keys 1
+							0 0 0.1 0.5 0 0 0 0 0.125
+					]
+						4
+							0 0 0
+							0 1 0
+							0 2 0
+							0 3 0
+						""
+							false
+							[
+								keys 1
+									0 0 0.1 0.5 0 0 0 0 0.890196 0.890196 0.890196 1
+							]
+							false 0.00823
+							false
+							[
+								keys 1
+									0 0 0.1 0.5 0 0 0 0 0 0 0 1
+							]
+							1
+							""
+							false
+							6.283185
+							0.25
+							true
+							true
+							-1
+							-1
+							-1
+						"CK Toon Fire & Smoke - Black toon Smoke "
+						""
+
+				groups 0
+			]
+		}
+		layer_type 1
+		{
+			### generic layer values
+			name "puff"
+			uuid "ccfc0a9d-5f6c-4c63-97ea-a05e15b9bb0b"
+			quality_flags 4092
+			animated_layer_effects false
+			origin 0 0
+			parent_bone -1
+			visible true
+			render_only false
+			edit_only false
+			scale_compensation true
+			rotate_to_follow false
+			face_camera false
+			masking 0
+			mask_expansion false
+			blend_mode 0
+			camera_immune false
+			dof_immune false
+			metadata
+				"FlexiBoneSubset"	""
+				"FlexiBoneElbow"	"FALSE"
+				"LM_Message_end"	"TRUE"
+			timing_offset 0
+			follow_layer -1
+			follow_curve -1
+			follow_bending false
+			random_num 12510
+
+			### transforms
+			translation
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0
+			]
+			scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1 1 1
+			]
+			rotation_x
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_y
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_z
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			flip_h
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			flip_v
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0
+			]
+			following
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			physics_nudge
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0
+			]
+
+			### layer effects
+			visibility
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+			blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			alpha
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			ambient_occlusion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+
+			### layer shadow
+			layer_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shadow_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shadow_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			layer_shadow_expansion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shadow_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### layer shading
+			layer_shading_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shading_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shading_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shading_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.016667
+			]
+			layer_shading_contraction
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shading_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shading_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### perspective shadow
+			perspective_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			perspective_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			perspective_shadow_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			perspective_shadow_shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			perspective_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			perspective_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### motion blur
+			motion_blur_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			motion_blur_frames
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 2
+			]
+			motion_blur_skip
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			motion_blur_alpha_start
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.3
+			]
+			motion_blur_alpha_end
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.1
+			]
+			motion_blur_radius
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.008333
+			]
+
+			### layer outline
+			layer_outline_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_outline_width
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004115
+			]
+			layer_outline_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 1
+			]
+
+			### layer color
+			layer_color_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+			]
+
+			### physics
+			physics_enabled true
+			physics_static false
+			physics_sleeping false
+			physics_respawn 0
+			physics_velocity 0 0
+			physics_density 1
+			physics_friction 0.3
+			physics_restitution 0.5
+			physics_pivot false
+			physics_enable_motor false
+			physics_motor_speed 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 3.141593
+			]
+			physics_motor_torque 10000
+			physics_force_field false
+			physics_force_field_vector 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 1
+			]
+
+			### mesh layer values
+			noisy_shapes false
+			noisy_lines false
+			animated_noise false
+			extra_sketchy false
+			noise_amp 0.008333
+			noise_scale 0.066667
+			noise_interval 1
+			extra_lines 0
+			gap_filling false
+			exclude_lines_from_mask false
+			fill_texture ""
+			line_texture ""
+			3d_mode 0
+			3d_options 
+			[
+				3d_shading_mode 1
+				3d_shading_density 50
+				3d_shading_color 64 64 64 255
+				3d_silhouette_edges true
+				3d_material_edges true
+				3d_crease_edges true
+				3d_crease_angle 1.047198
+				3d_edge_extension 0
+				3d_backface_removal false
+				3d_reset_z false
+			]
+			mesh
+			[
+				curve_interpretation 1
+				points 4
+					[
+						keys 4
+							0 1 0.1 0.5 1 0 0 0 0.027009 0.099528
+							12 1 0.1 0.5 1 0 0 0 -0.198534 0.182616
+							24 1 0.1 0.5 1 0 0 0 -0.063339 0.257427
+							48 1 0.1 0.5 1 0 0 0 0.085535 -0.008189
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					-2
+					true
+					1
+						0 0 
+					[
+						keys 5
+							0 1 0.1 0.5 1 0 0 0 0.078431 -0.054415
+							12 1 0.1 0.5 1 0 0 0 0.112525 0.121069
+							24 1 0.1 0.5 1 0 0 0 0.263596 0.201726
+							36 1 0.1 0.5 1 0 0 0 0.414863 0.072774
+							48 1 0.1 0.5 1 0 0 0 0.096439 -0.012149
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					-2
+					true
+					1
+						0 1 
+					[
+						keys 4
+							0 1 0.1 0.5 1 0 0 0 -0.100768 -0.063773
+							12 1 0.1 0.5 1 0 0 0 -0.042534 -0.062162
+							24 1 0.1 0.5 1 0 0 0 0.11502 -0.113849
+							48 1 0.1 0.5 1 0 0 0 0.088603 -0.032002
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					-2
+					true
+					1
+						0 2 
+					[
+						keys 4
+							0 1 0.1 0.5 1 0 0 0 -0.198867 0.009134
+							12 1 0.1 0.5 1 0 0 0 -0.265226 0.013944
+							24 1 0.1 0.5 1 0 0 0 -0.172183 0.021332
+							48 1 0.1 0.5 1 0 0 0 0.073081 -0.01851
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					-2
+					true
+					1
+						0 3 
+				curves 1
+					4 true
+					-1 -1 16
+						0 true
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0.423994
+						]
+						1 true
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0.361273
+						]
+						2 true
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0.423994
+						]
+						3 true
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0.361273
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 -0.1
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1.1
+						]
+				shapes 1
+					"S1" false true false true 
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 1
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 0
+					]
+					[
+						keys 1
+							0 1 0.1 0.5 1 0 0 0 0 0
+					]
+					[
+						keys 1
+							0 0 0.1 0.5 0 0 0 0 0.125
+					]
+						4
+							0 0 0
+							0 1 0
+							0 2 0
+							0 3 0
+						""
+							false
+							[
+								keys 1
+									0 0 0.1 0.5 0 0 0 0 0.890196 0.890196 0.890196 1
+							]
+							false 0.00823
+							false
+							[
+								keys 1
+									0 0 0.1 0.5 0 0 0 0 0 0 0 1
+							]
+							1
+							""
+							false
+							6.283185
+							0.25
+							true
+							true
+							-1
+							-1
+							-1
+						"CK Toon Fire & Smoke - Black toon Smoke "
+						""
+
+				groups 0
+			]
+		}
+	}
+	layer_type 3
+	{
+		### generic layer values
+		name "CK Simple Toon Fire"
+		uuid "fdd30ca8-ebd7-4dc9-bd3c-623da82e3ab6"
+		quality_flags 2046
+		animated_layer_effects false
+		origin -0.014168 -0.192582
+		parent_bone -2
+		visible true
+		render_only false
+		edit_only false
+		scale_compensation true
+		rotate_to_follow false
+		face_camera false
+		masking 0
+		mask_expansion false
+		blend_mode 4
+		camera_immune false
+		dof_immune false
+		metadata
+			"hsv_image_sec"	""
+			"layer_script_sec"	""
+			"label_col"	"0"
+			"NewLayerScript"	"TRUE"
+			"FlexiBoneSubset"	""
+			"FlexiBoneElbow"	"FALSE"
+			"LM_Message_end"	"TRUE"
+		timing_offset 0
+		follow_layer -1
+		follow_curve -1
+		follow_bending false
+		random_num 11516
+
+		### transforms
+		translation
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.129419 0.095017 0
+		]
+		scale
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.903199 0.903199 0.903199
+		]
+		rotation_x
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		rotation_y
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		rotation_z
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		flip_h
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		flip_v
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		shear
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0 0
+		]
+		following
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		physics_nudge
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0
+		]
+
+		### layer effects
+		visibility
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 true
+		]
+		blur
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		alpha
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 1
+		]
+		ambient_occlusion
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		threshold
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+
+		### layer shadow
+		layer_shadow_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		layer_shadow_angle
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 5.497787
+		]
+		layer_shadow_offset
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.033333
+		]
+		layer_shadow_blur
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.004167
+		]
+		layer_shadow_expansion
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		layer_shadow_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+		]
+		layer_shadow_noise_amp
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		layer_shadow_noise_scale
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 64
+		]
+		layer_shadow_threshold
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+
+		### layer shading
+		layer_shading_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		layer_shading_angle
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 4.683825
+		]
+		layer_shading_offset
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.006944
+		]
+		layer_shading_blur
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.010417
+		]
+		layer_shading_contraction
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		layer_shading_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 1 1 1 0.501961
+		]
+		layer_shading_noise_amp
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		layer_shading_noise_scale
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 64
+		]
+		layer_shading_threshold
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+
+		### perspective shadow
+		perspective_shadow_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		perspective_shadow_blur
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.004167
+		]
+		perspective_shadow_scale
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 1
+		]
+		perspective_shadow_shear
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0
+		]
+		perspective_shadow_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+		]
+		perspective_shadow_threshold
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+
+		### motion blur
+		motion_blur_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		motion_blur_frames
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 2
+		]
+		motion_blur_skip
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 1
+		]
+		motion_blur_alpha_start
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.3
+		]
+		motion_blur_alpha_end
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.1
+		]
+		motion_blur_radius
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.008333
+		]
+
+		### layer outline
+		layer_outline_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		layer_outline_width
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.013889
+		]
+		layer_outline_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.894118 0.784314 0.345098 1
+		]
+
+		### layer color
+		layer_color_on
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		layer_color
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+		]
+
+		### physics
+		physics_enabled true
+		physics_static false
+		physics_sleeping false
+		physics_respawn 0
+		physics_velocity 0 0
+		physics_density 1
+		physics_friction 0.3
+		physics_restitution 0.5
+		physics_pivot false
+		physics_enable_motor false
+		physics_motor_speed 
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 3.141593
+		]
+		physics_motor_torque 10000
+		physics_force_field false
+		physics_force_field_vector 
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 0 1
+		]
+
+		### group layer values
+		expanded false
+		group_mask 1
+		depth_sort false
+		distance_sort false
+		layer_ordering
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 ""
+		]
+		enable_physics 
+		[
+			keys 1
+				0 1 0.1 0.5 1 0 0 0 false
+		]
+		gravity 0 -10
+		use_baked_physics false
+
+		### sub-layers
+		layer_type 6
+		{
+			### generic layer values
+			name "mask"
+			uuid "cd9f6562-fb43-4a44-8f43-a17d0cb2d915"
+			quality_flags 2046
+			animated_layer_effects false
+			origin 0 0
+			parent_bone -2
+			visible true
+			render_only false
+			edit_only false
+			scale_compensation true
+			rotate_to_follow false
+			face_camera false
+			masking 5
+			mask_expansion false
+			blend_mode 0
+			camera_immune false
+			dof_immune false
+			metadata
+				"label_col"	"0"
+				"NewLayerScript"	"TRUE"
+				"hsv_image_sec"	""
+				"layer_script_sec"	""
+				"FlexiBoneSubset"	""
+				"FlexiBoneElbow"	"FALSE"
+				"LM_Message_end"	"TRUE"
+			timing_offset 0
+			follow_layer -1
+			follow_curve -1
+			follow_bending false
+			random_num 4235
+
+			### transforms
+			translation
+			[
+				keys 2
+					0 1 0.1 0.5 1 0 0 0 -0.107056 -0.243369 0
+					67 1 0.1 0.5 1 0 0 0 -0.108499 -0.243369 0
+			]
+			scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.252708 0.252708 0.252708
+			]
+			rotation_x
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_y
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_z
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			flip_h
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			flip_v
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0
+			]
+			following
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			physics_nudge
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0
+			]
+
+			### layer effects
+			visibility
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+			blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			alpha
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			ambient_occlusion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+
+			### layer shadow
+			layer_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shadow_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shadow_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			layer_shadow_expansion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shadow_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### layer shading
+			layer_shading_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shading_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shading_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shading_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.016667
+			]
+			layer_shading_contraction
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shading_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shading_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### perspective shadow
+			perspective_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			perspective_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			perspective_shadow_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			perspective_shadow_shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			perspective_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			perspective_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### motion blur
+			motion_blur_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			motion_blur_frames
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 2
+			]
+			motion_blur_skip
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			motion_blur_alpha_start
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.3
+			]
+			motion_blur_alpha_end
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.1
+			]
+			motion_blur_radius
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.008333
+			]
+
+			### layer outline
+			layer_outline_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_outline_width
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.006944
+			]
+			layer_outline_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 1
+			]
+
+			### layer color
+			layer_color_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+			]
+
+			### physics
+			physics_enabled true
+			physics_static false
+			physics_sleeping false
+			physics_respawn 0
+			physics_velocity 0 0
+			physics_density 1
+			physics_friction 0.3
+			physics_restitution 0.5
+			physics_pivot false
+			physics_enable_motor false
+			physics_motor_speed 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 3.141593
+			]
+			physics_motor_torque 10000
+			physics_force_field false
+			physics_force_field_vector 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 1
+			]
+
+			### actions
+			action "smoker" 0
+
+			### particle layer values
+			expanded false
+			num_particles 60
+			preview_particles 60
+			use_base_as_source false
+			particle_lifetime 70
+			seed 4506250
+			orient_particles false
+			free_floating true
+			evenly_spaced false
+			random_start_time false
+			source_shape 0.5 0.1 0
+			start_dir 1.570796
+			start_spread 0.436332
+			velocity 1
+			velocity_spread 1.5
+			damping 0
+			accel_angle 1.504228
+			accel_rate 1.5
+			start_full true
+			particle_activation 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+
+			### sub-layers
+			layer_type 1
+			{
+				### generic layer values
+				name "puff"
+				uuid "b67a7531-96d0-4668-8011-4233e23a4502"
+				quality_flags 2044
+				animated_layer_effects false
+				origin 0 0
+				parent_bone -1
+				visible true
+				render_only false
+				edit_only false
+				scale_compensation true
+				rotate_to_follow false
+				face_camera false
+				masking 0
+				mask_expansion false
+				blend_mode 0
+				camera_immune false
+				dof_immune false
+				metadata
+					"fill_texture_sec"	""
+					"line_texture_sec"	""
+					"hsv_image_sec"	""
+					"layer_script_sec"	""
+					"label_col"	"0"
+					"NewLayerScript"	"TRUE"
+					"FlexiBoneSubset"	""
+					"FlexiBoneElbow"	"FALSE"
+					"LM_Message_end"	"TRUE"
+				timing_offset 0
+				follow_layer -1
+				follow_curve -1
+				follow_bending false
+				random_num 9496
+
+				### transforms
+				translation
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0
+				]
+				scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 2.700048 2.700048 2.700048
+				]
+				rotation_x
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				rotation_y
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				rotation_z
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				flip_h
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				flip_v
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				shear
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0
+				]
+				following
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.036
+				]
+				physics_nudge
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0
+				]
+
+				### layer effects
+				visibility
+				[
+					keys 2
+						0 1 0.1 0.5 1 0 0 0 true
+						35 1 0.1 0.5 1 0 0 0 false
+				]
+				blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				alpha
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				ambient_occlusion
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+
+				### layer shadow
+				layer_shadow_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_shadow_angle
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 5.497787
+				]
+				layer_shadow_offset
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.033333
+				]
+				layer_shadow_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004167
+				]
+				layer_shadow_expansion
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shadow_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				layer_shadow_noise_amp
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shadow_noise_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 64
+				]
+				layer_shadow_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### layer shading
+				layer_shading_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_shading_angle
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 5.497787
+				]
+				layer_shading_offset
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.033333
+				]
+				layer_shading_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.016667
+				]
+				layer_shading_contraction
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shading_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				layer_shading_noise_amp
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shading_noise_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 64
+				]
+				layer_shading_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### perspective shadow
+				perspective_shadow_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				perspective_shadow_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004167
+				]
+				perspective_shadow_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				perspective_shadow_shear
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				perspective_shadow_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				perspective_shadow_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### motion blur
+				motion_blur_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				motion_blur_frames
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 2
+				]
+				motion_blur_skip
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				motion_blur_alpha_start
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.3
+				]
+				motion_blur_alpha_end
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.1
+				]
+				motion_blur_radius
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.008333
+				]
+
+				### layer outline
+				layer_outline_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_outline_width
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004115
+				]
+				layer_outline_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 1
+				]
+
+				### layer color
+				layer_color_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+				]
+
+				### physics
+				physics_enabled true
+				physics_static false
+				physics_sleeping false
+				physics_respawn 0
+				physics_velocity 0 0
+				physics_density 1
+				physics_friction 0.3
+				physics_restitution 0.5
+				physics_pivot false
+				physics_enable_motor false
+				physics_motor_speed 
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 3.141593
+				]
+				physics_motor_torque 10000
+				physics_force_field false
+				physics_force_field_vector 
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 1
+				]
+
+				### actions
+				action "smoker" 0
+
+				### mesh layer values
+				noisy_shapes false
+				noisy_lines false
+				animated_noise false
+				extra_sketchy false
+				noise_amp 0.008333
+				noise_scale 0.066667
+				noise_interval 1
+				extra_lines 0
+				gap_filling false
+				exclude_lines_from_mask false
+				fill_texture ""
+				line_texture ""
+				3d_mode 0
+				3d_options 
+				[
+					3d_shading_mode 1
+					3d_shading_density 50
+					3d_shading_color 64 64 64 255
+					3d_silhouette_edges true
+					3d_material_edges true
+					3d_crease_edges true
+					3d_crease_angle 1.047198
+					3d_edge_extension 0
+					3d_backface_removal false
+					3d_reset_z false
+				]
+				mesh
+				[
+					curve_interpretation 1
+					points 4
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.002395 0.010934
+								6 1 0.1 0.5 1 0 0 0 -0.041853 0.187041
+								24 1 0.1 0.5 1 0 0 0 -0.342381 0.270039
+								35 1 0.1 0.5 1 0 0 0 -0.299074 0.000253
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 0 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 0.015811 -0.007272
+								6 1 0.1 0.5 1 0 0 0 0.039397 0.06166
+								24 1 0.1 0.5 1 0 0 0 -0.136022 0.053417
+								35 1 0.1 0.5 1 0 0 0 -0.277033 -0.021787
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 1 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.002395 -0.025478
+								6 1 0.1 0.5 1 0 0 0 -0.060366 -0.017312
+								24 1 0.1 0.5 1 0 0 0 -0.209515 -0.16804
+								35 1 0.1 0.5 1 0 0 0 -0.299074 -0.043828
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 2 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.020601 -0.007272
+								6 1 0.1 0.5 1 0 0 0 -0.148969 0.048314
+								24 1 0.1 0.5 1 0 0 0 -0.573757 0.082518
+								35 1 0.1 0.5 1 0 0 0 -0.321114 -0.021787
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 3 
+					curves 1
+						4 true
+						-1 -1 16
+							0 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							1 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							2 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							3 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 -0.1
+							]
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 1.1
+							]
+					shapes 1
+						"S1" false true false true 
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0 0
+						]
+						[
+							keys 1
+								0 0 0.1 0.5 0 0 0 0 0.125
+						]
+							4
+								0 0 0
+								0 1 0
+								0 2 0
+								0 3 0
+							""
+								false
+								[
+									keys 1
+										0 0 0.1 0.5 0 0 0 0 0.890196 0.890196 0.890196 1
+								]
+								false 0.00823
+								false
+								[
+									keys 1
+										0 0 0.1 0.5 0 0 0 0 0 0 0 1
+								]
+								1
+								""
+								false
+								6.283185
+								0.25
+								true
+								true
+								-1
+								-1
+								-1
+							""
+							""
+
+					groups 0
+				]
+			}
+		}
+		layer_type 6
+		{
+			### generic layer values
+			name "mask"
+			uuid "f67aef28-0f5f-4301-b581-3b72b587076f"
+			quality_flags 2046
+			animated_layer_effects false
+			origin 0 0
+			parent_bone -2
+			visible true
+			render_only false
+			edit_only false
+			scale_compensation true
+			rotate_to_follow false
+			face_camera false
+			masking 5
+			mask_expansion false
+			blend_mode 0
+			camera_immune false
+			dof_immune false
+			metadata
+				"label_col"	"0"
+				"NewLayerScript"	"TRUE"
+				"hsv_image_sec"	""
+				"layer_script_sec"	""
+				"FlexiBoneSubset"	""
+				"FlexiBoneElbow"	"FALSE"
+				"LM_Message_end"	"TRUE"
+			timing_offset 0
+			follow_layer -1
+			follow_curve -1
+			follow_bending false
+			random_num 4235
+
+			### transforms
+			translation
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.086556 -0.243369 0
+			]
+			scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.252708 0.252708 0.252708
+			]
+			rotation_x
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_y
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_z
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			flip_h
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+			flip_v
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0
+			]
+			following
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			physics_nudge
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0
+			]
+
+			### layer effects
+			visibility
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+			blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			alpha
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			ambient_occlusion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+
+			### layer shadow
+			layer_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shadow_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shadow_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			layer_shadow_expansion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shadow_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### layer shading
+			layer_shading_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shading_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shading_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shading_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.016667
+			]
+			layer_shading_contraction
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shading_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shading_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### perspective shadow
+			perspective_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			perspective_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			perspective_shadow_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			perspective_shadow_shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			perspective_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			perspective_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### motion blur
+			motion_blur_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			motion_blur_frames
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 2
+			]
+			motion_blur_skip
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			motion_blur_alpha_start
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.3
+			]
+			motion_blur_alpha_end
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.1
+			]
+			motion_blur_radius
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.008333
+			]
+
+			### layer outline
+			layer_outline_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_outline_width
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.006944
+			]
+			layer_outline_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 1
+			]
+
+			### layer color
+			layer_color_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+			]
+
+			### physics
+			physics_enabled true
+			physics_static false
+			physics_sleeping false
+			physics_respawn 0
+			physics_velocity 0 0
+			physics_density 1
+			physics_friction 0.3
+			physics_restitution 0.5
+			physics_pivot false
+			physics_enable_motor false
+			physics_motor_speed 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 3.141593
+			]
+			physics_motor_torque 10000
+			physics_force_field false
+			physics_force_field_vector 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 1
+			]
+
+			### actions
+			action "smoker" 0
+
+			### particle layer values
+			expanded false
+			num_particles 60
+			preview_particles 60
+			use_base_as_source false
+			particle_lifetime 70
+			seed 4506250
+			orient_particles false
+			free_floating true
+			evenly_spaced false
+			random_start_time false
+			source_shape 0.5 0.1 0
+			start_dir 1.325818
+			start_spread 0.436332
+			velocity 1.5
+			velocity_spread 1.5
+			damping 0
+			accel_angle 1.570796
+			accel_rate 2
+			start_full true
+			particle_activation 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+
+			### sub-layers
+			layer_type 1
+			{
+				### generic layer values
+				name "puff"
+				uuid "5d7b1e79-2b5c-4b91-94d7-03e521c2b725"
+				quality_flags 2044
+				animated_layer_effects false
+				origin 0 0
+				parent_bone -1
+				visible true
+				render_only false
+				edit_only false
+				scale_compensation true
+				rotate_to_follow false
+				face_camera false
+				masking 0
+				mask_expansion false
+				blend_mode 0
+				camera_immune false
+				dof_immune false
+				metadata
+					"fill_texture_sec"	""
+					"line_texture_sec"	""
+					"hsv_image_sec"	""
+					"layer_script_sec"	""
+					"label_col"	"0"
+					"NewLayerScript"	"TRUE"
+					"FlexiBoneSubset"	""
+					"FlexiBoneElbow"	"FALSE"
+					"LM_Message_end"	"TRUE"
+				timing_offset 0
+				follow_layer -1
+				follow_curve -1
+				follow_bending false
+				random_num 9496
+
+				### transforms
+				translation
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0
+				]
+				scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 2.700048 2.700048 2.700048
+				]
+				rotation_x
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				rotation_y
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				rotation_z
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				flip_h
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				flip_v
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				shear
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0
+				]
+				following
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.036
+				]
+				physics_nudge
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0
+				]
+
+				### layer effects
+				visibility
+				[
+					keys 2
+						0 1 0.1 0.5 1 0 0 0 true
+						35 1 0.1 0.5 1 0 0 0 false
+				]
+				blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				alpha
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				ambient_occlusion
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+
+				### layer shadow
+				layer_shadow_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_shadow_angle
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 5.497787
+				]
+				layer_shadow_offset
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.033333
+				]
+				layer_shadow_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004167
+				]
+				layer_shadow_expansion
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shadow_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				layer_shadow_noise_amp
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shadow_noise_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 64
+				]
+				layer_shadow_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### layer shading
+				layer_shading_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_shading_angle
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 5.497787
+				]
+				layer_shading_offset
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.033333
+				]
+				layer_shading_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.016667
+				]
+				layer_shading_contraction
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shading_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				layer_shading_noise_amp
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shading_noise_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 64
+				]
+				layer_shading_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### perspective shadow
+				perspective_shadow_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				perspective_shadow_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004167
+				]
+				perspective_shadow_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				perspective_shadow_shear
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				perspective_shadow_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				perspective_shadow_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### motion blur
+				motion_blur_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				motion_blur_frames
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 2
+				]
+				motion_blur_skip
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				motion_blur_alpha_start
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.3
+				]
+				motion_blur_alpha_end
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.1
+				]
+				motion_blur_radius
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.008333
+				]
+
+				### layer outline
+				layer_outline_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_outline_width
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004115
+				]
+				layer_outline_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 1
+				]
+
+				### layer color
+				layer_color_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+				]
+
+				### physics
+				physics_enabled true
+				physics_static false
+				physics_sleeping false
+				physics_respawn 0
+				physics_velocity 0 0
+				physics_density 1
+				physics_friction 0.3
+				physics_restitution 0.5
+				physics_pivot false
+				physics_enable_motor false
+				physics_motor_speed 
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 3.141593
+				]
+				physics_motor_torque 10000
+				physics_force_field false
+				physics_force_field_vector 
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 1
+				]
+
+				### actions
+				action "smoker" 0
+
+				### mesh layer values
+				noisy_shapes false
+				noisy_lines false
+				animated_noise false
+				extra_sketchy false
+				noise_amp 0.008333
+				noise_scale 0.066667
+				noise_interval 1
+				extra_lines 0
+				gap_filling false
+				exclude_lines_from_mask false
+				fill_texture ""
+				line_texture ""
+				3d_mode 0
+				3d_options 
+				[
+					3d_shading_mode 1
+					3d_shading_density 50
+					3d_shading_color 64 64 64 255
+					3d_silhouette_edges true
+					3d_material_edges true
+					3d_crease_edges true
+					3d_crease_angle 1.047198
+					3d_edge_extension 0
+					3d_backface_removal false
+					3d_reset_z false
+				]
+				mesh
+				[
+					curve_interpretation 1
+					points 4
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.00367 0.01118
+								6 1 0.1 0.5 1 0 0 0 -0.034932 0.198198
+								30 1 0.1 0.5 1 0 0 0 -0.326681 0.274039
+								35 1 0.1 0.5 1 0 0 0 -0.300359 0.013584
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 0 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 0.012486 -0.002189
+								6 1 0.1 0.5 1 0 0 0 0.042691 0.056984
+								30 1 0.1 0.5 1 0 0 0 -0.123179 0.063108
+								35 1 0.1 0.5 1 0 0 0 -0.277103 -0.020867
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 1 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.00627 -0.027944
+								6 1 0.1 0.5 1 0 0 0 -0.061608 -0.017356
+								30 1 0.1 0.5 1 0 0 0 -0.230502 -0.151323
+								35 1 0.1 0.5 1 0 0 0 -0.299276 -0.031985
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 2 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.017835 -0.013019
+								6 1 0.1 0.5 1 0 0 0 -0.149827 0.037752
+								30 1 0.1 0.5 1 0 0 0 -0.548292 0.084173
+								35 1 0.1 0.5 1 0 0 0 -0.324989 -0.023152
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 3 
+					curves 1
+						4 true
+						-1 -1 16
+							0 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							1 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							2 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							3 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 -0.1
+							]
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 1.1
+							]
+					shapes 1
+						"S1" true true false true 
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0 0
+						]
+						[
+							keys 1
+								0 0 0.1 0.5 0 0 0 0 0.125
+						]
+							4
+								0 0 0
+								0 1 0
+								0 2 0
+								0 3 0
+							""
+								false
+								[
+									keys 1
+										0 0 0.1 0.5 0 0 0 0 0.890196 0.890196 0.890196 1
+								]
+								false 0.00823
+								false
+								[
+									keys 1
+										0 0 0.1 0.5 0 0 0 0 0 0 0 1
+								]
+								1
+								""
+								false
+								6.283185
+								0.25
+								true
+								true
+								-1
+								-1
+								-1
+							""
+							""
+
+					groups 0
+				]
+			}
+		}
+		layer_type 6
+		{
+			### generic layer values
+			name "Flame"
+			uuid "13814cac-cc17-4622-b365-b345dccc5919"
+			quality_flags 2046
+			animated_layer_effects false
+			origin 0 0
+			parent_bone -2
+			visible true
+			render_only false
+			edit_only false
+			scale_compensation true
+			rotate_to_follow false
+			face_camera false
+			masking 0
+			mask_expansion false
+			blend_mode 0
+			camera_immune false
+			dof_immune false
+			metadata
+				"label_col"	"0"
+				"NewLayerScript"	"TRUE"
+				"hsv_image_sec"	""
+				"layer_script_sec"	""
+				"FlexiBoneSubset"	""
+				"FlexiBoneElbow"	"FALSE"
+				"LM_Message_end"	"TRUE"
+			timing_offset 0
+			follow_layer -1
+			follow_curve -1
+			follow_bending false
+			random_num 4235
+
+			### transforms
+			translation
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.020473 -0.19699 0
+			]
+			scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.244121 0.252708 0.252708
+			]
+			rotation_x
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_y
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			rotation_z
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			flip_h
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			flip_v
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0
+			]
+			following
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			physics_nudge
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0
+			]
+
+			### layer effects
+			visibility
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+			blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			alpha
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			ambient_occlusion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+
+			### layer shadow
+			layer_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shadow_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shadow_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.033333
+			]
+			layer_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			layer_shadow_expansion
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			layer_shadow_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shadow_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### layer shading
+			layer_shading_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_shading_angle
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 5.497787
+			]
+			layer_shading_offset
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.017361
+			]
+			layer_shading_contraction
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.027778
+			]
+			layer_shading_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.52549 0 0 0.501961
+			]
+			layer_shading_noise_amp
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			layer_shading_noise_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 64
+			]
+			layer_shading_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### perspective shadow
+			perspective_shadow_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			perspective_shadow_blur
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.004167
+			]
+			perspective_shadow_scale
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			perspective_shadow_shear
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0
+			]
+			perspective_shadow_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+			]
+			perspective_shadow_threshold
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+
+			### motion blur
+			motion_blur_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			motion_blur_frames
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 2
+			]
+			motion_blur_skip
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 1
+			]
+			motion_blur_alpha_start
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.3
+			]
+			motion_blur_alpha_end
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.1
+			]
+			motion_blur_radius
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.008333
+			]
+
+			### layer outline
+			layer_outline_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_outline_width
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.006944
+			]
+			layer_outline_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 0 0 1
+			]
+
+			### layer color
+			layer_color_on
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 false
+			]
+			layer_color
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+			]
+
+			### physics
+			physics_enabled true
+			physics_static false
+			physics_sleeping false
+			physics_respawn 0
+			physics_velocity 0 0
+			physics_density 1
+			physics_friction 0.3
+			physics_restitution 0.5
+			physics_pivot false
+			physics_enable_motor false
+			physics_motor_speed 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 3.141593
+			]
+			physics_motor_torque 10000
+			physics_force_field false
+			physics_force_field_vector 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 0 1
+			]
+
+			### actions
+			action "smoker" 0
+
+			### particle layer values
+			expanded false
+			num_particles 120
+			preview_particles 120
+			use_base_as_source false
+			particle_lifetime 30
+			seed 4506250
+			orient_particles false
+			free_floating true
+			evenly_spaced false
+			random_start_time false
+			source_shape 0.8 0.05 0
+			start_dir 1.19029
+			start_spread 0.10472
+			velocity 0.5
+			velocity_spread 1.5
+			damping 0
+			accel_angle 2.034444
+			accel_rate 1
+			start_full true
+			particle_activation 
+			[
+				keys 1
+					0 1 0.1 0.5 1 0 0 0 true
+			]
+
+			### sub-layers
+			layer_type 1
+			{
+				### generic layer values
+				name "puff"
+				uuid "11eb2eb2-b54d-4919-9ffc-cfb005478418"
+				quality_flags 2044
+				animated_layer_effects false
+				origin 0 0
+				parent_bone -1
+				visible true
+				render_only false
+				edit_only false
+				scale_compensation true
+				rotate_to_follow false
+				face_camera false
+				masking 0
+				mask_expansion false
+				blend_mode 0
+				camera_immune false
+				dof_immune false
+				metadata
+					"fill_texture_sec"	""
+					"line_texture_sec"	""
+					"hsv_image_sec"	""
+					"layer_script_sec"	""
+					"label_col"	"0"
+					"NewLayerScript"	"TRUE"
+					"FlexiBoneSubset"	""
+					"FlexiBoneElbow"	"FALSE"
+					"LM_Message_end"	"TRUE"
+				timing_offset 0
+				follow_layer -1
+				follow_curve -1
+				follow_bending false
+				random_num 9496
+
+				### transforms
+				translation
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0
+				]
+				scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 2.700048 2.700048 2.700048
+				]
+				rotation_x
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				rotation_y
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				rotation_z
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				flip_h
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				flip_v
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				shear
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0
+				]
+				following
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.036
+				]
+				physics_nudge
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0
+				]
+
+				### layer effects
+				visibility
+				[
+					keys 2
+						0 1 0.1 0.5 1 0 0 0 true
+						24 1 0.1 0.5 1 0 0 0 false
+				]
+				blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				alpha
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				ambient_occlusion
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+
+				### layer shadow
+				layer_shadow_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_shadow_angle
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 5.497787
+				]
+				layer_shadow_offset
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.033333
+				]
+				layer_shadow_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004167
+				]
+				layer_shadow_expansion
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shadow_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				layer_shadow_noise_amp
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shadow_noise_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 64
+				]
+				layer_shadow_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### layer shading
+				layer_shading_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_shading_angle
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 5.497787
+				]
+				layer_shading_offset
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.033333
+				]
+				layer_shading_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.016667
+				]
+				layer_shading_contraction
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shading_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				layer_shading_noise_amp
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				layer_shading_noise_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 64
+				]
+				layer_shading_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### perspective shadow
+				perspective_shadow_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				perspective_shadow_blur
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004167
+				]
+				perspective_shadow_scale
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				perspective_shadow_shear
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0
+				]
+				perspective_shadow_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 0.501961
+				]
+				perspective_shadow_threshold
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+
+				### motion blur
+				motion_blur_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				motion_blur_frames
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 2
+				]
+				motion_blur_skip
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 1
+				]
+				motion_blur_alpha_start
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.3
+				]
+				motion_blur_alpha_end
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.1
+				]
+				motion_blur_radius
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.008333
+				]
+
+				### layer outline
+				layer_outline_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_outline_width
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.004115
+				]
+				layer_outline_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 0 0 1
+				]
+
+				### layer color
+				layer_color_on
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 false
+				]
+				layer_color
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0.388235 0.709804 0.87451 0.501961
+				]
+
+				### physics
+				physics_enabled true
+				physics_static false
+				physics_sleeping false
+				physics_respawn 0
+				physics_velocity 0 0
+				physics_density 1
+				physics_friction 0.3
+				physics_restitution 0.5
+				physics_pivot false
+				physics_enable_motor false
+				physics_motor_speed 
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 3.141593
+				]
+				physics_motor_torque 10000
+				physics_force_field false
+				physics_force_field_vector 
+				[
+					keys 1
+						0 1 0.1 0.5 1 0 0 0 0 1
+				]
+
+				### actions
+				action "smoker" 0
+
+				### mesh layer values
+				noisy_shapes false
+				noisy_lines false
+				animated_noise false
+				extra_sketchy false
+				noise_amp 0.008333
+				noise_scale 0.066667
+				noise_interval 1
+				extra_lines 0
+				gap_filling false
+				exclude_lines_from_mask false
+				fill_texture ""
+				line_texture ""
+				3d_mode 0
+				3d_options 
+				[
+					3d_shading_mode 1
+					3d_shading_density 50
+					3d_shading_color 64 64 64 255
+					3d_silhouette_edges true
+					3d_material_edges true
+					3d_crease_edges true
+					3d_crease_angle 1.047198
+					3d_edge_extension 0
+					3d_backface_removal false
+					3d_reset_z false
+				]
+				mesh
+				[
+					curve_interpretation 1
+					points 4
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.002395 0.010934
+								4 1 0.1 0.5 1 0 0 0 -0.019705 0.170058
+								10 1 0.1 0.5 1 0 0 0 -0.032147 0.142193
+								24 1 0.1 0.5 1 0 0 0 -0.000469 0.000085
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 0 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 0.015811 -0.007272
+								4 1 0.1 0.5 1 0 0 0 0.051115 0.063659
+								10 1 0.1 0.5 1 0 0 0 0.069536 0.034058
+								24 1 0.1 0.5 1 0 0 0 0.000529 -0.000912
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 1 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.002395 -0.025478
+								4 1 0.1 0.5 1 0 0 0 0.023804 -0.002054
+								10 1 0.1 0.5 1 0 0 0 0.051879 -0.036691
+								24 1 0.1 0.5 1 0 0 0 -0.000469 -0.00191
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 2 
+						[
+							keys 4
+								0 1 0.1 0.5 1 0 0 0 -0.020601 -0.007272
+								4 1 0.1 0.5 1 0 0 0 -0.143383 0.105894
+								10 1 0.1 0.5 1 0 0 0 -0.174381 0.166938
+								24 1 0.1 0.5 1 0 0 0 -0.001466 -0.000912
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						-2
+						true
+						1
+							0 3 
+					curves 1
+						4 true
+						-1 -1 16
+							0 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							1 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							2 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							3 true
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 0.391379
+							]
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 -0.1
+							]
+							[
+								keys 1
+									0 1 0.1 0.5 1 0 0 0 1.1
+							]
+					shapes 1
+						"puff" false true false true 
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 1
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0
+						]
+						[
+							keys 1
+								0 1 0.1 0.5 1 0 0 0 0 0
+						]
+						[
+							keys 1
+								0 0 0.1 0.5 0 0 0 0 0.125
+						]
+							4
+								0 0 0
+								0 1 0
+								0 2 0
+								0 3 0
+							""
+								false
+								[
+									keys 1
+										0 0 0.1 0.5 0 0 0 0 0.890196 0.890196 0.890196 1
+								]
+								false 0.00823
+								false
+								[
+									keys 1
+										0 0 0.1 0.5 0 0 0 0 0 0 0 1
+								]
+								1
+								""
+								false
+								6.283185
+								0.25
+								true
+								true
+								-1
+								-1
+								-1
+							"CK Toon Fire & Smoke - Flame 2"
+							""
+
+					groups 0
+				]
+			}
+		}
+	}
+}

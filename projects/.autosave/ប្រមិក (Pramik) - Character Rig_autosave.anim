@@ -1,0 +1,3849 @@
+{
+  "version": "1.0",
+  "id": "998d657f",
+  "name": "\u1794\u17d2\u179a\u1798\u17b7\u1780 (Pramik) - Character Rig",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "total_frames": 96,
+  "background_color": "#D7F0FF",
+  "camera_tracks": {
+    "x": {
+      "property_name": "x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "y": {
+      "property_name": "y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "zoom": {
+      "property_name": "zoom",
+      "default_value": 1.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "rotation": {
+      "property_name": "rotation",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "pitch_x": {
+      "property_name": "pitch_x",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "yaw_y": {
+      "property_name": "yaw_y",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "noise_amp": {
+      "property_name": "noise_amp",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "lighting_tracks": {
+    "darkness": {
+      "property_name": "darkness",
+      "default_value": 0.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_r": {
+      "property_name": "tint_r",
+      "default_value": 10.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_g": {
+      "property_name": "tint_g",
+      "default_value": 16.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    },
+    "tint_b": {
+      "property_name": "tint_b",
+      "default_value": 42.0,
+      "loop_mode": "none",
+      "interval": 1,
+      "keyframes": []
+    }
+  },
+  "markers": {},
+  "dof_enabled": false,
+  "dof_focus_z": 0.0,
+  "dof_range": 250.0,
+  "audio_tracks": [],
+  "layers": [
+    {
+      "id": "9259902d",
+      "name": "Ground",
+      "layer_type": "vector",
+      "visible": true,
+      "locked": false,
+      "label_color": "",
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [],
+      "paths": [
+        {
+          "id": "b68af128",
+          "name": "Grass",
+          "closed": true,
+          "liquid_op": "combine",
+          "style": {
+            "fill_color": "#8BC34A",
+            "fill_enabled": true,
+            "stroke_color": "#1A1A2E",
+            "stroke_width": 3.0,
+            "stroke_enabled": false,
+            "opacity": 1.0,
+            "glow_enabled": false,
+            "glow_color": "#83D9FF",
+            "glow_width": 10.0,
+            "shadow_enabled": false,
+            "shadow_color": "#000000",
+            "shadow_offset_x": 6.0,
+            "shadow_offset_y": 6.0,
+            "drift_color": "#FF7043",
+            "brush_preset": "ink",
+            "gradient_enabled": false,
+            "gradient_color2": "#1E88E5",
+            "gradient_angle": 90.0,
+            "soft_edge": 0.0,
+            "texture_path": "",
+            "texture_repeat": "tile",
+            "texture_scale": 1.0,
+            "texture_rotation": 0.0
+          },
+          "points": [
+            {
+              "pos": [
+                0,
+                540
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                1280,
+                540
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                1280,
+                720
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            },
+            {
+              "pos": [
+                0,
+                720
+              ],
+              "handle_in": null,
+              "handle_out": null,
+              "bone_weights": {}
+            }
+          ]
+        }
+      ],
+      "point_tracks": {}
+    },
+    {
+      "id": "145e9061",
+      "name": "\u1794\u17d2\u179a\u1798\u17b7\u1780 (Pramik)",
+      "layer_type": "bone",
+      "visible": true,
+      "locked": false,
+      "label_color": "",
+      "origin_x": 0.0,
+      "origin_y": 0.0,
+      "bound_bone_id": null,
+      "mask_mode": "none",
+      "curver_layer_id": null,
+      "mesh_layer_id": null,
+      "physics_mode": "none",
+      "physics_bounce": 0.65,
+      "auto_scale_z": false,
+      "blend_mode": "normal",
+      "layer_blur": 0.0,
+      "drop_shadow": false,
+      "perspective_shadow": false,
+      "shading_enabled": false,
+      "motion_blur": false,
+      "wavy_noise": false,
+      "follow_path_layer_id": null,
+      "follow_path_rotate": true,
+      "animated_layer_order": false,
+      "layer_order_track": {
+        "property_name": "layer_order",
+        "default_value": "",
+        "loop_mode": "none",
+        "interval": 1,
+        "keyframes": []
+      },
+      "tracks": {
+        "x": {
+          "property_name": "x",
+          "default_value": 640.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "y": {
+          "property_name": "y",
+          "default_value": 350.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "z": {
+          "property_name": "z",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotation": {
+          "property_name": "rotation",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_x": {
+          "property_name": "rotate_x",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "rotate_y": {
+          "property_name": "rotate_y",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_x": {
+          "property_name": "scale_x",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "scale_y": {
+          "property_name": "scale_y",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "opacity": {
+          "property_name": "opacity",
+          "default_value": 1.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        },
+        "path_progress": {
+          "property_name": "path_progress",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": []
+        }
+      },
+      "motion_handles": {},
+      "children": [
+        {
+          "id": "6bf0d1f1",
+          "name": "Foot_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_foot_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -10.103286089596212,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 17.311152807464094,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -92.38594403038883,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\foot_r.png",
+          "width": 147.0,
+          "height": 190.0
+        },
+        {
+          "id": "e554727d",
+          "name": "Foot_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_foot_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -14.377087591447799,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 14.026358294562325,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -85.23635830927383,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\foot_l.png",
+          "width": 158.0,
+          "height": 204.0
+        },
+        {
+          "id": "98b6d3b0",
+          "name": "Shin_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_shin_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -15.317739282021629,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 20.812321898875478,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -91.41442321140215,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\shin_r.png",
+          "width": 174.0,
+          "height": 494.0
+        },
+        {
+          "id": "43c57da8",
+          "name": "Shin_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_shin_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -16.28855055367236,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 18.327280290268394,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -88.58557678859785,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\shin_l.png",
+          "width": 174.0,
+          "height": 494.0
+        },
+        {
+          "id": "a7a89a3e",
+          "name": "Thigh_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_thigh_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -22.04083596903575,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 27.36649075460827,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -92.72631099390628,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\thigh_r.png",
+          "width": 229.0,
+          "height": 551.0
+        },
+        {
+          "id": "0be9ebd2",
+          "name": "Thigh_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_thigh_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -24.478073273780392,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 23.870995466579057,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -87.27368900609373,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\thigh_l.png",
+          "width": 229.0,
+          "height": 551.0
+        },
+        {
+          "id": "0ad8bd72",
+          "name": "Torso",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_spine",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 110.39468141318031,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -64.2068209309427,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 89.74815204172754,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\torso.png",
+          "width": 580.0,
+          "height": 828.0
+        },
+        {
+          "id": "85ecd8fb",
+          "name": "UpperArm_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_uarm_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -8.87702105636949,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 23.332244017398338,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -98.90396195737492,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\uarm_r.png",
+          "width": 165.0,
+          "height": 393.0
+        },
+        {
+          "id": "b080100c",
+          "name": "Forearm_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_farm_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -4.727471722037185,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 12.615721842421475,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -88.59301812101799,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\farm_r.png",
+          "width": 114.0,
+          "height": 332.0
+        },
+        {
+          "id": "7452ebf9",
+          "name": "Hand_R",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_hand_r",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -7.394787844950459,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 9.467774930746764,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -81.57303097851933,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\hand_r.png",
+          "width": 135.0,
+          "height": 179.0
+        },
+        {
+          "id": "db81b3ab",
+          "name": "UpperArm_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_uarm_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -11.624751069190303,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 11.91481072958187,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -81.7241071729248,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\uarm_l.png",
+          "width": 148.0,
+          "height": 357.0
+        },
+        {
+          "id": "b4aad4f2",
+          "name": "Forearm_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_farm_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -2.6261719702941466,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 12.137042666450556,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -92.16107948822638,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\farm_l.png",
+          "width": 105.0,
+          "height": 301.0
+        },
+        {
+          "id": "fb745e6b",
+          "name": "Hand_L",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_hand_l",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": -3.2483365743083317,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 18.687709644063148,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": -99.46232220802563,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\hand_l.png",
+          "width": 123.0,
+          "height": 163.0
+        },
+        {
+          "id": "657977c3",
+          "name": "Neck",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_neck",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 37.69722,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -18.791960000000007,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\neck.png",
+          "width": 172.0,
+          "height": 169.0
+        },
+        {
+          "id": "f070de68",
+          "name": "Head Base",
+          "layer_type": "image",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 69.76464,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": -32.84402000000001,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 90.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 0.22,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [],
+          "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\head_base.png",
+          "width": 300.0,
+          "height": 337.0
+        },
+        {
+          "id": "91c062c2",
+          "name": "Eyes Switch",
+          "layer_type": "switch",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [
+            {
+              "id": "8d1f429d",
+              "name": "Eyes Open",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 35.483579999999996,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -18.313240000000008,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\eyes_open.png",
+              "width": 166.0,
+              "height": 60.0
+            },
+            {
+              "id": "f0aad1e9",
+              "name": "Eyes Closed",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 35.86,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -19.140000000000004,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\eyes_closed.png",
+              "width": 175.0,
+              "height": 65.0
+            }
+          ],
+          "active_child_track": {
+            "property_name": "active_child",
+            "default_value": "8d1f429d",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": "8d1f429d",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              },
+              {
+                "frame": 36,
+                "value": "f0aad1e9",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              },
+              {
+                "frame": 40,
+                "value": "8d1f429d",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "970901b4",
+          "name": "Mouth Switch",
+          "layer_type": "switch",
+          "visible": true,
+          "locked": false,
+          "label_color": "",
+          "origin_x": 0.0,
+          "origin_y": 0.0,
+          "bound_bone_id": "pr_head",
+          "mask_mode": "none",
+          "curver_layer_id": null,
+          "mesh_layer_id": null,
+          "physics_mode": "none",
+          "physics_bounce": 0.65,
+          "auto_scale_z": false,
+          "blend_mode": "normal",
+          "layer_blur": 0.0,
+          "drop_shadow": false,
+          "perspective_shadow": false,
+          "shading_enabled": false,
+          "motion_blur": false,
+          "wavy_noise": false,
+          "follow_path_layer_id": null,
+          "follow_path_rotate": true,
+          "animated_layer_order": false,
+          "layer_order_track": {
+            "property_name": "layer_order",
+            "default_value": "",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": []
+          },
+          "tracks": {
+            "x": {
+              "property_name": "x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "y": {
+              "property_name": "y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "z": {
+              "property_name": "z",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotation": {
+              "property_name": "rotation",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_x": {
+              "property_name": "rotate_x",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "rotate_y": {
+              "property_name": "rotate_y",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_x": {
+              "property_name": "scale_x",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "scale_y": {
+              "property_name": "scale_y",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "opacity": {
+              "property_name": "opacity",
+              "default_value": 1.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            },
+            "path_progress": {
+              "property_name": "path_progress",
+              "default_value": 0.0,
+              "loop_mode": "none",
+              "interval": 1,
+              "keyframes": []
+            }
+          },
+          "motion_handles": {},
+          "children": [
+            {
+              "id": "df8823ab",
+              "name": "Rest",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 8.609919999999994,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -6.151199999999997,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\mouth_rest.png",
+              "width": 63.0,
+              "height": 29.0
+            },
+            {
+              "id": "cdfe3155",
+              "name": "Open (Ah)",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 9.9,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -7.040000000000001,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\mouth_open.png",
+              "width": 72.0,
+              "height": 42.0
+            },
+            {
+              "id": "4504560b",
+              "name": "Smile",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 9.9,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -7.040000000000001,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\mouth_smile.png",
+              "width": 72.0,
+              "height": 42.0
+            },
+            {
+              "id": "cbc86820",
+              "name": "Ee",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 9.9,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -7.040000000000001,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\mouth_ee.png",
+              "width": 72.0,
+              "height": 42.0
+            },
+            {
+              "id": "8d90bd13",
+              "name": "Oo",
+              "layer_type": "image",
+              "visible": true,
+              "locked": false,
+              "label_color": "",
+              "origin_x": 0.0,
+              "origin_y": 0.0,
+              "bound_bone_id": null,
+              "mask_mode": "none",
+              "curver_layer_id": null,
+              "mesh_layer_id": null,
+              "physics_mode": "none",
+              "physics_bounce": 0.65,
+              "auto_scale_z": false,
+              "blend_mode": "normal",
+              "layer_blur": 0.0,
+              "drop_shadow": false,
+              "perspective_shadow": false,
+              "shading_enabled": false,
+              "motion_blur": false,
+              "wavy_noise": false,
+              "follow_path_layer_id": null,
+              "follow_path_rotate": true,
+              "animated_layer_order": false,
+              "layer_order_track": {
+                "property_name": "layer_order",
+                "default_value": "",
+                "loop_mode": "none",
+                "interval": 1,
+                "keyframes": []
+              },
+              "tracks": {
+                "x": {
+                  "property_name": "x",
+                  "default_value": 9.9,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "y": {
+                  "property_name": "y",
+                  "default_value": -7.040000000000001,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "z": {
+                  "property_name": "z",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotation": {
+                  "property_name": "rotation",
+                  "default_value": 90.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_x": {
+                  "property_name": "rotate_x",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "rotate_y": {
+                  "property_name": "rotate_y",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_x": {
+                  "property_name": "scale_x",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "scale_y": {
+                  "property_name": "scale_y",
+                  "default_value": 0.22,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "opacity": {
+                  "property_name": "opacity",
+                  "default_value": 1.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                },
+                "path_progress": {
+                  "property_name": "path_progress",
+                  "default_value": 0.0,
+                  "loop_mode": "none",
+                  "interval": 1,
+                  "keyframes": []
+                }
+              },
+              "motion_handles": {},
+              "children": [],
+              "image_path": "E:\\New folder (2)\\google_apks\\2danimation\\assets\\characters\\Pramik_EPS\\PNG\\mouth_oo.png",
+              "width": 72.0,
+              "height": 42.0
+            }
+          ],
+          "active_child_track": {
+            "property_name": "active_child",
+            "default_value": "df8823ab",
+            "loop_mode": "none",
+            "interval": 1,
+            "keyframes": [
+              {
+                "frame": 0,
+                "value": "df8823ab",
+                "interpolation": "step",
+                "bezier_handles": [
+                  0.42,
+                  0.0,
+                  0.58,
+                  1.0
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "bones": [
+        {
+          "id": "pr_hip",
+          "name": "Hip",
+          "parent_id": null,
+          "position": [
+            0.0,
+            0.0
+          ],
+          "angle": -90.0,
+          "length": 26.4,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_spine",
+          "name": "Spine",
+          "parent_id": "pr_hip",
+          "position": [
+            -9.898414565568262e-32,
+            -1.6165337748745064e-15
+          ],
+          "angle": 0.25184795827246376,
+          "length": 100.10096702829598,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_neck",
+          "name": "Neck",
+          "parent_id": "pr_spine",
+          "position": [
+            2.1901682633775505e-17,
+            4.982632799183984e-15
+          ],
+          "angle": -0.25184795827246376,
+          "length": 8.8,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_head",
+          "name": "Head",
+          "parent_id": "pr_neck",
+          "position": [
+            -3.5894260338997926e-32,
+            -5.861977570020827e-16
+          ],
+          "angle": 0.0,
+          "length": 57.2,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_uarm_l",
+          "name": "UpperArm_L",
+          "parent_id": "pr_spine",
+          "position": [
+            -19.559986862529822,
+            54.64650504778565
+          ],
+          "angle": 171.47225921465235,
+          "length": 61.14,
+          "strength": 120.0,
+          "min_angle": 95.0,
+          "max_angle": 180.0,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_farm_l",
+          "name": "Forearm_L",
+          "parent_id": "pr_uarm_l",
+          "position": [
+            1.8000472469511996e-15,
+            -1.2375324822789509e-14
+          ],
+          "angle": 10.436972315301574,
+          "length": 58.34149466717492,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_hand_l",
+          "name": "Hand_L",
+          "parent_id": "pr_farm_l",
+          "position": [
+            0.0,
+            -0.0
+          ],
+          "angle": 7.301242719799248,
+          "length": 26.76415513331217,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_uarm_r",
+          "name": "UpperArm_R",
+          "parent_id": "pr_spine",
+          "position": [
+            -20.033828438771454,
+            -53.152453547186994
+          ],
+          "angle": 188.65211399910245,
+          "length": 66.80505669483412,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_farm_r",
+          "name": "Forearm_R",
+          "parent_id": "pr_uarm_r",
+          "position": [
+            0.0,
+            -0.0
+          ],
+          "angle": -10.310943836356927,
+          "length": 62.71890942929413,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_hand_r",
+          "name": "Hand_R",
+          "parent_id": "pr_farm_r",
+          "position": [
+            0.0,
+            0.0
+          ],
+          "angle": -7.019987142498664,
+          "length": 30.024156940703595,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_thigh_l",
+          "name": "Thigh_L",
+          "parent_id": "pr_hip",
+          "position": [
+            -35.2,
+            19.8
+          ],
+          "angle": 177.27368900609372,
+          "length": 92.50470258316601,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_shin_l",
+          "name": "Shin_L",
+          "parent_id": "pr_thigh_l",
+          "position": [
+            0.0,
+            0.0
+          ],
+          "angle": 1.3118877825041153,
+          "length": 89.12715635540046,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_foot_l",
+          "name": "Foot_L",
+          "parent_id": "pr_shin_l",
+          "position": [
+            -7.71712457057542e-17,
+            3.1254354510830403e-15
+          ],
+          "angle": -3.3492184793240227,
+          "length": 26.49150807334305,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_thigh_r",
+          "name": "Thigh_R",
+          "parent_id": "pr_hip",
+          "position": [
+            -35.2,
+            -24.2
+          ],
+          "angle": 182.72631099390628,
+          "length": 92.50470258316601,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_shin_r",
+          "name": "Shin_R",
+          "parent_id": "pr_thigh_r",
+          "position": [
+            1.1004326445395174e-14,
+            -3.182332242316986e-14
+          ],
+          "angle": -1.3118877825041295,
+          "length": 89.12715635540046,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        },
+        {
+          "id": "pr_foot_r",
+          "name": "Foot_R",
+          "parent_id": "pr_shin_r",
+          "position": [
+            1.5434249141150764e-16,
+            6.250870902166081e-15
+          ],
+          "angle": 0.9715208189866757,
+          "length": 26.42290672882149,
+          "strength": 120.0,
+          "min_angle": null,
+          "max_angle": null,
+          "color": "#FFB74D",
+          "dynamics_enabled": false,
+          "torque_force": 2.0,
+          "spring_force": 2.0,
+          "damping_force": 1.0,
+          "weight": 1.0,
+          "gravity": 1.0,
+          "wind_strength": 0.0,
+          "wind_direction": 0.0,
+          "angle_control_bone_id": null,
+          "angle_control_scale": 1.0,
+          "angle_control_delay": 0.0,
+          "offset_x": 0.0,
+          "offset_y": 0.0,
+          "squash_stretch": false,
+          "shy": false,
+          "is_pin": false,
+          "independent_angle": false,
+          "target_bone_id": null,
+          "vitruvian_group": ""
+        }
+      ],
+      "bone_tracks": {
+        "pr_head:angle": {
+          "property_name": "pr_head:angle",
+          "default_value": 0.0,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 24,
+              "value": 6.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 48,
+              "value": -4.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 72,
+              "value": 0.0,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "pr_uarm_l:angle": {
+          "property_name": "pr_uarm_l:angle",
+          "default_value": 171.47225921465235,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 89.61593511264535,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 18,
+              "value": 136.47225921465235,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 42,
+              "value": 136.47225921465235,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 60,
+              "value": 171.47225921465235,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        },
+        "pr_farm_l:angle": {
+          "property_name": "pr_farm_l:angle",
+          "default_value": 10.436972315301574,
+          "loop_mode": "none",
+          "interval": 1,
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 10.436972315301574,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 18,
+              "value": -64.56302768469843,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 28,
+              "value": -84.56302768469843,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 36,
+              "value": -54.563027684698426,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 44,
+              "value": -79.56302768469843,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            },
+            {
+              "frame": 60,
+              "value": 10.436972315301574,
+              "interpolation": "smooth",
+              "bezier_handles": [
+                0.42,
+                0.0,
+                0.58,
+                1.0
+              ]
+            }
+          ]
+        }
+      },
+      "smart_actions": [
+        {
+          "id": "4bce368d",
+          "name": "UpperArm_L",
+          "bone_id": "pr_uarm_l",
+          "min_angle": 171.47225921465235,
+          "max_angle": 261.47225921465235,
+          "target_type": "vector_morph",
+          "target_id": "",
+          "prop_name": "",
+          "val_min": 0.0,
+          "val_max": 0.0,
+          "switch_ids": [],
+          "point_deltas": {}
+        }
+      ]
+    }
+  ]
+}
