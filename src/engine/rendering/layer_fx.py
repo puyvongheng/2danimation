@@ -10,6 +10,12 @@ from PySide6.QtCore import QPointF, QRectF, Qt
 from PySide6.QtGui import QColor, QImage, QLinearGradient, QPainter, QTransform
 
 from src.core.model.layers import Layer
+from src.engine.rendering.artistic_fx import apply_art_style_qimage, apply_comp_noise_qimage
+
+
+def _has_active_art_style(layer: Layer) -> bool:
+    st = str(getattr(layer, "art_style", "none") or "none").lower().strip()
+    return st not in ("", "none") and float(getattr(layer, "art_style_strength", 0.0)) > 0.01
 
 
 def has_layer_style_fx(layer: Layer) -> bool:
@@ -26,6 +32,7 @@ def has_layer_style_fx(layer: Layer) -> bool:
         or getattr(layer, "inner_glow_enabled", False)
         or int(getattr(layer, "comp_noise", 0)) > 0
         or int(getattr(layer, "pixelation", 0)) > 1
+        or _has_active_art_style(layer)
     )
 
 
@@ -41,29 +48,9 @@ def _pixelate_qimage(img: QImage, block_px: float) -> QImage:
     return small.scaled(w, h, Qt.AspectRatioMode.IgnoreAspectRatio, Qt.TransformationMode.FastTransformation)
 
 
-def _apply_comp_noise(img: QImage, amount: int, seed: int = 0) -> QImage:
-    """Apply deterministic luminance grain onto visible pixels (premultiplied ARGB32-safe)."""
-    amt = max(0, min(255, int(amount)))
-    if amt <= 0 or img.isNull():
-        return img
-    pre = img if img.format() == QImage.Format.Format_ARGB32_Premultiplied else img.convertToFormat(QImage.Format.Format_ARGB32_Premultiplied)
-    w, h = pre.width(), pre.height()
-    if w <= 0 or h <= 0:
-        return img
-    stride = pre.bytesPerLine() // 4
-    arr = np.frombuffer(pre.constBits(), dtype=np.uint8, count=h * stride * 4).reshape((h, stride, 4))[:, :w, :].copy()
-    alpha = arr[:, :, 3]
-    mask = alpha > 0
-    if not np.any(mask):
-        return pre
-    rng = np.random.default_rng(int(seed) & 0xFFFFFFFF)
-    delta = rng.integers(-amt, amt + 1, size=(h, w), dtype=np.int16)
-    alpha_i16 = alpha[mask].astype(np.int16)
-    scaled_d = (delta[mask] * alpha_i16) // 255
-    for ch in (0, 1, 2):
-        vals = arr[:, :, ch][mask].astype(np.int16) + scaled_d
-        arr[:, :, ch][mask] = np.clip(vals, 0, alpha_i16).astype(np.uint8)
-    return QImage(arr.data, w, h, w * 4, QImage.Format.Format_ARGB32_Premultiplied).copy()
+def _apply_comp_noise(img: QImage, amount: int, seed: int = 0, color_noise: bool = False) -> QImage:
+    """Apply deterministic luminance or RGB color grain onto visible pixels (premultiplied ARGB32-safe)."""
+    return apply_comp_noise_qimage(img, amount, seed=seed, color_noise=color_noise)
 
 
 def _blur_qimage(img: QImage, radius: float) -> QImage:
@@ -326,6 +313,13 @@ def invalidate_layer_fx_cache(layer_id: str | None = None, *, keep_vector_cache:
             invalidate_vector_layer_cache(layer_id)
         except Exception:
             pass
+    try:
+        from src.engine.rendering.layer_dispatch import invalidate_clip_path_cache
+        from src.engine.rendering.artistic_fx_vector import invalidate_vector_art_style_cache
+        invalidate_clip_path_cache(layer_id)
+        invalidate_vector_art_style_cache(layer_id)
+    except Exception:
+        pass
 
 
 def render_layer_with_style_fx(
@@ -342,6 +336,7 @@ def render_layer_with_style_fx(
     get_vec_clip_path_fn: Callable[[QPainter], Any] | None = None,
     parent_qtf: QTransform | None = None,
     noise_seed: int = 0,
+    art_seed: int = 0,
 ) -> None:
     """Capture *layer* once offscreen and render behind/inside Layer Style FX."""
     s = max(0.25, min(4.0, float(fx_scale)))
@@ -389,6 +384,7 @@ def render_layer_with_style_fx(
                 and float(getattr(layer, "layer_blur", 0.0)) <= 0.5
                 and int(getattr(layer, "comp_noise", 0)) <= 0
                 and int(getattr(layer, "pixelation", 0)) <= 1
+                and not _has_active_art_style(layer)
                 and (
                     overlay_passes is not None
                     or not (
@@ -459,6 +455,11 @@ def render_layer_with_style_fx(
     blur_px = float(getattr(layer, "layer_blur", 0.0)) * s
     pix_px = int(getattr(layer, "pixelation", 0))
     noise_amt = max(0, min(255, int(getattr(layer, "comp_noise", 0))))
+    noise_color = bool(getattr(layer, "art_noise_color", False))
+    art_on = _has_active_art_style(layer)
+    art_style_id = str(getattr(layer, "art_style", "none") or "none").lower().strip()
+    art_strength = max(0.0, min(1.0, float(getattr(layer, "art_style_strength", 0.72))))
+    art_scale = max(0.4, min(3.0, float(getattr(layer, "art_style_scale", 1.0))))
     sh_pad = float(getattr(layer, "shadow_blur", 12.0)) * 1.6 * s if getattr(layer, "drop_shadow", False) else 0.0
     gl_pad = float(getattr(layer, "outer_glow_radius", 18.0)) * 1.5 * s if getattr(layer, "outer_glow_enabled", False) else 0.0
     ol_pad = (float(getattr(layer, "outline_width", 5.0)) + 4.0) * s if getattr(layer, "outline_enabled", False) else 0.0
@@ -558,6 +559,7 @@ def render_layer_with_style_fx(
         and blur_px <= 0.5
         and pix_px <= 1
         and noise_amt <= 0
+        and not art_on
         and bm == "normal"
     )
     overlay_passes: list[tuple[QPainter.CompositionMode | None, float, QImage]] | None = [] if overlay_only else None
@@ -670,10 +672,21 @@ def render_layer_with_style_fx(
     else:
         comp_img = base_img
 
+    if art_on:
+        if comp_img is None:
+            comp_img = base_img.copy()
+        comp_img = apply_art_style_qimage(
+            comp_img,
+            art_style_id,
+            strength=art_strength,
+            scale=art_scale * s,
+            seed=art_seed,
+        )
+
     if noise_amt > 0:
         if comp_img is None:
             comp_img = base_img.copy()
-        comp_img = _apply_comp_noise(comp_img, noise_amt, seed=noise_seed)
+        comp_img = _apply_comp_noise(comp_img, noise_amt, seed=noise_seed, color_noise=noise_color)
 
     # 3. Draw composited foreground honoring layer blend_mode
     global _FX_CACHE_BYTES
@@ -702,7 +715,7 @@ def render_layer_with_style_fx(
             _trim_fx_cache()
     if render_vec_outline_fn is not None:
         render_vec_outline_fn(painter)
-    if (not need_inside or overlay_only) and blur_px <= 0.5 and pix_px <= 1 and noise_amt <= 0 and bm == "normal":
+    if (not need_inside or overlay_only) and blur_px <= 0.5 and pix_px <= 1 and noise_amt <= 0 and not art_on and bm == "normal":
         render_base_fn(painter)
         if overlay_passes:
             painter.save()

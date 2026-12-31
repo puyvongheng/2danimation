@@ -57,6 +57,8 @@ class _CapCutCanvas(QWidget):
         self._drag_clip: tuple[str, int, int, str] | None = None  # (kind, idx, start_mouse_frame, edge: "body"|"left"|"right")
         self._drag_orig_range: tuple[int, int] = (0, 0)
         self._drag_orig_src_start: int = 0
+        self._drag_sub_before = None
+        self._drag_aud_before = None
         self._thumb_cache: dict[int, QImage] = {}
         self._img_thumb_cache: dict[tuple[str, int], QImage] = {}
         self._vid_thumb_cache: dict[tuple[str, int, int], QImage] = {}
@@ -828,6 +830,8 @@ class _CapCutCanvas(QWidget):
                     self._drag_clip = ("video", vi, f, edge)
                     self._drag_orig_range = (cs, ce)
                     self._drag_orig_src_start = int(getattr(vl, "source_start_frame", 0))
+                    self._drag_sub_before = self._state.snapshot_subtitles()
+                    self._drag_aud_before = self._state.snapshot_audio_tracks()
                     self._state.begin_undo_transaction("Adjust Video Clip Timing")
                     self.update()
                     return
@@ -838,6 +842,8 @@ class _CapCutCanvas(QWidget):
                     self._apply_clip_selection("cc", idx, mods)
                     self._drag_clip = ("cc", idx, f, "body")
                     self._drag_orig_range = (sf, ef)
+                    self._drag_sub_before = self._state.snapshot_subtitles()
+                    self._drag_aud_before = self._state.snapshot_audio_tracks()
                     self._state.begin_undo_transaction("Move Subtitle Clip")
                     self.update()
                     return
@@ -854,6 +860,8 @@ class _CapCutCanvas(QWidget):
                     self._apply_clip_selection("audio", idx, mods)
                     self._drag_clip = ("audio", idx, f, "body")
                     self._drag_orig_range = (sf, ef)
+                    self._drag_sub_before = self._state.snapshot_subtitles()
+                    self._drag_aud_before = self._state.snapshot_audio_tracks()
                     self._state.begin_undo_transaction("Move Music Clip" if want_music else "Move Voice Clip")
                     self.update()
                     return
@@ -870,6 +878,8 @@ class _CapCutCanvas(QWidget):
                     self._apply_clip_selection("layer", li, mods, overlays)
                     self._drag_clip = ("layer", li, f, edge)
                     self._drag_orig_range = (cs, ce)
+                    self._drag_sub_before = self._state.snapshot_subtitles()
+                    self._drag_aud_before = self._state.snapshot_audio_tracks()
                     self._state.begin_undo_transaction("Adjust Layer Clip Timing")
                     self.update()
                     return
@@ -1078,7 +1088,21 @@ class _CapCutCanvas(QWidget):
                 self.setCursor(Qt.CursorShape.ArrowCursor)
                 self.update()
             if self._drag_clip is not None:
+                before_sub = getattr(self, "_drag_sub_before", None)
+                before_aud = getattr(self, "_drag_aud_before", None)
+                self._drag_sub_before = None
+                self._drag_aud_before = None
+                changed_sub = before_sub is not None and before_sub != self._state.snapshot_subtitles()
+                changed_aud = before_aud is not None and before_aud != self._state.snapshot_audio_tracks()
+                if changed_sub or changed_aud:
+                    self._state.undo_stack.beginMacro("Move Timeline Clip")
                 self._state.commit_undo_transaction()
+                if changed_sub:
+                    self._state.push_subtitles_undo(before_sub, "Move Subtitle Clip")
+                if changed_aud:
+                    self._state.push_audio_tracks_undo(before_aud, "Move Audio Clip")
+                if changed_sub or changed_aud:
+                    self._state.undo_stack.endMacro()
             self._drag_clip = None
             self._scrubbing = False
 
@@ -1542,7 +1566,8 @@ class VideoTimelinePanel(QWidget):
         if not ok2:
             return
         doc = self._state.doc
-        own_tx = self._state.begin_undo_transaction(f"Ripple Cut {s_f}–{e_f}")
+        before_sub = self._state.snapshot_subtitles()
+        before_aud = self._state.snapshot_audio_tracks()
         kept = kept_subtitle_indices(doc.subtitles, s_f, e_f)
         ns, na = ripple_delete_timeline_range(doc.subtitles, doc.audio_tracks, s_f, e_f)
         doc.subtitles = ns
@@ -1551,8 +1576,16 @@ class VideoTimelinePanel(QWidget):
             old_map = getattr(doc, meta_attr, None)
             if isinstance(old_map, dict):
                 setattr(doc, meta_attr, {new_i: old_map[old_i] for new_i, old_i in enumerate(kept) if old_i in old_map})
-        if own_tx:
-            self._state.commit_undo_transaction()
+        changed_sub = before_sub != self._state.snapshot_subtitles()
+        changed_aud = before_aud != self._state.snapshot_audio_tracks()
+        if changed_sub and changed_aud:
+            self._state.undo_stack.beginMacro(f"Ripple Cut {s_f}–{e_f}")
+        if changed_sub:
+            self._state.push_subtitles_undo(before_sub, f"Ripple Cut {s_f}–{e_f}")
+        if changed_aud:
+            self._state.push_audio_tracks_undo(before_aud, f"Ripple Cut {s_f}–{e_f}")
+        if changed_sub and changed_aud:
+            self._state.undo_stack.endMacro()
         self._state.document_changed.emit()
         self._state.scene_dirty.emit()
 
@@ -1682,7 +1715,7 @@ class VideoTimelinePanel(QWidget):
             sf, ef, txt = subs[idx]
             if not (sf + 1 <= cf <= ef - 1):
                 return False
-            self._state.begin_undo_transaction("Split Subtitle Clip")
+            before_sub = self._state.snapshot_subtitles()
             subs[idx] = (sf, cf - 1, txt)
             subs.insert(idx + 1, (cf, ef, txt))
             for meta_attr in ("subtitle_speakers", "subtitle_switches", "subtitle_voices"):
@@ -1697,7 +1730,7 @@ class VideoTimelinePanel(QWidget):
                         else:
                             new_map[k_i + 1] = v_s
                     setattr(self._state.doc, meta_attr, new_map)
-            self._state.commit_undo_transaction()
+            self._state.push_subtitles_undo(before_sub, "Split Subtitle Clip")
             self._state.scene_dirty.emit()
             self.canvas._recompute_size()
             return True
@@ -1710,7 +1743,7 @@ class VideoTimelinePanel(QWidget):
         cut = self._state.current_frame - tr.start_frame
         if cut <= 1 or cut >= len(tr.waveform_peaks) - 1:
             return False
-        self._state.begin_undo_transaction("Split Voice Clip")
+        before_aud = self._state.snapshot_audio_tracks()
         left_peaks = tr.waveform_peaks[:cut]
         right_peaks = tr.waveform_peaks[cut:]
         tr.waveform_peaks = left_peaks
@@ -1726,7 +1759,7 @@ class VideoTimelinePanel(QWidget):
             category=getattr(tr, "category", "voice"),
         )
         tracks.insert(idx + 1, right_tr)
-        self._state.commit_undo_transaction()
+        self._state.push_audio_tracks_undo(before_aud, "Split Voice Clip")
         self._state.scene_dirty.emit()
         self.canvas.update()
         return True
@@ -1749,6 +1782,8 @@ class VideoTimelinePanel(QWidget):
                         break
         if not sels:
             return False
+        before_sub = self._state.snapshot_subtitles()
+        before_aud = self._state.snapshot_audio_tracks()
         self._state.begin_undo_transaction("Delete Clip")
         deleted_any = False
         vid_layers = self.canvas._video_layers()
@@ -1792,7 +1827,19 @@ class VideoTimelinePanel(QWidget):
             deleted_any = True
         self.canvas._selected_clip = None
         self.canvas._selected_clips.clear()
-        self._state.commit_undo_transaction()
+        changed_sub = before_sub != self._state.snapshot_subtitles()
+        changed_aud = before_aud != self._state.snapshot_audio_tracks()
+        changed_layers = bool(layer_ids_to_del)
+        n_changed = int(changed_layers) + int(changed_sub) + int(changed_aud)
+        if n_changed > 1:
+            self._state.undo_stack.beginMacro("Delete Clip")
+        self._state.commit_undo_transaction("Delete Clip")
+        if changed_sub:
+            self._state.push_subtitles_undo(before_sub, "Delete Subtitle Clip")
+        if changed_aud:
+            self._state.push_audio_tracks_undo(before_aud, "Delete Audio Clip")
+        if n_changed > 1:
+            self._state.undo_stack.endMacro()
         if deleted_any:
             self._state.scene_dirty.emit()
             self.canvas.update()

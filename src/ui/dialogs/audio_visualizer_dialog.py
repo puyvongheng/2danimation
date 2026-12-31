@@ -354,7 +354,17 @@ class AudioVisualizerDialog(QDialog):
         root.addWidget(close_btn, alignment=Qt.AlignmentFlag.AlignRight)
 
     def _set_attr(self, attr: str, val) -> None:
+        own_tx = self._state.begin_undo_transaction("Edit Audio Visualizer")
         setattr(self._layer, attr, val)
+        if own_tx:
+            self._state.commit_undo_transaction()
+        self._state.scene_dirty.emit()
+
+    def _set_binding_field(self, bind: dict, key: str, val) -> None:
+        own_tx = self._state.begin_undo_transaction("Edit Audio Bone Binding")
+        bind[key] = val
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._state.scene_dirty.emit()
 
     def _add_bone_binding(self) -> None:
@@ -362,6 +372,7 @@ class AudioVisualizerDialog(QDialog):
         if not data:
             return
         bl_id, b_id = data
+        own_tx = self._state.begin_undo_transaction("Add Audio Bone Binding")
         self._layer.bone_bindings.append({
             "bone_layer_id": bl_id,
             "bone_id": b_id,
@@ -369,12 +380,17 @@ class AudioVisualizerDialog(QDialog):
             "mode": str(self._mode_cb.currentData() or "tap"),
             "amount": float(self._amt_spin.value()),
         })
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._refresh_bone_bindings()
         self._state.scene_dirty.emit()
 
     def _remove_bone_binding(self, idx: int) -> None:
         if 0 <= idx < len(self._layer.bone_bindings):
+            own_tx = self._state.begin_undo_transaction("Remove Audio Bone Binding")
             self._layer.bone_bindings.pop(idx)
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._refresh_bone_bindings()
             self._state.scene_dirty.emit()
 
@@ -401,7 +417,7 @@ class AudioVisualizerDialog(QDialog):
             if bi >= 0:
                 band_cb.setCurrentIndex(bi)
             band_cb.currentIndexChanged.connect(
-                lambda _i, bind=b, cb=band_cb: (bind.__setitem__("band", str(cb.currentData() or "bass")), self._state.scene_dirty.emit())
+                lambda _i, bind=b, cb=band_cb: self._set_binding_field(bind, "band", str(cb.currentData() or "bass"))
             )
 
             mode_cb = QComboBox()
@@ -411,7 +427,7 @@ class AudioVisualizerDialog(QDialog):
             if mi >= 0:
                 mode_cb.setCurrentIndex(mi)
             mode_cb.currentIndexChanged.connect(
-                lambda _i, bind=b, cb=mode_cb: (bind.__setitem__("mode", str(cb.currentData() or "tap")), self._state.scene_dirty.emit())
+                lambda _i, bind=b, cb=mode_cb: self._set_binding_field(bind, "mode", str(cb.currentData() or "tap"))
             )
 
             amt_sp = QDoubleSpinBox()
@@ -421,7 +437,7 @@ class AudioVisualizerDialog(QDialog):
             amt_sp.setSuffix("°")
             amt_sp.setFixedWidth(70)
             amt_sp.valueChanged.connect(
-                lambda v, bind=b: (bind.__setitem__("amount", float(v)), self._state.scene_dirty.emit())
+                lambda v, bind=b: self._set_binding_field(bind, "amount", float(v))
             )
 
             rm = QPushButton()
@@ -451,7 +467,10 @@ class AudioVisualizerDialog(QDialog):
         qc = QColor(cur)
         c = QColorDialog.getColor(qc if qc.isValid() else QColor("#FFFFFF"), self, "Select Visualizer Color")
         if c.isValid():
+            own_tx = self._state.begin_undo_transaction("Pick Visualizer Color")
             setattr(self._layer, attr, c.name())
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._sync_color_btns()
             self._state.scene_dirty.emit()
 

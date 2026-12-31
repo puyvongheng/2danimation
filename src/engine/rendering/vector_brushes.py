@@ -15,7 +15,13 @@ from src.core.model.shapes import VectorPath, VectorPoint
 from src.core.rigging.curver import deform_point_by_curver_pairs
 from src.core.rigging.mesh import deform_point_by_mesh
 from src.core.rigging.puppet_warp import deform_point_by_puppet_mesh
-from src.core.rigging.solver import BoneWorldPose, deform_layer_local_point_with_bones, deform_xy_with_bones
+from src.core.rigging.solver import (
+    BoneWorldPose,
+    deform_layer_local_point_with_bones,
+    deform_layer_local_xy_with_bones,
+    deform_xy_with_bones,
+    precompute_layer_bone_xform,
+)
 from src.engine.rendering.natural_brush_renderer import (
     build_normal_offset_qpath,
     clear_natural_stroke_cache,
@@ -112,6 +118,7 @@ def _deform_pre_warp_helper(
     frame: float,
     boil: bool,
     include_tracks: bool = True,
+    layer_bone_xform=None,
 ) -> QPointF:
     px, py = raw_v.x, raw_v.y
     if include_tracks and point_tracks:
@@ -127,7 +134,9 @@ def _deform_pre_warp_helper(
             px += sd.x
             py += sd.y
     if rest_poses and curr_poses and pt.bone_weights:
-        if layer is not None:
+        if layer_bone_xform is not None:
+            px, py = deform_layer_local_xy_with_bones(px, py, pt.bone_weights, rest_poses, curr_poses, layer_bone_xform)
+        elif layer is not None:
             p = deform_layer_local_point_with_bones(Vec2(px, py), pt.bone_weights, layer, frame, rest_poses, curr_poses)
             px, py = p.x, p.y
         else:
@@ -159,6 +168,11 @@ def _build_qpath(
         return qp
 
     has_spatial_warp = bool(curver_pairs or mesh_data is not None or puppet_layer is not None)
+    layer_bone_xform = (
+        precompute_layer_bone_xform(layer, frame)
+        if (layer is not None and rest_poses and curr_poses)
+        else None
+    )
 
     def _warp_qpt(qpt: QPointF) -> QPointF:
         return _warp_qpt_helper(qpt, curver_pairs, mesh_data, puppet_layer, frame, rest_poses, curr_poses)
@@ -166,6 +180,7 @@ def _build_qpath(
     def _deform_pre_warp(raw_v: Vec2, pt: VectorPoint, idx: int, include_tracks: bool = True) -> QPointF:
         return _deform_pre_warp_helper(
             raw_v, pt, idx, vpath.id, point_tracks, smart_pts, rest_poses, curr_poses, layer, frame, boil, include_tracks,
+            layer_bone_xform=layer_bone_xform,
         )
 
     def _pt_pos(idx: int) -> QPointF:

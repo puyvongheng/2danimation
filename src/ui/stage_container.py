@@ -352,6 +352,15 @@ class StageContainerWidget(QWidget):
         self._play_btn.clicked.connect(playback.toggle)
         self._transport_layout.addWidget(self._play_btn)
 
+        self._stop_btn = QPushButton()
+        self._stop_btn.setIcon(make_studio_icon("stop_square", size=12))
+        self._stop_btn.setIconSize(QSize(12, 12))
+        self._stop_btn.setToolTip("Stop & Return to Frame 0")
+        self._stop_btn.setFixedSize(24, 22)
+        self._stop_btn.setStyleSheet("padding: 0px;")
+        self._stop_btn.clicked.connect(playback.stop)
+        self._transport_layout.addWidget(self._stop_btn)
+
         fwd_btn = QPushButton()
         self._fwd_btn = fwd_btn
         fwd_btn.setIcon(make_studio_icon("step_fwd", size=14))
@@ -384,6 +393,18 @@ class StageContainerWidget(QWidget):
         self._loop_btn.setToolTip("Loop Playback Toggle")
         self._loop_btn.toggled.connect(playback.set_loop)
         self._transport_layout.addWidget(self._loop_btn)
+
+        self._speed_combo = QComboBox()
+        for slbl, sval in (("0.25×", 0.25), ("0.5×", 0.5), ("1×", 1.0), ("1.5×", 1.5), ("2×", 2.0)):
+            self._speed_combo.addItem(slbl, sval)
+        self._speed_combo.setCurrentIndex(2)
+        self._speed_combo.setFixedHeight(22)
+        self._speed_combo.setFixedWidth(56)
+        self._speed_combo.setToolTip("Playback Speed")
+        self._speed_combo.currentIndexChanged.connect(
+            lambda _i: playback.set_speed(float(self._speed_combo.currentData() or 1.0))
+        )
+        self._transport_layout.addWidget(self._speed_combo)
 
         self._duration_lbl = QLabel("00:00 / 01:00")
         self._duration_lbl.setToolTip("Current Time / Total Video Duration (mm:ss)")
@@ -476,7 +497,10 @@ class StageContainerWidget(QWidget):
             self._open_docs.insert(to_idx, doc)
 
     def _on_cam_preset_selected(self, idx: int) -> None:
-        data = self.cam_view_combo.itemData(idx)
+        cb = getattr(self, "cam_view_combo", None)
+        if cb is None:
+            return
+        data = cb.itemData(idx)
         if data is not None:
             yaw, pitch = data
             own_tx = self._state.begin_undo_transaction("Camera Preset")
@@ -486,7 +510,10 @@ class StageContainerWidget(QWidget):
                 self._state.commit_undo_transaction()
 
     def _on_char_view_selected(self, idx: int) -> None:
-        view_id = self.char_view_combo.itemData(idx)
+        cb = getattr(self, "char_view_combo", None)
+        if cb is None:
+            return
+        view_id = cb.itemData(idx)
         if not view_id:
             return
         layer = self._state.get_selected_layer()

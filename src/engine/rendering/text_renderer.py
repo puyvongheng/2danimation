@@ -283,25 +283,142 @@ def render_text_layer(
         if elapsed < 12.0:
             glitch_offset = math.sin(elapsed * 2.7) * (1.0 - elapsed / 12.0) * 8.0
             painter.translate(glitch_offset * 0.4, math.cos(elapsed * 3.1) * 2.0)
+    elif mode == "zoom_punch":
+        t = min(1.0, (elapsed + 1.0) / 8.0)
+        sc = 2.6 - 1.6 * (1.0 - (1.0 - t) ** 3) if t < 1.0 else 1.0
+        painter.setOpacity(painter.opacity() * min(1.0, t * 2.2))
+        bc = bbox.center()
+        painter.translate(bc)
+        painter.scale(sc, sc)
+        painter.translate(-bc)
+    elif mode == "slide_left_whip":
+        t = min(1.0, (elapsed + 1.0) / 10.0)
+        ease = 1.0 - (1.0 - t) ** 3
+        painter.setOpacity(painter.opacity() * min(1.0, t * 1.8))
+        painter.translate((1.0 - ease) * max(120.0, bbox.width() * 0.9), 0.0)
+        if t < 0.85:
+            painter.shear(-0.22 * (1.0 - ease), 0.0)
+    elif mode == "elastic_stretch":
+        t = min(1.0, (elapsed + 1.0) / 14.0)
+        if t < 1.0:
+            sx = 1.0 + math.sin(t * math.pi * 3.0) * (1.0 - t) * 0.45
+            sy = 1.0 / max(0.55, sx)
+            bc = bbox.center()
+            painter.translate(bc)
+            painter.scale(sx, sy)
+            painter.translate(-bc)
+    elif mode == "flip_3d_x":
+        t = min(1.0, (elapsed + 1.0) / 12.0)
+        ease = 1.0 - (1.0 - t) ** 3
+        sy = max(0.08, abs(math.sin(ease * math.pi * 0.5)))
+        painter.setOpacity(painter.opacity() * min(1.0, t * 1.8))
+        bc = bbox.center()
+        painter.translate(bc)
+        painter.scale(1.0, sy)
+        painter.translate(-bc)
+    elif mode == "blur_focus":
+        t = min(1.0, (elapsed + 1.0) / 14.0)
+        ease = 1.0 - (1.0 - t) ** 3
+        painter.setOpacity(painter.opacity() * (0.25 + 0.75 * ease))
+        if ease < 0.92:
+            # Soft multi-ghost focus pull approximation (pure vector, zero QImage stall)
+            spread = (1.0 - ease) * 6.5
+            painter.save()
+            painter.setOpacity(painter.opacity() * 0.28)
+            painter.setPen(QPen(_safe_qcolor(eff_tcol, "#FFFFFF"), 1.0))
+            for ox, oy in ((-spread, 0.0), (spread, 0.0), (0.0, -spread), (0.0, spread)):
+                for x_off, y_line, line in line_layouts:
+                    painter.drawText(QPointF(x_off + ox, y_line + oy), line)
+            painter.restore()
+    elif mode == "rotate_spin":
+        t = min(1.0, (elapsed + 1.0) / 12.0)
+        ease = 1.0 - (1.0 - t) ** 3
+        bc = bbox.center()
+        painter.setOpacity(painter.opacity() * min(1.0, t * 1.8))
+        painter.translate(bc)
+        painter.rotate((1.0 - ease) * -190.0)
+        sc = 0.25 + 0.75 * ease
+        painter.scale(sc, sc)
+        painter.translate(-bc)
 
-    # Smart Text Box background pill/card
+    # Smart Text Box background variants (solid / dashed / comic / double / pill)
     if getattr(layer, "box_enabled", False):
+        b_style = str(getattr(layer, "box_style", "solid") or "solid").lower()
         bg_col = _safe_qcolor(str(getattr(layer, "box_color", "#0F172A") or "#0F172A"), "#0F172A")
         bg_col.setAlpha(max(0, min(255, int(getattr(layer, "box_alpha", 215)))))
         bw = max(0.0, float(getattr(layer, "box_border_width", 1.8)))
         b_col = _safe_qcolor(str(getattr(layer, "box_border_color", "#38BDF8") or "#38BDF8"), "#38BDF8")
         rad = max(0.0, float(getattr(layer, "box_radius", 12.0)))
-        painter.setBrush(QBrush(bg_col))
-        painter.setPen(QPen(b_col, bw) if bw > 0.1 else Qt.PenStyle.NoPen)
-        painter.drawRoundedRect(bbox, rad, rad)
+        if b_style == "pill":
+            rad = min(bbox.width(), bbox.height()) * 0.5
+        if b_style == "comic":
+            painter.save()
+            bc_x, bc_y = bbox.center().x(), bbox.center().y()
+            painter.translate(bc_x, bc_y)
+            painter.shear(-0.14, 0.0)
+            painter.translate(-bc_x, -bc_y)
+            # Hard offset comic drop shadow
+            painter.setPen(Qt.PenStyle.NoPen)
+            painter.setBrush(QBrush(QColor("#0F172A")))
+            painter.drawRect(bbox.translated(5.0, 5.0))
+            painter.setBrush(QBrush(bg_col))
+            painter.setPen(QPen(b_col, max(2.0, bw)) if bw > 0.1 else Qt.PenStyle.NoPen)
+            painter.drawRect(bbox)
+            painter.restore()
+        elif b_style == "dashed":
+            dash_pen = QPen(b_col, max(1.6, bw), Qt.PenStyle.DashLine)
+            dash_pen.setDashPattern([5.0, 3.5])
+            painter.setBrush(QBrush(bg_col))
+            painter.setPen(dash_pen)
+            painter.drawRect(bbox)
+        elif b_style == "double":
+            painter.setBrush(QBrush(bg_col))
+            painter.setPen(QPen(b_col, max(1.4, bw)))
+            painter.drawRect(bbox)
+            painter.setBrush(Qt.BrushStyle.NoBrush)
+            painter.setPen(QPen(b_col, max(1.0, bw * 0.65)))
+            painter.drawRect(bbox.adjusted(4.5, 4.5, -4.5, -4.5))
+        else:
+            painter.setBrush(QBrush(bg_col))
+            painter.setPen(QPen(b_col, bw) if bw > 0.1 else Qt.PenStyle.NoPen)
+            painter.drawRoundedRect(bbox, rad, rad)
 
-    if abs(glitch_offset) > 0.4:
+    # Static RGB chromatic split (style preset) or kinetic glitch split
+    eff_split = max(abs(glitch_offset), float(getattr(layer, "text_rgb_split", 0.0)))
+    if eff_split > 0.4:
         painter.setPen(QPen(QColor("#00E5FF"), 1.0))
         for x_off, y_line, line in line_layouts:
-            painter.drawText(QPointF(x_off - glitch_offset, y_line), line)
+            painter.drawText(QPointF(x_off - eff_split, y_line), line)
         painter.setPen(QPen(QColor("#FF2A85"), 1.0))
         for x_off, y_line, line in line_layouts:
-            painter.drawText(QPointF(x_off + glitch_offset, y_line), line)
+            painter.drawText(QPointF(x_off + eff_split, y_line), line)
+
+    # Neon / Fire / Royal multi-pass pure-vector text glow
+    glow_hex = str(getattr(layer, "text_glow_color", "") or "").strip()
+    glow_rad = float(getattr(layer, "text_glow_radius", 0.0))
+    if glow_hex and glow_rad > 0.5:
+        g_col = _safe_qcolor(glow_hex, "#38BDF8")
+        base_op = painter.opacity()
+        for mult, a_op in ((1.0, 0.10), (0.62, 0.18), (0.30, 0.30)):
+            r = max(1.0, glow_rad * mult * 0.28)
+            painter.save()
+            painter.setOpacity(base_op * a_op)
+            painter.setPen(QPen(g_col, 1.0))
+            for ox, oy in ((-r, 0), (r, 0), (0, -r), (0, r), (-r * 0.7, -r * 0.7), (r * 0.7, r * 0.7)):
+                for x_off, y_line, line in line_layouts:
+                    painter.drawText(QPointF(x_off + ox, y_line + oy), line)
+            painter.restore()
+
+    is_hollow = bool(getattr(layer, "text_hollow", False))
+    if is_hollow:
+        tp = QPainterPath()
+        for x_off, y_line, line in line_layouts:
+            tp.addText(QPointF(x_off, y_line), font, line)
+        painter.setBrush(Qt.BrushStyle.NoBrush)
+        painter.setPen(QPen(_safe_qcolor(eff_ocol, "#FFFFFF"), max(1.2, float(layer.outline_width))))
+        painter.drawPath(tp)
+        painter.restore()
+        return
 
     if layer.outline_width > 0.2:
         painter.setPen(QPen(_safe_qcolor(eff_ocol, "#000000"), 1.0))
@@ -318,7 +435,8 @@ def render_text_layer(
         ang_x = float(layer_rot_xy[0]) + float(cam_3d_angles[1])
         dx_step = (math.sin(math.radians(ang_y)) * ext_depth + ext_depth * 0.25) / steps
         dy_step = (-math.sin(math.radians(ang_x)) * ext_depth + ext_depth * 0.25) / steps
-        side_col = _safe_qcolor(eff_tcol, "#FFFFFF").darker(185)
+        ext_hex = str(getattr(layer, "text_extrude_color", "") or "").strip()
+        side_col = _safe_qcolor(ext_hex, "#1E293B") if ext_hex else _safe_qcolor(eff_tcol, "#FFFFFF").darker(185)
         painter.setPen(QPen(side_col, 1.0))
         for si in range(steps, 0, -1):
             ox_s = dx_step * si

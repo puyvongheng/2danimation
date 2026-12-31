@@ -241,11 +241,14 @@ def make_modern_tool_icon(tool: ToolType) -> QIcon:
             QPointF(11.6, 4.4), QPointF(14.6, 14.0), QPointF(17.6, 8.8),
         ]))
     elif tool == ToolType.TEXT:
-        p.setPen(QPen(fg, 1.9, Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
-        p.drawLine(QPointF(4.2, 4.4), QPointF(15.8, 4.4))
-        p.drawLine(QPointF(10.0, 4.4), QPointF(10.0, 15.8))
+        p.setPen(QPen(accent, 1.2))
+        p.setBrush(QBrush(afill))
+        p.drawRect(QRectF(2.2, 2.2, 15.6, 15.6))
+        p.setPen(QPen(fg, 2.0, Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        p.drawLine(QPointF(5.2, 5.8), QPointF(14.8, 5.8))
+        p.drawLine(QPointF(10.0, 5.8), QPointF(10.0, 14.6))
         p.setPen(apen)
-        p.drawLine(QPointF(7.2, 15.8), QPointF(12.8, 15.8))
+        p.drawLine(QPointF(7.6, 14.6), QPointF(12.4, 14.6))
 
     # ===================== FILL =====================
     elif tool == ToolType.SELECT_SHAPE:

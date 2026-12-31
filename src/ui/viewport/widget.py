@@ -767,15 +767,16 @@ class ViewportWidget(
         doc_id = self._fitted_doc_id
 
         def _refit() -> None:
-            if doc_id != self._fitted_doc_id:
+            from shiboken6 import isValid
+            if not isValid(self) or doc_id != self._fitted_doc_id:
                 return
             cur = (self._view_zoom, self._view_pan.x(), self._view_pan.y(), self._view_rotation)
             if cur == snap[0]:
                 self.fit_to_view()
                 snap[0] = (self._view_zoom, self._view_pan.x(), self._view_pan.y(), self._view_rotation)
 
-        QTimer.singleShot(0, _refit)
-        QTimer.singleShot(160, _refit)
+        QTimer.singleShot(0, self, _refit)
+        QTimer.singleShot(160, self, _refit)
 
     def _emit_slow_render_diag(self, dt_ms: float, eff_scale: float, eff_qual: str) -> None:
         from src.core.model.layers import VectorLayer

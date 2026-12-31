@@ -5,7 +5,7 @@ import io
 import re
 from pathlib import Path
 
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtGui import QFont, QKeySequence, QShortcut
 from PySide6.QtWidgets import (
     QDialog,
@@ -32,6 +32,7 @@ from src.core.model.shapes import VectorPath, VectorPoint, make_ellipse_path, ma
 from src.core.model.types import InterpolationType, ShapeStyle
 from src.state.studio_state import StudioState
 from src.ui.components.python_code_editor import _IdeCodeEditor
+from src.ui.modern_icons import make_studio_icon
 
 
 def get_scripts_root() -> Path:
@@ -201,7 +202,9 @@ class ScriptEditorDialog(QDialog):
         self._list.currentItemChanged.connect(self._on_select)
         left.addWidget(self._list)
 
-        new_btn = QPushButton("+ New Script")
+        new_btn = QPushButton("New Script")
+        new_btn.setIcon(make_studio_icon("file_new", size=14))
+        new_btn.setIconSize(QSize(14, 14))
         new_btn.clicked.connect(self._new_script)
         left.addWidget(new_btn)
         splitter.addWidget(left_w)
@@ -220,11 +223,17 @@ class ScriptEditorDialog(QDialog):
 
         btn_row = QHBoxLayout()
         save_btn = QPushButton("Save Script (Ctrl+S)")
+        save_btn.setIcon(make_studio_icon("save", size=14))
+        save_btn.setIconSize(QSize(14, 14))
         save_btn.clicked.connect(self._save_current)
         run_btn = QPushButton("Run Script (F5)")
+        run_btn.setIcon(make_studio_icon("play", color="#FFFFFF", size=14))
+        run_btn.setIconSize(QSize(14, 14))
         run_btn.setStyleSheet("background-color: #2563EB; border-color: #3B82F6; color: #FFFFFF; font-weight: 600;")
         run_btn.clicked.connect(self._run_current)
         clear_out_btn = QPushButton("Clear Output")
+        clear_out_btn.setIcon(make_studio_icon("trash", size=14))
+        clear_out_btn.setIconSize(QSize(14, 14))
         clear_out_btn.clicked.connect(lambda: self._output.clear())
         btn_row.addWidget(save_btn)
         btn_row.addWidget(run_btn)
@@ -257,6 +266,8 @@ class ScriptEditorDialog(QDialog):
         right.addWidget(self._api_tree, 1)
 
         insert_btn = QPushButton("Insert Selected Call")
+        insert_btn.setIcon(make_studio_icon("plus", size=14))
+        insert_btn.setIconSize(QSize(14, 14))
         insert_btn.clicked.connect(self._insert_selected_api)
         right.addWidget(insert_btn)
         splitter.addWidget(right_w)

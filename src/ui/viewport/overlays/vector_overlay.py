@@ -334,7 +334,7 @@ class VectorOverlay:
                     is_sel = p_idx in valid_set
                     painter.setBrush(QColor("#0284C7") if is_sel else QColor(15, 23, 42, 215))
                     painter.setPen(QPen(QColor("#E0F2FE"), 1.5) if is_sel else QPen(QColor("#64748B"), 1.0))
-                    painter.drawRoundedRect(pill, 6.0, 6.0)
+                    painter.drawRect(pill)
                     painter.setPen(QColor("#FFFFFF") if is_sel else QColor("#E2E8F0"))
                     painter.drawText(pill, Qt.AlignmentFlag.AlignCenter, lbl)
                     vp._shape_badge_rects.append((p_idx, pill))
@@ -682,7 +682,7 @@ class VectorOverlay:
                 pill = QRectF(scr_pt.x() + 12.0, scr_pt.y() - th - 10.0, tw + 14.0, th + 6.0)
                 painter.setBrush(QColor(15, 23, 42, 225))
                 painter.setPen(QPen(pill_border, 1.0))
-                painter.drawRoundedRect(pill, 4.0, 4.0)
+                painter.drawRect(pill)
                 painter.setPen(QColor("#F8FAFC"))
                 painter.drawText(pill, Qt.AlignmentFlag.AlignCenter, txt)
         painter.restore()

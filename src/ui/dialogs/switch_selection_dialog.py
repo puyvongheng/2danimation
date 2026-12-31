@@ -24,6 +24,7 @@ from src.core.model.types import InterpolationType
 from src.engine.audio import generate_auto_lipsync
 from src.engine.renderer import _render_layer
 from src.state.studio_state import StudioState
+from src.ui.modern_icons import make_studio_icon
 
 
 def _child_local_bounds(child: Layer) -> tuple[float, float, float, float] | None:
@@ -122,6 +123,8 @@ class SwitchSelectionDialog(QDialog):
         prev_ctrl.addWidget(self._center_preview_chk)
         prev_ctrl.addStretch()
         clear_btn = QPushButton("Clear")
+        clear_btn.setIcon(make_studio_icon("trash", size=13))
+        clear_btn.setIconSize(QSize(13, 13))
         clear_btn.setToolTip("Clear Switch keyframe at current frame")
         clear_btn.clicked.connect(self._clear_switch_at_frame)
         prev_ctrl.addWidget(clear_btn)
@@ -156,10 +159,14 @@ class SwitchSelectionDialog(QDialog):
 
         btn_row = QHBoxLayout()
         auto_btn = QPushButton("Auto Lip-Sync from Audio")
+        auto_btn.setIcon(make_studio_icon("mic", size=14))
+        auto_btn.setIconSize(QSize(14, 14))
         auto_btn.clicked.connect(self._run_auto_lipsync)
         btn_row.addWidget(auto_btn)
 
         close_btn = QPushButton("Close")
+        close_btn.setIcon(make_studio_icon("close", size=14))
+        close_btn.setIconSize(QSize(14, 14))
         close_btn.clicked.connect(self.close)
         btn_row.addWidget(close_btn)
         layout.addLayout(btn_row)
@@ -428,8 +435,12 @@ class AutoLipSyncDialog(QDialog):
         btns = QHBoxLayout()
         btns.addStretch()
         run_btn = QPushButton("Generate Lip-Sync")
+        run_btn.setIcon(make_studio_icon("mic", size=14))
+        run_btn.setIconSize(QSize(14, 14))
         run_btn.clicked.connect(self._apply)
         can_btn = QPushButton("Cancel")
+        can_btn.setIcon(make_studio_icon("close", size=14))
+        can_btn.setIconSize(QSize(14, 14))
         can_btn.clicked.connect(self.reject)
         btns.addWidget(run_btn)
         btns.addWidget(can_btn)

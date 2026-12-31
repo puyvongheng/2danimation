@@ -498,13 +498,23 @@ class PropertiesPanel(QWidget):
         self._text_italic_chk.toggled.connect(self._on_text_props_changed)
         self._text_motion_combo = QComboBox()
         for mid, mlbl in [
-            ("typing", "Typing (វាយអក្សរ)"),
-            ("bounce", "Bounce (លោត)"),
-            ("pop", "Pop Zoom (ពង្រីកលោត)"),
+            ("pop", "Pop Bounce (លោត Pop ឡើង)"),
+            ("zoom_punch", "Zoom Punch / Slam (ទម្លាក់ Slam)"),
+            ("slide_up", "Slide Up Reveal (រុញឡើងពីក្រោម)"),
+            ("slide_left_whip", "Slide Left Whip (ក្រវាត់ពីស្តាំ)"),
+            ("typing", "Typewriter Reveal (វាយអក្សរ)"),
+            ("elastic_stretch", "Elastic Stretch (យឺតកៅស៊ូ)"),
+            ("glitch", "Glitch Flash In (ភ្លឹបភ្លែត Glitch)"),
+            ("flip_3d_x", "3D Flip X (បត់ 3D)"),
+            ("blur_focus", "Blur Focus In (ព្រាល→ច្បាស់)"),
+            ("wave", "Wave Tilt / Swing (រលកយោល)"),
+            ("bounce", "Drop Bounce (ធ្លាក់លោត)"),
+            ("rotate_spin", "Rotate Spin In (បង្វិលចូល)"),
+            ("word_pop", "Word Pop (លោតម្ដងមួយពាក្យ)"),
+            ("char_wave", "Char Wave (រលកអក្សរ)"),
+            ("type_bounce", "Type Bounce (វាយលោត)"),
+            ("reveal_clip", "Reveal Clip (បើកបាំង)"),
             ("fade", "Fade In (លេចឡើង)"),
-            ("slide_up", "Slide Up (រុញឡើង)"),
-            ("wave", "Wave (រលក)"),
-            ("glitch", "Glitch (ញ័រទំនើប)"),
             ("none", "Static (ធម្មតា)"),
         ]:
             self._text_motion_combo.addItem(mlbl, mid)
@@ -534,6 +544,17 @@ class PropertiesPanel(QWidget):
         tform.addRow("Speed (ch/f):", self._text_speed_spin)
         tform.addRow(self._text_cursor_chk)
         tform.addRow(self._text_col_btn, self._text_out_btn)
+        _tgal_row = QHBoxLayout()
+        from src.ui.modern_icons import make_studio_icon as _msi
+        _st_btn = QPushButton("Styles (18)")
+        _st_btn.setIcon(_msi("fx_sparkles", size=12))
+        _st_btn.clicked.connect(lambda: self._open_text_styles_gallery(0))
+        _mo_btn = QPushButton("Motions (12)")
+        _mo_btn.setIcon(_msi("bolt", size=12))
+        _mo_btn.clicked.connect(lambda: self._open_text_styles_gallery(1))
+        _tgal_row.addWidget(_st_btn)
+        _tgal_row.addWidget(_mo_btn)
+        tform.addRow("Presets:", _tgal_row)
         layout.addWidget(self._text_group)
 
         # Moho-style Particle Options (for ParticleLayer folder)
@@ -1064,6 +1085,16 @@ class PropertiesPanel(QWidget):
             layer.orient_particles = self._pt_orient_chk.isChecked()
             layer.evenly_spaced = self._pt_even_chk.isChecked()
             self._state.scene_dirty.emit()
+
+    def _open_text_styles_gallery(self, tab_idx: int = 0) -> None:
+        from src.ui.dialogs.text_styles_dialog import TextStylesDialog
+        sel = self._state.get_selected_layer()
+        TextStylesDialog(
+            self._state,
+            sel if isinstance(sel, TextLayer) else None,
+            self.window() or self,
+            initial_tab=tab_idx,
+        ).exec()
 
     def _on_text_props_changed(self, *_args) -> None:
         if self._updating:

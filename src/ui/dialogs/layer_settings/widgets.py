@@ -379,6 +379,101 @@ def make_layer_fx_icon(kind: str, size: int = 26) -> QIcon:
         p.setPen(Qt.PenStyle.NoPen)
         p.setBrush(QColor("#F8FAFC"))
         p.drawEllipse(QRectF(s * 0.31, s * 0.31, s * 0.38, s * 0.38))
+    elif kind == "fx_paper":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#E7DFC8"))
+        p.setPen(QPen(QColor("#A89F86"), max(0.9, s * 0.04)))
+        for px, py in ((0.24, 0.28), (0.52, 0.24), (0.70, 0.42), (0.34, 0.56), (0.62, 0.68), (0.28, 0.74), (0.48, 0.44)):
+            p.drawPoint(QPointF(s * px, s * py))
+            p.drawLine(QPointF(s * px, s * py), QPointF(s * (px + 0.08), s * (py + 0.05)))
+        p.setPen(QPen(QColor("#92866B"), 1.0))
+        p.setBrush(Qt.BrushStyle.NoBrush)
+        p.drawRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72))
+    elif kind == "fx_canvas":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#CBD5E1"))
+        p.setPen(QPen(QColor("#64748B"), max(1.0, s * 0.05)))
+        for k in (0.26, 0.42, 0.58, 0.74):
+            p.drawLine(QPointF(s * 0.14, s * k), QPointF(s * 0.86, s * k))
+            p.drawLine(QPointF(s * k, s * 0.14), QPointF(s * k, s * 0.86))
+    elif kind == "fx_sketch":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#F1EFE7"))
+        p.setPen(QPen(QColor("#334155"), max(1.0, s * 0.055), Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        for d in (-0.20, -0.05, 0.10, 0.25):
+            p.drawLine(QPointF(s * (0.24 + d), s * 0.74), QPointF(s * (0.56 + d), s * 0.26))
+    elif kind == "fx_hatch":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#EFE7D6"))
+        p.setPen(QPen(QColor("#1E293B"), max(1.0, s * 0.05)))
+        for d in (0.22, 0.38, 0.54, 0.70):
+            p.drawLine(QPointF(s * 0.18, s * d), QPointF(s * d, s * 0.18))
+            p.drawLine(QPointF(s * d, s * 0.82), QPointF(s * 0.82, s * d))
+    elif kind == "fx_watercolor":
+        g = QRadialGradient(QPointF(cx * 0.88, cy * 0.88), s * 0.44)
+        g.setColorAt(0.0, QColor("#7DD3FC"))
+        g.setColorAt(0.65, QColor("#38BDF8"))
+        g.setColorAt(1.0, QColor("#0369A1"))
+        p.setPen(Qt.PenStyle.NoPen)
+        p.setBrush(g)
+        p.drawEllipse(QRectF(s * 0.14, s * 0.18, s * 0.56, s * 0.56))
+        g2 = QRadialGradient(QPointF(s * 0.62, s * 0.58), s * 0.32)
+        g2.setColorAt(0.0, QColor(244, 114, 182, 180))
+        g2.setColorAt(1.0, QColor(190, 24, 93, 210))
+        p.setBrush(g2)
+        p.drawEllipse(QRectF(s * 0.34, s * 0.30, s * 0.52, s * 0.52))
+    elif kind == "fx_oil":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#1E3A8A"))
+        p.setPen(QPen(QColor("#FBBF24"), max(2.2, s * 0.14), Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        p.drawLine(QPointF(s * 0.24, s * 0.62), QPointF(s * 0.62, s * 0.26))
+        p.setPen(QPen(QColor("#38BDF8"), max(2.0, s * 0.12), Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        p.drawLine(QPointF(s * 0.34, s * 0.74), QPointF(s * 0.76, s * 0.38))
+    elif kind == "fx_halftone":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#FEF08A"))
+        p.setPen(Qt.PenStyle.NoPen)
+        p.setBrush(QColor("#0F172A"))
+        for r_i, ry in enumerate((0.28, 0.50, 0.72)):
+            for c_i, rx in enumerate((0.28, 0.50, 0.72)):
+                rad = s * (0.045 + 0.022 * ((r_i + c_i) % 3))
+                p.drawEllipse(QPointF(s * rx, s * ry), rad, rad)
+    elif kind == "fx_charcoal":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#475569"))
+        p.setPen(QPen(QColor("#E2E8F0"), max(1.8, s * 0.11), Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        p.drawLine(QPointF(s * 0.24, s * 0.36), QPointF(s * 0.76, s * 0.26))
+        p.setPen(QPen(QColor("#0F172A"), max(1.8, s * 0.11), Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        p.drawLine(QPointF(s * 0.22, s * 0.66), QPointF(s * 0.76, s * 0.56))
+    elif kind == "fx_vintage":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#C29B61"))
+        p.setPen(QPen(QColor("#5C4020"), max(1.0, s * 0.06)))
+        p.drawRect(QRectF(s * 0.22, s * 0.22, s * 0.56, s * 0.56))
+        p.setPen(QPen(QColor(255, 245, 220, 170), 1.0))
+        p.drawLine(QPointF(s * 0.36, s * 0.16), QPointF(s * 0.36, s * 0.84))
+    elif kind == "fx_posterize":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.36, s * 0.36), QColor("#F43F5E"))
+        p.fillRect(QRectF(s * 0.50, s * 0.14, s * 0.36, s * 0.36), QColor("#FACC15"))
+        p.fillRect(QRectF(s * 0.14, s * 0.50, s * 0.36, s * 0.36), QColor("#06B6D4"))
+        p.fillRect(QRectF(s * 0.50, s * 0.50, s * 0.36, s * 0.36), QColor("#0F172A"))
+    elif kind == "fx_stipple":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#F8FAFC"))
+        p.setPen(Qt.PenStyle.NoPen)
+        p.setBrush(QColor("#0F172A"))
+        for px, py in (
+            (0.24, 0.26), (0.34, 0.22), (0.28, 0.38), (0.44, 0.34), (0.60, 0.26),
+            (0.24, 0.54), (0.38, 0.50), (0.52, 0.48), (0.68, 0.42), (0.30, 0.68),
+            (0.46, 0.64), (0.62, 0.60), (0.74, 0.70), (0.22, 0.76), (0.54, 0.76),
+        ):
+            p.drawEllipse(QPointF(s * px, s * py), max(1.0, s * 0.042), max(1.0, s * 0.042))
+    elif kind == "fx_woodcut":
+        p.fillRect(QRectF(s * 0.14, s * 0.14, s * 0.72, s * 0.72), QColor("#D6C3A5"))
+        p.setPen(QPen(QColor("#2D1E12"), max(1.2, s * 0.07)))
+        for ry in (0.28, 0.44, 0.60, 0.76):
+            wp = QPainterPath()
+            wp.moveTo(s * 0.16, s * ry)
+            wp.quadTo(s * 0.38, s * (ry - 0.06), s * 0.50, s * ry)
+            wp.quadTo(s * 0.64, s * (ry + 0.06), s * 0.84, s * ry)
+            p.drawPath(wp)
+    elif kind == "fx_pixel":
+        cols = (("#38BDF8", "#0EA5E9", "#0369A1"), ("#0EA5E9", "#FACC15", "#0284C7"), ("#0369A1", "#0284C7", "#0F172A"))
+        step = s * 0.24
+        for r_i in range(3):
+            for c_i in range(3):
+                p.fillRect(QRectF(s * 0.14 + c_i * step, s * 0.14 + r_i * step, step, step), QColor(cols[r_i][c_i]))
 
     p.end()
     return QIcon(pm)

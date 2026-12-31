@@ -1,7 +1,7 @@
 """Moho Pro style Quick Settings popup for rapid layer visibility & viewport Details."""
 from __future__ import annotations
 
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtWidgets import (
     QCheckBox,
     QComboBox,
@@ -17,8 +17,10 @@ from PySide6.QtWidgets import (
 )
 
 from src.core.model.layers import Layer
+from src.engine.rendering.artistic_fx import ART_STYLE_CATALOG
 from src.state.studio_state import StudioState
 from src.ui.dialogs.layer_settings.widgets import build_layer_settings_qss
+from src.ui.modern_icons import make_studio_icon
 
 
 class QuickSettingsDialog(QDialog):
@@ -67,6 +69,19 @@ class QuickSettingsDialog(QDialog):
         col_row.addStretch()
         root.addLayout(col_row)
 
+        art_row = QHBoxLayout()
+        art_row.addWidget(QLabel("Art Style"))
+        self.art_style_cb = QComboBox()
+        self.art_style_cb.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
+        self.art_style_cb.setMinimumContentsLength(14)
+        for sid, lbl_en, lbl_km, _ds, _dsc in ART_STYLE_CATALOG:
+            self.art_style_cb.addItem(f"{lbl_en} ({lbl_km})" if sid != "none" else "None (គ្មាន)", sid)
+        a_idx = self.art_style_cb.findData(str(getattr(layer, "art_style", "none") or "none").lower().strip())
+        self.art_style_cb.setCurrentIndex(a_idx if a_idx >= 0 else 0)
+        self.art_style_cb.setToolTip("ប្តូរស្តាយផ្ទៃតួអង្គភ្លាមៗ (Paper Grit, Sketch, Watercolor, Halftone...)")
+        art_row.addWidget(self.art_style_cb, 1)
+        root.addLayout(art_row)
+
         det_gb = QGroupBox("Details:")
         dg = QGridLayout(det_gb)
         dg.setHorizontalSpacing(14)
@@ -104,6 +119,8 @@ class QuickSettingsDialog(QDialog):
         bot_row = QHBoxLayout()
         bot_row.addWidget(QLabel("Apply changes to all selected layers:"))
         self.apply_btn = QPushButton("Apply")
+        self.apply_btn.setIcon(make_studio_icon("check", size=13))
+        self.apply_btn.setIconSize(QSize(13, 13))
         self.apply_btn.clicked.connect(self._apply_and_close)
         bot_row.addWidget(self.apply_btn)
         root.addLayout(bot_row)
@@ -114,6 +131,7 @@ class QuickSettingsDialog(QDialog):
             self.images_chk, self.masking_chk, self.layer_fx_chk, self.brushes_chk, self.labels_chk,
         ):
             cb.toggled.connect(lambda *_a: self._apply_to_targets(single_only=True))
+        self.art_style_cb.currentIndexChanged.connect(lambda *_a: self._apply_to_targets(single_only=True))
 
     def _apply_to_targets(self, single_only: bool = False) -> None:
         targets = [self._layer]
@@ -121,6 +139,7 @@ class QuickSettingsDialog(QDialog):
             found = [self._state.doc.find_layer(lid) for lid in self._state.selected_layer_ids]
             targets = [t for t in found if t is not None] or [self._layer]
         new_name = self.name_edit.text().strip()
+        art_val = str(self.art_style_cb.currentData() or "none")
         for t in targets:
             if len(targets) == 1 and new_name:
                 t.name = new_name
@@ -129,6 +148,7 @@ class QuickSettingsDialog(QDialog):
             t.dont_render = self.dont_render_chk.isChecked()
             t.ignored_by_layer_selector = self.ignore_sel_chk.isChecked()
             t.layer_color = self.lcol_combo.currentText()
+            t.art_style = art_val
             t.show_paths = self.paths_chk.isChecked()
             t.show_fills = self.fills_chk.isChecked()
             t.show_strokes = self.strokes_chk.isChecked()

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtWidgets import (
     QColorDialog,
     QGridLayout,
@@ -20,6 +20,7 @@ from src.core.presets.design_library import (
     VECTOR_ICON_CATALOG,
 )
 from src.state.studio_state import StudioState
+from src.ui.modern_icons import make_studio_icon
 
 
 class DesignPresetsPanel(QWidget):
@@ -42,9 +43,9 @@ class DesignPresetsPanel(QWidget):
         root.addWidget(hdr)
 
         tabs = QTabWidget()
-        tabs.addTab(self._build_presets_tab(), "Motion UI")
-        tabs.addTab(self._build_icons_tab(), "Icons (16)")
-        tabs.addTab(self._build_themes_tab(), "Themes")
+        tabs.addTab(self._build_presets_tab(), make_studio_icon("fx_sparkles", size=14), "Motion UI")
+        tabs.addTab(self._build_icons_tab(), make_studio_icon("star", size=14), "Icons (16)")
+        tabs.addTab(self._build_themes_tab(), make_studio_icon("color_tag", size=14), "Themes")
         root.addWidget(tabs, 1)
 
     def apply_theme_styles(self) -> None:
@@ -101,7 +102,9 @@ class DesignPresetsPanel(QWidget):
             dl.setObjectName("DesignHint")
             dl.setWordWrap(True)
             cl.addWidget(dl)
-            btn = QPushButton("+ Insert at Current Frame")
+            btn = QPushButton("Insert at Current Frame")
+            btn.setIcon(make_studio_icon("plus", size=13))
+            btn.setIconSize(QSize(13, 13))
             btn.setObjectName("DesignPrimaryBtn")
             btn.setFixedHeight(24)
             btn.clicked.connect(lambda _c=False, p=pid: self._state.insert_design_preset(p))
@@ -181,6 +184,8 @@ class DesignPresetsPanel(QWidget):
             bl.addLayout(sw_row)
 
             btn = QPushButton("Apply Theme to Stage")
+            btn.setIcon(make_studio_icon("check", size=13))
+            btn.setIconSize(QSize(13, 13))
             btn.setObjectName("DesignSecondaryBtn")
             btn.setFixedHeight(24)
             btn.clicked.connect(lambda _c=False, t=tid: self._state.apply_color_theme(t))

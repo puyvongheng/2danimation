@@ -637,7 +637,11 @@ class RigToolOptionsMixin:
     def _build_force_options(self) -> None:
         """Moho Pro Force tool options bar: Wind Settings & Gravity Settings."""
         layer = self._state.get_selected_layer()
-        bl = layer if isinstance(layer, BoneLayer) else next((l for l in self._state.doc.layers if isinstance(l, BoneLayer)), None)
+        bl = layer if isinstance(layer, BoneLayer) else (
+            self._state._find_enclosing_bone_layer(layer.id) if layer is not None else None
+        )
+        if bl is None:
+            bl = next((l for l in self._state.doc.layers if isinstance(l, BoneLayer)), None)
         f = float(self._state.current_frame)
 
         def _val(name: str, default: float) -> float:
@@ -648,17 +652,22 @@ class RigToolOptionsMixin:
         def _set_track(name: str, val: float) -> None:
             if bl is None or name not in bl.tracks:
                 return
+            own_tx = self._state.begin_undo_transaction("Edit Force Setting")
             trk = bl.tracks[name]
             fr = int(self._state.current_frame)
             if fr == 0:
                 trk.default_value = float(val)
             else:
+                if all(kf.frame != 0 for kf in trk.keyframes):
+                    trk.keyframes.append(Keyframe(frame=0, value=float(trk.default_value)))
                 existing = next((kf for kf in trk.keyframes if kf.frame == fr), None)
                 if existing is not None:
                     existing.value = float(val)
                 else:
                     trk.keyframes.append(Keyframe(frame=fr, value=float(val)))
-                    trk.keyframes.sort(key=lambda k: k.frame)
+                trk.keyframes.sort(key=lambda k: k.frame)
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._state.document_changed.emit()
             self._state.scene_dirty.emit()
 
@@ -700,7 +709,10 @@ class RigToolOptionsMixin:
 
         def _toggle_force(checked: bool) -> None:
             if bl is not None:
+                own_tx = self._state.begin_undo_transaction("Toggle Force")
                 bl.force_enabled = bool(checked)
+                if own_tx:
+                    self._state.commit_undo_transaction()
                 on_btn.setText("Force: ON" if checked else "Force: OFF")
                 self._state.document_changed.emit()
                 self._state.scene_dirty.emit()
@@ -727,10 +739,13 @@ class RigToolOptionsMixin:
         _add_spin("Direction:", "gravity_direction", 270.0, -360.0, 360.0, "°", 1)
 
         def _reset_force() -> None:
+            own_tx = self._state.begin_undo_transaction("Reset Force")
             if bl is not None:
                 bl.force_enabled = False
             _set_track("wind_strength", 0.0)
             _set_track("gravity_strength", 0.0)
+            if own_tx:
+                self._state.commit_undo_transaction()
             self.rebuild()
 
         self._layout.addWidget(self._btn("Off (0)", _reset_force))
@@ -755,6 +770,7 @@ class RigToolOptionsMixin:
             return float(getattr(lyr, prop, default))
 
         def _set_prop(prop: str, val: float) -> None:
+            own_tx = self._state.begin_undo_transaction("Edit Wind Field")
             setattr(lyr, prop, float(val))
             tr = lyr.tracks.get(prop)
             if tr is None:
@@ -763,12 +779,16 @@ class RigToolOptionsMixin:
             if fr == 0:
                 tr.default_value = float(val)
             else:
+                if all(k.frame != 0 for k in tr.keyframes):
+                    tr.keyframes.append(Keyframe(frame=0, value=float(tr.default_value)))
                 kf = next((k for k in tr.keyframes if k.frame == fr), None)
                 if kf is not None:
                     kf.value = float(val)
                 else:
                     tr.keyframes.append(Keyframe(frame=fr, value=float(val)))
-                    tr.keyframes.sort(key=lambda k: k.frame)
+                tr.keyframes.sort(key=lambda k: k.frame)
+            if own_tx:
+                self._state.commit_undo_transaction()
             if self._viewport is not None:
                 self._viewport._scene_rev += 1
             self._state.scene_dirty.emit()
@@ -809,7 +829,10 @@ class RigToolOptionsMixin:
             pat_cb.setCurrentIndex(p_idx)
 
         def _pick_pattern(idx: int) -> None:
+            own_tx = self._state.begin_undo_transaction("Change Wind Pattern")
             setattr(lyr, "wind_pattern", str(pat_cb.itemData(idx) or "flow"))
+            if own_tx:
+                self._state.commit_undo_transaction()
             if self._viewport is not None:
                 self._viewport._scene_rev += 1
             self._state.scene_dirty.emit()

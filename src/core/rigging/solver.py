@@ -1,7 +1,8 @@
 from __future__ import annotations
 
 import math
-from dataclasses import dataclass
+from collections import OrderedDict
+from dataclasses import dataclass, field
 
 from src.core.interpolation.evaluator import evaluate_layer_transform, evaluate_track
 from src.core.math.ik import solve_fabrik, solve_two_bone_ik
@@ -23,6 +24,13 @@ class BoneWorldPose:
     squash_y: float = 1.0
     flip_h: bool = False
     flip_v: bool = False
+    cos_w: float = field(init=False, repr=False)
+    sin_w: float = field(init=False, repr=False)
+
+    def __post_init__(self) -> None:
+        rad = math.radians(self.world_angle)
+        object.__setattr__(self, "cos_w", math.cos(rad))
+        object.__setattr__(self, "sin_w", math.sin(rad))
 
 
 from src.core.math.ik import clamp_angle_deg as _clamp_angle_deg
@@ -311,6 +319,10 @@ def compute_wind_layers_force_at(
     return total
 
 
+_REST_POSE_CACHE: OrderedDict[tuple, dict[str, BoneWorldPose]] = OrderedDict()
+_REST_POSE_CACHE_MAX = 64
+
+
 def solve_bone_layer_poses(
     bone_layer: BoneLayer,
     frame: float,
@@ -321,6 +333,31 @@ def solve_bone_layer_poses(
     _precomputed: tuple | None = None,
 ) -> dict[str, BoneWorldPose]:
     """Compute world-space origin, tip, and angle for all bones in a BoneLayer (with Moho 14 Bone Dynamics)."""
+    _rest_key = None
+    if use_rest_pose:
+        _rest_key = (
+            bone_layer.id,
+            tuple(
+                (
+                    id(b),
+                    b.id,
+                    b.parent_id,
+                    b.position.x,
+                    b.position.y,
+                    b.angle,
+                    b.length,
+                    b.rest_length,
+                    bool(b.flip_h),
+                    bool(b.flip_v),
+                    bool(getattr(b, "independent_angle", False)),
+                )
+                for b in bone_layer.bones
+            ),
+        )
+        cached_rest = _REST_POSE_CACHE.get(_rest_key)
+        if cached_rest is not None:
+            _REST_POSE_CACHE.move_to_end(_rest_key)
+            return dict(cached_rest)
     poses: dict[str, BoneWorldPose] = {}
     bone_tracks = bone_layer.bone_tracks
     if _precomputed is not None:
@@ -692,6 +729,10 @@ def solve_bone_layer_poses(
                     )
                     queue.extend(children_by_parent.get(child_b.id, ()))
 
+    if _rest_key is not None:
+        _REST_POSE_CACHE[_rest_key] = dict(poses)
+        if len(_REST_POSE_CACHE) > _REST_POSE_CACHE_MAX:
+            _REST_POSE_CACHE.popitem(last=False)
     return poses
 
 
@@ -950,8 +991,87 @@ def deform_layer_local_point_with_bones(
     if not bone_weights:
         return pt
     b_pt = layer_local_to_bone_space(pt, layer, 0.0, ancestors_below_bone=ancestors_below_bone)
-    def_b = deform_point_with_bones(VectorPoint(b_pt, bone_weights=bone_weights), rest_poses, current_poses)
-    return bone_space_to_layer_local(def_b, layer, frame, ancestors_below_bone=ancestors_below_bone)
+    nx, ny = deform_xy_with_bones(b_pt.x, b_pt.y, bone_weights, rest_poses, current_poses)
+    return bone_space_to_layer_local(Vec2(nx, ny), layer, frame, ancestors_below_bone=ancestors_below_bone)
+
+
+def precompute_layer_bone_xform(
+    layer: Layer | None,
+    frame: float,
+) -> tuple[tuple[float, float, float, float, float, float] | None, tuple[float, float, float, float, float, float] | None]:
+    """Precompute affine (layer_to_bone@0, bone_to_layer@frame) for fast per-point skinning."""
+    if layer is None:
+        return (None, None)
+    ox = float(getattr(layer, "origin_x", 0.0))
+    oy = float(getattr(layer, "origin_y", 0.0))
+    tf0 = evaluate_layer_transform(layer, 0.0)
+    if (
+        abs(tf0.x) <= 1e-6
+        and abs(tf0.y) <= 1e-6
+        and abs(tf0.rotation) <= 1e-6
+        and abs(tf0.scale_x - 1.0) <= 1e-6
+        and abs(tf0.scale_y - 1.0) <= 1e-6
+    ):
+        fwd = None
+    else:
+        if abs(tf0.rotation) > 1e-6:
+            rad = math.radians(tf0.rotation)
+            ca, sa = math.cos(rad), math.sin(rad)
+        else:
+            ca, sa = 1.0, 0.0
+        a = ca * tf0.scale_x
+        b = -sa * tf0.scale_y
+        c = sa * tf0.scale_x
+        d = ca * tf0.scale_y
+        fwd = (a, b, ox + tf0.x - ox * a - oy * b, c, d, oy + tf0.y - ox * c - oy * d)
+
+    tff = evaluate_layer_transform(layer, frame)
+    if (
+        abs(tff.x) <= 1e-6
+        and abs(tff.y) <= 1e-6
+        and abs(tff.rotation) <= 1e-6
+        and abs(tff.scale_x - 1.0) <= 1e-6
+        and abs(tff.scale_y - 1.0) <= 1e-6
+    ):
+        inv = None
+    else:
+        if abs(tff.rotation) > 1e-6:
+            rad = math.radians(-tff.rotation)
+            ca, sa = math.cos(rad), math.sin(rad)
+        else:
+            ca, sa = 1.0, 0.0
+        isx = 1.0 / (tff.scale_x if abs(tff.scale_x) > 1e-6 else 1.0)
+        isy = 1.0 / (tff.scale_y if abs(tff.scale_y) > 1e-6 else 1.0)
+        oxf = ox + tff.x
+        oyf = oy + tff.y
+        a = ca * isx
+        b = -sa * isx
+        c = sa * isy
+        d = ca * isy
+        inv = (a, b, ox - oxf * a - oyf * b, c, d, oy - oxf * c - oyf * d)
+    return (fwd, inv)
+
+
+def deform_layer_local_xy_with_bones(
+    px: float,
+    py: float,
+    bone_weights: dict[str, float],
+    rest_poses: dict[str, BoneWorldPose],
+    current_poses: dict[str, BoneWorldPose],
+    layer_bone_xform: tuple[tuple[float, float, float, float, float, float] | None, tuple[float, float, float, float, float, float] | None],
+) -> tuple[float, float]:
+    """Allocation-free bone skinning using precomputed layer_bone_xform."""
+    if not bone_weights:
+        return px, py
+    fwd, inv = layer_bone_xform
+    if fwd is not None:
+        a, b, tx, c, d, ty = fwd
+        px, py = a * px + b * py + tx, c * px + d * py + ty
+    px, py = deform_xy_with_bones(px, py, bone_weights, rest_poses, current_poses)
+    if inv is not None:
+        a, b, tx, c, d, ty = inv
+        px, py = a * px + b * py + tx, c * px + d * py + ty
+    return px, py
 
 
 def auto_bind_vector_layer_to_bones(
@@ -1051,12 +1171,10 @@ def deform_xy_with_bones(
             continue
         dx = px - rest.origin.x
         dy = py - rest.origin.y
-        r_rad = math.radians(-rest.world_angle)
-        cr, sr = math.cos(r_rad), math.sin(r_rad)
+        cr, sr = rest.cos_w, -rest.sin_w
         lx = (dx * cr - dy * sr) * curr.stretch
         ly = (dx * sr + dy * cr) * curr.squash_y
-        c_rad = math.radians(curr.world_angle)
-        cc, sc = math.cos(c_rad), math.sin(c_rad)
+        cc, sc = curr.cos_w, curr.sin_w
         ax += (curr.origin.x + (lx * cc - ly * sc)) * weight
         ay += (curr.origin.y + (lx * sc + ly * cc)) * weight
         total_weight += weight

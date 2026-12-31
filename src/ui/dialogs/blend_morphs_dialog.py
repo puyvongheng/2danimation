@@ -1,7 +1,7 @@
 """Blend Morphs dialog for mixing Smart Bone Action poses onto rigged layers."""
 from __future__ import annotations
 
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtWidgets import (
     QDialog,
     QFormLayout,
@@ -22,6 +22,7 @@ from src.core.model.layers import BoneLayer, SwitchLayer, VectorLayer
 from src.core.model.types import InterpolationType
 from src.state.studio_state import StudioState
 from src.ui.components.spinner import MathSpinBox as QSpinBox
+from src.ui.modern_icons import make_studio_icon
 
 
 class BlendMorphsDialog(QDialog):
@@ -87,9 +88,13 @@ class BlendMorphsDialog(QDialog):
         btns = QHBoxLayout()
         btns.addStretch()
         self._apply_btn = QPushButton("Apply")
+        self._apply_btn.setIcon(make_studio_icon("check", size=14))
+        self._apply_btn.setIconSize(QSize(14, 14))
         self._apply_btn.setEnabled(bool(self._morph_rows))
         self._apply_btn.clicked.connect(self._apply_blend)
         reset_btn = QPushButton("Reset")
+        reset_btn.setIcon(make_studio_icon("reset", size=14))
+        reset_btn.setIconSize(QSize(14, 14))
         reset_btn.clicked.connect(lambda: [sl.setValue(0) for _, sl, _ in self._morph_rows])
         btns.addWidget(self._apply_btn)
         btns.addWidget(reset_btn)

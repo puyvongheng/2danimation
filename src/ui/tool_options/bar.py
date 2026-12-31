@@ -356,10 +356,11 @@ class ToolOptionsBar(
         finally:
             self.setUpdatesEnabled(True)
         self._sync_wrapped_height()
-        QTimer.singleShot(0, self._sync_wrapped_height)
+        QTimer.singleShot(0, self, self._sync_wrapped_height)
 
     def _sync_wrapped_height(self) -> None:
-        if getattr(self, "_syncing_height", False):
+        from shiboken6 import isValid
+        if not isValid(self) or getattr(self, "_syncing_height", False):
             return
         w = self.width()
         if w > 40:

@@ -5,6 +5,7 @@ import os
 import subprocess
 from pathlib import Path
 
+from PySide6.QtCore import QSize
 from PySide6.QtGui import QImage
 from PySide6.QtWidgets import (
     QCheckBox,
@@ -24,6 +25,7 @@ from src.core.model.types import LayerType
 from src.state.studio_state import StudioState
 from src.ui.components.spinner import MathSpinBox as QSpinBox
 from src.ui.dialogs.layer_settings.base_tab import BaseLayerSettingsTab
+from src.ui.modern_icons import make_studio_icon
 
 
 class ImageTab(BaseLayerSettingsTab):
@@ -43,8 +45,12 @@ class ImageTab(BaseLayerSettingsTab):
         il.setSpacing(6)
 
         src_btn = QPushButton("Set Source Image...")
+        src_btn.setIcon(make_studio_icon("image_file", size=14))
+        src_btn.setIconSize(QSize(14, 14))
         src_btn.clicked.connect(self._pick_source_image)
         rev_btn = QPushButton("Reveal Source Image...")
+        rev_btn.setIcon(make_studio_icon("folder_plus", size=14))
+        rev_btn.setIconSize(QSize(14, 14))
         rev_btn.clicked.connect(self._reveal_source_image)
         il.addWidget(src_btn)
         il.addWidget(rev_btn)

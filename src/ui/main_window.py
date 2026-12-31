@@ -324,13 +324,13 @@ class MainWindow(QMainWindow):
         self.addDockWidget(Qt.DockWidgetArea.RightDockWidgetArea, self.prop_dock)
 
         self.library_panel = LibraryPanel(self.state, self)
-        self.library_dock = QDockWidget("Library (Characters & Assets)", self)
+        self.library_dock = QDockWidget("Library — Live Animated Assets", self)
         self.library_dock.setWidget(self.library_panel)
         self.addDockWidget(Qt.DockWidgetArea.RightDockWidgetArea, self.library_dock)
         self.tabifyDockWidget(self.prop_dock, self.library_dock)
 
         self.actions_panel = ActionsPanel(self.state, self)
-        self.actions_dock = QDockWidget("Actions (គ្រប់កាយវិការ)", self)
+        self.actions_dock = QDockWidget("Actions & Animation Preview", self)
         self.actions_dock.setWidget(self.actions_panel)
         self.addDockWidget(Qt.DockWidgetArea.RightDockWidgetArea, self.actions_dock)
         self.tabifyDockWidget(self.library_dock, self.actions_dock)
@@ -807,7 +807,10 @@ class MainWindow(QMainWindow):
     def _release_selected_layer(self) -> None:
         lyr = self.state.get_selected_layer()
         if lyr is not None and lyr.bound_bone_id:
+            own_tx = self.state.begin_undo_transaction("Release Layer from Bone")
             lyr.bound_bone_id = None
+            if own_tx:
+                self.state.commit_undo_transaction()
             self.state.scene_dirty.emit()
 
     def _new_blank(self) -> None:
@@ -1026,7 +1029,10 @@ class MainWindow(QMainWindow):
             width=float(img.width()),
             height=float(img.height()),
         )
+        own_tx = self.state.begin_undo_transaction("Import Image")
         self.state._insert_layer_at_active(layer, allow_into_container=False)
+        if own_tx:
+            self.state.commit_undo_transaction()
         self.state.select_layer(layer.id)
         self.state.document_changed.emit()
         self.state.scene_dirty.emit()
@@ -1041,8 +1047,11 @@ class MainWindow(QMainWindow):
         except Exception as exc:
             QMessageBox.warning(self, "PSD Import Error", f"Could not import PSD:\n{exc}")
             return
+        own_tx = self.state.begin_undo_transaction("Import PSD")
         self.state.doc.layers.append(grp)
-        self.state.selected_layer_id = grp.id
+        if own_tx:
+            self.state.commit_undo_transaction()
+        self.state.select_layer(grp.id)
         self.state.document_changed.emit()
         self.state.scene_dirty.emit()
         self.statusBar().showMessage(f"Imported PSD (Live Link active): {Path(path).name}", 4000)
@@ -1090,7 +1099,10 @@ class MainWindow(QMainWindow):
         if low.endswith(".ai"):
             grp = import_ai_as_group(path)
             if grp.children:
+                own_tx = self.state.begin_undo_transaction("Import Vector")
                 self.state._insert_layer_at_active(grp, allow_into_container=False)
+                if own_tx:
+                    self.state.commit_undo_transaction()
                 self.state.select_layer(grp.id)
                 self.state.document_changed.emit()
                 self.state.scene_dirty.emit()
@@ -1101,7 +1113,10 @@ class MainWindow(QMainWindow):
             paths = import_svg_paths(path)
         if paths:
             vl = VectorLayer(name=Path(path).stem, paths=paths)
+            own_tx = self.state.begin_undo_transaction("Import Vector")
             self.state._insert_layer_at_active(vl, allow_into_container=False)
+            if own_tx:
+                self.state.commit_undo_transaction()
             self.state.select_layer(vl.id)
             self.state.document_changed.emit()
             self.state.scene_dirty.emit()
@@ -1121,8 +1136,11 @@ class MainWindow(QMainWindow):
         except Exception as exc:
             QMessageBox.warning(self, "3D Import Error", f"Could not import 3D model:\n{exc}")
             return
+        own_tx = self.state.begin_undo_transaction("Import 3D Model")
         self.state.doc.layers.append(mesh_layer)
-        self.state.selected_layer_id = mesh_layer.id
+        if own_tx:
+            self.state.commit_undo_transaction()
+        self.state.select_layer(mesh_layer.id)
         self.state.document_changed.emit()
         self.state.scene_dirty.emit()
 
@@ -1167,7 +1185,9 @@ class MainWindow(QMainWindow):
         path, _ = QFileDialog.getOpenFileName(self, "Import Subtitles", "", "Subtitles (*.srt)")
         if not path:
             return
+        before = self.state.snapshot_subtitles()
         self.state.doc.subtitles = load_srt_subtitles(path, self.state.doc.fps)
+        self.state.push_subtitles_undo(before, "Import Subtitles")
         self.state.show_subtitles = True
         self.srt_panel.refresh()
         self.state.scene_dirty.emit()
@@ -1180,7 +1200,10 @@ class MainWindow(QMainWindow):
         if not isinstance(layer, SwitchLayer):
             QMessageBox.warning(self, "Auto Lip-Sync", "Select a SwitchLayer (e.g. Mouth Switch) first.")
             return
+        own_tx = self.state.begin_undo_transaction("Auto Lip-Sync")
         count = generate_auto_lipsync(self.state.doc.audio_tracks[0].waveform_peaks, layer)
+        if own_tx:
+            self.state.commit_undo_transaction()
         self.state.scene_dirty.emit()
         QMessageBox.information(self, "Auto Lip-Sync", f"Generated {count} mouth keyframes.")
 
@@ -1193,7 +1216,10 @@ class MainWindow(QMainWindow):
         path, _ = QFileDialog.getOpenFileName(self, "Import Papagayo (.dat)", "", "Papagayo Switch (*.dat)")
         if not path:
             return
+        own_tx = self.state.begin_undo_transaction("Import Papagayo Lip-Sync")
         count = import_papagayo_dat(path, layer)
+        if own_tx:
+            self.state.commit_undo_transaction()
         self.state.scene_dirty.emit()
         QMessageBox.information(self, "Papagayo Lip-Sync", f"Imported {count} phoneme keyframes.")
 
@@ -1619,11 +1645,24 @@ class MainWindow(QMainWindow):
                 "border-radius: 0px; padding: 0 8px; font-size: 10px; font-weight: 700; }"
                 "QPushButton:hover { border-color: #38BDF8; background: #1E3A5F; color: #FFFFFF; }"
             )
+        if hasattr(self, "_proc_log_lbl"):
+            log_col = "#475569" if light else "#94A3B8"
+            self._proc_log_lbl.setStyleSheet(f"padding: 0 8px; font-size: 11px; color: {log_col};")
+        if hasattr(self, "_hw_lbl"):
+            hw_on = bool(getattr(self.state, "gpu_acceleration", False))
+            hw_col = ("#15803D" if light else "#4ADE80") if hw_on else ("#475569" if light else "#94A3B8")
+            self._hw_lbl.setStyleSheet(f"padding: 0 6px; font-size: 11px; color: {hw_col};")
         if hasattr(self, "_ff_lbl"):
-            import shutil as _sh
-            _ff_ok = _sh.which("ffmpeg") is not None
-            _ff_col = ("#0369A1" if light else "#38BDF8") if _ff_ok else ("#B91C1C" if light else "#F87171")
+            _ff_ok = "OK" in self._ff_lbl.text()
+            _ff_col = ("#0369A1" if light else "#38BDF8") if _ff_ok else ("#DC2626" if light else "#F87171")
             self._ff_lbl.setStyleSheet(f"padding: 0 6px; font-size: 11px; color: {_ff_col};")
+        if hasattr(self, "_ver_lbl"):
+            ver_col = "#475569" if light else "#64748B"
+            self._ver_lbl.setStyleSheet(f"padding: 0 8px; font-size: 11px; color: {ver_col};")
+        for attr in ("actions_panel", "library_panel"):
+            pnl = getattr(self, attr, None)
+            if pnl is not None and hasattr(pnl, "apply_theme_styles"):
+                pnl.apply_theme_styles()
 
     def _toggle_theme(self, light_checked: bool) -> None:
         from PySide6.QtWidgets import QApplication

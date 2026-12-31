@@ -93,6 +93,7 @@ _FILTER_TRACK_KEYS: tuple[str, ...] = (
 _FX_TRACK_KEYS: frozenset[str] = frozenset({
     "visible", "layer_blur", "blend_mode", "flip_h", "flip_v",
     "auto_shading_threshold", "comp_noise", "pixelation",
+    "art_style", "art_style_strength", "art_style_scale", "art_style_animate", "art_style_interval", "art_noise_color",
     "drop_shadow", "shadow_offset", "shadow_blur", "shadow_color", "shadow_direction", "shadow_opacity",
     "shading_enabled", "shading_offset", "shading_blur", "shading_color", "shading_direction", "shading_contraction",
     "outline_enabled", "outline_width", "outline_color", "outline_opacity",
@@ -148,6 +149,15 @@ _FX_LABELS: dict[str, str] = {
     "inner_glow_color": "Inner Color",
     "inner_glow_radius": "Inner Radius",
     "inner_glow_intensity": "Inner Intensity",
+    "auto_shading_threshold": "Shade Threshold",
+    "comp_noise": "Film Noise",
+    "pixelation": "Pixelation",
+    "art_style": "Art Style",
+    "art_style_strength": "Style Strength",
+    "art_style_scale": "Style Scale",
+    "art_style_animate": "Style Boil",
+    "art_style_interval": "Boil Hold",
+    "art_noise_color": "Color Noise",
 }
 
 

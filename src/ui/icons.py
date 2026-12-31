@@ -1127,6 +1127,9 @@ def make_action_icon(kind: str) -> QIcon:
         "bone_physics": ("activity", None, 16),
         "bone_force": ("bolt", None, 16),
         "motion_graph": ("graphs", None, 16),
+        "text_styles_18": ("fx_sparkles", None, 16),
+        "text_motions_12": ("bolt", None, 16),
+        "object_motion_presets": ("motion_diamond", None, 16),
     }
     mapped = _MODERN_ACTION_MAP.get(kind)
     if mapped is not None:

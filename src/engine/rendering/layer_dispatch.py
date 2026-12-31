@@ -54,7 +54,22 @@ from src.core.rigging.solver import (
 )
 from src.engine.rendering.audio_visualizer import render_audio_visualizer_layer as _ext_render_audio_visualizer_layer
 from src.engine.rendering.context import RenderPassContext, _BLEND_MODES
+from src.engine.rendering.artistic_fx_vector import (
+    VECTOR_NATIVE_ART_STYLES,
+    draw_vector_art_style_overlay,
+)
 from src.engine.rendering.layer_fx import has_layer_style_fx, render_layer_with_style_fx
+
+_CLIP_PATH_CACHE: dict[tuple, QPainterPath] = {}
+_CLIP_PATH_CACHE_MAX = 96
+
+
+def invalidate_clip_path_cache(layer_id: str | None = None) -> None:
+    if layer_id is None:
+        _CLIP_PATH_CACHE.clear()
+    else:
+        for k in [k for k in _CLIP_PATH_CACHE if k and k[0] == layer_id]:
+            _CLIP_PATH_CACHE.pop(k, None)
 from src.engine.rendering.lighting import render_light_layer as _ext_render_light_layer
 from src.engine.rendering.media_cache import _apply_media_fx, _apply_toon_effect, _get_cached_image, _get_cached_image_lod, _get_video_frame_qimage
 from src.engine.rendering.mesh3d import _render_masked_children, _render_mesh3d_layer
@@ -763,8 +778,19 @@ def _collect_unified_vector_path(
     ctx: RenderPassContext,
     width_px: float,
     render_fn,
+    *,
+    fast_clip: bool = False,
+    cache_key: tuple | None = None,
 ) -> QPainterPath | None:
-    """Collect and union all vector paths from *render_fn* into *painter*'s local space."""
+    """Collect and combine vector paths from *render_fn* into *painter*'s local space.
+
+    When *fast_clip* is True (clipping masks / interior overlays), merges subpaths
+    with `WindingFill` `addPath()` (~100x faster than pairwise `.united()` on dense
+    400+ shape vector trees while staying 100% pure resolution-independent vector).
+    """
+    if cache_key is not None and cache_key in _CLIP_PATH_CACHE:
+        return _CLIP_PATH_CACHE[cache_key]
+
     prev_ol = ctx.outline_pass
     prev_col = getattr(ctx, "outline_collector", None)
     ctx.outline_pass = ("#000000", float(width_px))
@@ -779,6 +805,11 @@ def _collect_unified_vector_path(
         return None
     if len(collector) == 1:
         merged = collector[0]
+    elif fast_clip:
+        merged = QPainterPath()
+        merged.setFillRule(Qt.FillRule.WindingFill)
+        for p in collector:
+            merged.addPath(p)
     else:
         cur = collector
         while len(cur) > 1:
@@ -793,7 +824,12 @@ def _collect_unified_vector_path(
     inv_wt, ok = painter.worldTransform().inverted()
     if not ok:
         return None
-    return inv_wt.map(merged)
+    local_res = inv_wt.map(merged)
+    if cache_key is not None:
+        if len(_CLIP_PATH_CACHE) >= _CLIP_PATH_CACHE_MAX:
+            _CLIP_PATH_CACHE.pop(next(iter(_CLIP_PATH_CACHE)))
+        _CLIP_PATH_CACHE[cache_key] = local_res
+    return local_res
 
 
 def _render_pure_vector_silhouette(
@@ -874,11 +910,47 @@ def _draw_pure_vector_inside_fx(
     layer: Layer,
     ctx: RenderPassContext,
     render_fn,
+    *,
+    frame: float = 0.0,
+    clip_cache_key: tuple | None = None,
 ) -> None:
-    """Draw all inside Style FX (Fill/Gradient Overlay, Inner Glow, Shading, Rim Light) in 100% pure vector."""
-    sil = _collect_unified_vector_path(painter, ctx, 0.0, render_fn)
+    """Draw all inside Style FX (Fill/Gradient, Art Style, Inner Glow, Shading, Rim) in 100% pure vector."""
+    art_st = str(getattr(layer, "art_style", "none") or "none").lower().strip()
+    has_art = art_st in VECTOR_NATIVE_ART_STYLES and float(getattr(layer, "art_style_strength", 0.0)) > 0.01
+    need_union = bool(
+        getattr(layer, "fill_overlay_enabled", False)
+        or getattr(layer, "gradient_overlay_enabled", False)
+        or getattr(layer, "inner_glow_enabled", False)
+        or getattr(layer, "shading_enabled", False)
+        or getattr(layer, "rim_light_enabled", False)
+    )
+    sil = _collect_unified_vector_path(
+        painter,
+        ctx,
+        0.0,
+        render_fn,
+        fast_clip=not need_union,
+        cache_key=clip_cache_key,
+    )
     if sil is None or sil.isEmpty():
         return
+
+    if has_art:
+        a_seed = (
+            zlib.crc32(f"{layer.id}:{int(frame) // max(1, int(getattr(layer, 'art_style_interval', 2)))}".encode("utf-8"))
+            if bool(getattr(layer, "art_style_animate", False))
+            else zlib.crc32(str(layer.id).encode("utf-8"))
+        )
+        draw_vector_art_style_overlay(
+            painter,
+            sil,
+            art_st,
+            strength=float(getattr(layer, "art_style_strength", 0.72)),
+            scale=float(getattr(layer, "art_style_scale", 1.0)),
+            seed=a_seed,
+            layer_id=layer.id,
+            clip_cache_sig=clip_cache_key,
+        )
 
     if getattr(layer, "fill_overlay_enabled", False):
         f_col = QColor(str(getattr(layer, "fill_overlay_color", "#38BDF8") or "#38BDF8"))
@@ -1358,7 +1430,7 @@ def render_layer_node(
             painter.restore()
 
     # Evaluate animated Layer Settings / Effects tracks on *layer* for *frame*
-    _anim_skip_props = {"x", "y", "z", "rotation", "scale_x", "scale_y", "opacity"}
+    _anim_skip_props = {"x", "y", "z", "rotation", "scale_x", "scale_y", "opacity", "orient_angle_offset"}
     _saved_track_attrs: list[tuple[str, object]] = []
     if not _skip_fx and getattr(layer, "tracks", None):
         for _tk, _tr in layer.tracks.items():
@@ -1432,7 +1504,14 @@ def render_layer_node(
             and is_vec_desc
         )
         can_vec_hard_rim = layer_fx_on and bool(getattr(layer, "rim_light_enabled", False)) and float(getattr(layer, "rim_light_blur", 8.0)) <= 0.5 and is_vec_desc
-        has_vec_inside = can_vec_fill_ov or can_vec_grad_ov or can_vec_hard_shading or can_vec_hard_rim
+        _art_id_chk = str(getattr(layer, "art_style", "none") or "none").lower().strip()
+        can_vec_art_style = (
+            layer_fx_on
+            and _art_id_chk in VECTOR_NATIVE_ART_STYLES
+            and float(getattr(layer, "art_style_strength", 0.0)) > 0.01
+            and is_vec_desc
+        )
+        has_vec_inside = can_vec_fill_ov or can_vec_grad_ov or can_vec_hard_shading or can_vec_hard_rim or can_vec_art_style
         pure_vec_only = (
             (can_vec_outline or can_vec_hard_shadow or has_vec_inside)
             and (not getattr(layer, "outline_enabled", False) or can_vec_outline)
@@ -1443,6 +1522,7 @@ def render_layer_node(
             and float(getattr(layer, "backdrop_blur", 0.0)) <= 0.5
             and int(getattr(layer, "comp_noise", 0)) <= 0
             and int(getattr(layer, "pixelation", 0)) <= 1
+            and (_art_id_chk in ("", "none") or can_vec_art_style)
             and str(getattr(layer, "blend_mode", "normal")) == "normal"
             and not (
                 getattr(layer, "outer_glow_enabled", False)
@@ -1485,7 +1565,28 @@ def render_layer_node(
                     _run_raw_vector_node,
                 )
             if has_vec_inside:
-                _vec_inside_fn = lambda sp: _draw_pure_vector_inside_fx(sp, layer, ctx, _run_raw_vector_node)
+                _need_exact_union = bool(
+                    can_vec_fill_ov or can_vec_grad_ov or can_vec_hard_shading or can_vec_hard_rim
+                )
+                _vec_clip_key = None
+                if isinstance(layer, VectorLayer) and not getattr(layer, "point_tracks", None) and not _active_bound_bone_id:
+                    _tf_ck = evaluate_layer_transform(layer, frame)
+                    _vec_clip_key = (
+                        layer.id,
+                        len(layer.paths),
+                        id(layer.paths),
+                        round(_tf_ck.x, 1),
+                        round(_tf_ck.y, 1),
+                        round(_tf_ck.rotation, 2),
+                        round(_tf_ck.scale_x, 3),
+                        round(_tf_ck.scale_y, 3),
+                        round(layer.origin_x, 1),
+                        round(layer.origin_y, 1),
+                        _need_exact_union,
+                    )
+                _vec_inside_fn = lambda sp, _fr=frame, _ck=_vec_clip_key: _draw_pure_vector_inside_fx(
+                    sp, layer, ctx, _run_raw_vector_node, frame=_fr, clip_cache_key=_ck
+                )
         if layer_fx_on and has_layer_style_fx(layer) and not pure_vec_only:
             doc_w = max(16, int(getattr(ctx.doc_ref, "width", 1280)))
             doc_h = max(16, int(getattr(ctx.doc_ref, "height", 720)))
@@ -1550,7 +1651,21 @@ def render_layer_node(
                 int(getattr(layer, "auto_shading_threshold", 0)),
                 int(getattr(layer, "comp_noise", 0)),
                 int(getattr(layer, "pixelation", 0)),
+                bool(getattr(layer, "art_noise_color", False)),
+                str(getattr(layer, "art_style", "none") or "none").lower().strip(),
+                round(float(getattr(layer, "art_style_strength", 0.72)), 3),
+                round(float(getattr(layer, "art_style_scale", 1.0)), 3),
+                bool(getattr(layer, "art_style_animate", False)),
+                int(getattr(layer, "art_style_interval", 2)),
                 int(frame) if int(getattr(layer, "comp_noise", 0)) > 0 else 0,
+                (
+                    int(frame) // max(1, int(getattr(layer, "art_style_interval", 2)))
+                    if (
+                        bool(getattr(layer, "art_style_animate", False))
+                        and str(getattr(layer, "art_style", "none") or "none").lower().strip() not in ("", "none")
+                    )
+                    else 0
+                ),
             )
             if isinstance(layer, VectorLayer):
                 content_sig = (
@@ -1582,12 +1697,37 @@ def render_layer_node(
                     layer.text,
                     layer.font_family,
                     float(layer.font_size),
-                    layer.color,
-                    layer.outline_color,
-                    float(layer.outline_width),
+                    bool(getattr(layer, "bold", True)),
+                    bool(getattr(layer, "italic", False)),
+                    str(getattr(layer, "align", "left")),
+                    str(getattr(layer, "text_color", "#FFFFFF")),
+                    str(getattr(layer, "outline_color", "#1A1A2E")),
+                    float(getattr(layer, "outline_width", 0.0)),
                     float(getattr(layer, "letter_spacing", 0.0)),
-                    float(getattr(layer, "line_spacing", 1.0)),
+                    float(getattr(layer, "line_spacing", 1.2)),
+                    bool(getattr(layer, "gradient_enabled", False)),
+                    str(getattr(layer, "gradient_color_end", "#38BDF8")),
+                    float(getattr(layer, "gradient_angle", 0.0)),
+                    str(getattr(layer, "motion_mode", "typing")),
+                    int(getattr(layer, "typing_start_frame", 0)),
+                    int(getattr(layer, "end_frame", -1)),
+                    float(getattr(layer, "typing_speed", 0.5)),
+                    bool(getattr(layer, "box_enabled", False)),
+                    str(getattr(layer, "box_style", "solid")),
+                    str(getattr(layer, "box_color", "#0F172A")),
+                    int(getattr(layer, "box_alpha", 215)),
+                    str(getattr(layer, "box_border_color", "#38BDF8")),
+                    float(getattr(layer, "box_border_width", 1.8)),
+                    str(getattr(layer, "text_style_preset", "none")),
+                    str(getattr(layer, "text_extrude_color", "")),
+                    float(getattr(layer, "extrude_3d_depth", 0.0)),
+                    str(getattr(layer, "text_glow_color", "")),
+                    float(getattr(layer, "text_glow_radius", 0.0)),
+                    float(getattr(layer, "text_rgb_split", 0.0)),
+                    bool(getattr(layer, "text_hollow", False)),
                     getattr(layer, "text_path_layer_id", None),
+                    float(getattr(layer, "path_offset", 0.0)),
+                    round(frame, 2) if str(getattr(layer, "motion_mode", "none")) not in ("", "none") else 0,
                 )
             elif isinstance(layer, ImageLayer):
                 content_sig = (
@@ -1701,9 +1841,25 @@ def render_layer_node(
                 translate_xy=(tf_fx.x, tf_fx.y),
                 fx_scale=fx_scale,
                 render_vec_outline_fn=_draw_pure_vector_outline if can_vec_outline else None,
-                get_vec_clip_path_fn=(lambda sp: _collect_unified_vector_path(sp, ctx, 0.0, _run_raw_vector_node)) if is_vec_desc else None,
+                get_vec_clip_path_fn=(
+                    (lambda sp, _lid=layer.id, _n=(len(layer.paths) if isinstance(layer, VectorLayer) else -1): _collect_unified_vector_path(
+                        sp,
+                        ctx,
+                        0.0,
+                        _run_raw_vector_node,
+                        fast_clip=True,
+                        cache_key=(_lid, _n, "fx_clip", round(tf_fx.x, 1), round(tf_fx.y, 1), round(tf_fx.rotation, 2), round(tf_fx.scale_x, 3), round(tf_fx.scale_y, 3)) if (isinstance(layer, VectorLayer) and not getattr(layer, "point_tracks", None) and not curr_poses) else None,
+                    ))
+                    if is_vec_desc
+                    else None
+                ),
                 parent_qtf=parent_qtf,
                 noise_seed=zlib.crc32(f"{layer.id}:{int(frame)}".encode("utf-8")) if int(getattr(layer, "comp_noise", 0)) > 0 else 0,
+                art_seed=(
+                    zlib.crc32(f"{layer.id}:{int(frame) // max(1, int(getattr(layer, 'art_style_interval', 2)))}".encode("utf-8"))
+                    if bool(getattr(layer, "art_style_animate", False))
+                    else zlib.crc32(str(layer.id).encode("utf-8"))
+                ),
             )
             if show_bones and isinstance(layer, BoneLayer):
                 tf_b = evaluate_layer_transform(layer, frame)

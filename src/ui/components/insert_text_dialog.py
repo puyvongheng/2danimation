@@ -70,6 +70,21 @@ class InsertTextDialog(QDialog):
         banner.setStyleSheet(f"color: {'#475569' if is_light_mode() else '#B8BFC9'}; font-size: 11px;")
         root.addWidget(banner)
 
+        from PySide6.QtCore import QSize
+        from src.ui.modern_icons import make_studio_icon
+        gal_row = QHBoxLayout()
+        st_gal_btn = QPushButton("Video Text Styles (18)...")
+        st_gal_btn.setIcon(make_studio_icon("fx_sparkles", size=13))
+        st_gal_btn.setIconSize(QSize(13, 13))
+        st_gal_btn.clicked.connect(lambda: self._open_styles_gallery(0))
+        mo_gal_btn = QPushButton("Pop-In Motions (12)...")
+        mo_gal_btn.setIcon(make_studio_icon("bolt", size=13))
+        mo_gal_btn.setIconSize(QSize(13, 13))
+        mo_gal_btn.clicked.connect(lambda: self._open_styles_gallery(1))
+        gal_row.addWidget(st_gal_btn)
+        gal_row.addWidget(mo_gal_btn)
+        root.addLayout(gal_row)
+
         cols = QHBoxLayout()
         cols.setSpacing(12)
         left = QVBoxLayout()
@@ -380,6 +395,24 @@ class InsertTextDialog(QDialog):
         v_lyr.tracks["x"].default_value = self._pos.x
         v_lyr.tracks["y"].default_value = self._pos.y
         return v_lyr
+
+    def _open_styles_gallery(self, initial_tab: int = 0) -> None:
+        from src.ui.dialogs.text_styles_dialog import TextStylesDialog
+        lyr = self._preview_layer
+        dlg = TextStylesDialog(self._state, lyr, self, initial_tab=initial_tab)
+        dlg.exec()
+        if lyr is not None:
+            self._fill_color = QColor(lyr.text_color) if QColor(lyr.text_color).isValid() else self._fill_color
+            self._stroke_color = QColor(lyr.outline_color) if QColor(lyr.outline_color).isValid() else self._stroke_color
+            self._stroke_chk.setChecked(lyr.outline_width > 0.1)
+            self._stroke_w.setValue(max(0.0, lyr.outline_width))
+            self._grad_chk.setChecked(bool(getattr(lyr, "gradient_enabled", False)))
+            if getattr(lyr, "gradient_color_end", ""):
+                self._grad_end_color = QColor(lyr.gradient_color_end)
+            self._fill_btn.setStyleSheet(f"background-color: {self._fill_color.name()}; border: 1px solid #555;")
+            self._stroke_btn.setStyleSheet(f"background-color: {self._stroke_color.name()}; border: 1px solid #555;")
+            self._grad_btn.setStyleSheet(f"background-color: {self._grad_end_color.name()}; border: 1px solid #555;")
+            self._state.scene_dirty.emit()
 
     def _on_accept(self) -> None:
         self._update_preview()

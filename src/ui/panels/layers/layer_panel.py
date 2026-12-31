@@ -230,7 +230,7 @@ class LayerPanel(QWidget):
         # --- Quick 1-Click Type Filter Chips ---
         chip_row = QHBoxLayout()
         chip_row.setContentsMargins(0, 0, 0, 0)
-        chip_row.setSpacing(3)
+        chip_row.setSpacing(2)
         self._type_chips: dict[str, QPushButton] = {}
         for cval, clbl, ctip in [
             ("all", "All", "Show all layers"),
@@ -245,7 +245,7 @@ class LayerPanel(QWidget):
                 from src.ui.modern_icons import make_studio_icon
                 cb.setIcon(make_studio_icon("star", color="#FBBF24", size=11))
                 cb.setIconSize(QSize(11, 11))
-                cb.setFixedWidth(24)
+                cb.setFixedWidth(22)
             cb.setObjectName("LayerFilterChip")
             cb.setCheckable(True)
             cb.setChecked(cval == "all")
@@ -255,7 +255,8 @@ class LayerPanel(QWidget):
             self._type_chips[cval] = cb
             chip_row.addWidget(cb)
         chip_row.addStretch(1)
-        self._layer_count_lbl = QLabel("0 layers")
+        self._layer_count_lbl = QLabel("0")
+        self._layer_count_lbl.setToolTip("0 layers")
         self._layer_count_lbl.setObjectName("LayerCountBadge")
         chip_row.addWidget(self._layer_count_lbl)
         top_bar_lay.addLayout(chip_row)
@@ -478,7 +479,7 @@ class LayerPanel(QWidget):
             QSlider#LayerOpacitySlider::groove:horizontal {{ height: 4px; background: {in_bdr}; }}
             QSlider#LayerOpacitySlider::sub-page:horizontal {{ background: #3B82F6; }}
             QSlider#LayerOpacitySlider::handle:horizontal {{ width: 10px; height: 12px; margin: -4px 0px; background: #F8FAFC; border: 1px solid #3B82F6; }}
-            QPushButton#LayerFilterChip {{ background-color: {chip_bg}; border: 1px solid {bdr}; color: {muted}; padding: 1px 6px; font-size: 10px; font-weight: 600; }}
+            QPushButton#LayerFilterChip {{ background-color: {chip_bg}; border: 1px solid {bdr}; color: {muted}; padding: 1px 4px; font-size: 10px; font-weight: 600; }}
             QPushButton#LayerFilterChip:hover {{ background-color: {chip_hov}; color: {fg}; }}
             QPushButton#LayerFilterChip:checked {{ background-color: #2563EB; border: 1px solid #3B82F6; color: #FFFFFF; }}
             QPushButton#LayerFooterBtn {{ background: transparent; border: 1px solid transparent; padding: 0px; margin: 0px; color: {fg}; }}
@@ -487,7 +488,7 @@ class LayerPanel(QWidget):
             QPushButton#LayerFooterMenuBtn {{ background: transparent; border: 1px solid transparent; padding: 0px 12px 0px 4px; margin: 0px; color: {fg}; }}
             QPushButton#LayerFooterMenuBtn:hover {{ background: {chip_hov}; border: 1px solid {bdr}; }}
             QPushButton#LayerFooterMenuBtn::menu-indicator {{ subcontrol-origin: padding; subcontrol-position: right center; right: 2px; width: 9px; }}
-            QLabel#LayerCountBadge {{ color: {muted}; font-size: 10px; font-weight: 600; padding: 0px 4px; }}
+            QLabel#LayerCountBadge {{ color: {muted}; font-size: 10px; font-weight: 600; padding: 0px 3px; }}
             QTreeWidget#ModernLayerTree {{ background-color: {bg}; border: none; outline: none; alternate-background-color: {alt}; font-size: 11px; }}
             QTreeWidget#ModernLayerTree::item {{ min-height: 28px; padding: 2px 2px; border-bottom: 1px solid {row_bdr}; color: {fg}; }}
             QTreeWidget#ModernLayerTree::item:hover {{ background-color: rgba(148, 163, 184, 0.14); }}
@@ -868,13 +869,15 @@ class LayerPanel(QWidget):
             def _cnt(items: list[Layer]) -> int:
                 return sum(1 + _cnt(getattr(c, "children", [])) for c in items)
             n_tot = _cnt(doc.layers)
-            self._layer_count_lbl.setText(f"{n_tot} layer{'s' if n_tot != 1 else ''}")
+            self._layer_count_lbl.setText(f"{n_tot}")
+            self._layer_count_lbl.setToolTip(f"{n_tot} layer{'s' if n_tot != 1 else ''}")
         self._tree.viewport().update()
 
     def _open_layer_motion_dialog(self) -> None:
-        from src.ui.components.layer_motion_dialog import LayerMotionDialog
-        dlg = LayerMotionDialog(self._state, self.window())
-        dlg.exec()
+        from src.ui.dialogs.text_styles_dialog import TextStylesDialog
+        sel = self._state.get_selected_layer()
+        init_tab = 0 if getattr(getattr(sel, "layer_type", None), "value", "") == "text" else 1
+        TextStylesDialog(self._state, sel, self.window(), initial_tab=init_tab).exec()
 
     def _on_toggle_shapes_in_tree(self, checked: bool) -> None:
         self._show_shapes_in_tree = bool(checked)
@@ -981,9 +984,12 @@ class LayerPanel(QWidget):
         if scroll_tgt is not None:
             from PySide6.QtCore import QTimer
             self._tree.scrollToItem(scroll_tgt)
-            QTimer.singleShot(0, lambda it=scroll_tgt: self._safe_scroll_to_item(it))
+            QTimer.singleShot(0, self, lambda it=scroll_tgt: self._safe_scroll_to_item(it))
 
     def _safe_scroll_to_item(self, item: QTreeWidgetItem) -> None:
+        from shiboken6 import isValid
+        if not isValid(self) or not isValid(self._tree):
+            return
         try:
             if item.treeWidget() is self._tree:
                 self._tree.scrollToItem(item)

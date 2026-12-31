@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtWidgets import (
     QCheckBox,
     QComboBox,
@@ -13,12 +13,14 @@ from PySide6.QtWidgets import (
     QLabel,
     QPushButton,
     QVBoxLayout,
+    QWidget,
 )
 
 from src.core.model.bones import Bone
 from src.core.model.layers import BoneLayer
 from src.state.studio_state import StudioState
 from src.ui.components.spinner import MathDoubleSpinBox as QDoubleSpinBox
+from src.ui.modern_icons import make_studio_icon
 
 _CHECK_ICON_URL = (Path(__file__).resolve().parents[3] / "assets" / "icons" / "check_teal.svg").as_posix()
 
@@ -93,6 +95,8 @@ class BoneConstraintsDialog(QDialog):
             | Qt.WindowType.WindowCloseButtonHint
         )
         self._hdr_lbls: list[QLabel] = []
+        self._hdr_icons: list[tuple[QLabel, str]] = []
+        self._icon_btns: list[tuple[QPushButton, str]] = []
         self._preset_lbl: QLabel | None = None
         self.setMinimumWidth(460)
 
@@ -101,7 +105,7 @@ class BoneConstraintsDialog(QDialog):
         root.setSpacing(8)
 
         # 1. Constraints
-        root.addWidget(self._hdr("Constraints"))
+        root.addWidget(self._hdr("Constraints", "lock"))
         c_grid = QGridLayout()
         c_grid.setHorizontalSpacing(8)
         c_grid.setVerticalSpacing(5)
@@ -141,7 +145,7 @@ class BoneConstraintsDialog(QDialog):
         root.addWidget(_divider())
 
         # 2. Inverse Kinematics
-        root.addWidget(self._hdr("Inverse Kinematics"))
+        root.addWidget(self._hdr("Inverse Kinematics", "bind"))
         ik_grid = QGridLayout()
         ik_grid.setHorizontalSpacing(8)
         ik_grid.setVerticalSpacing(5)
@@ -174,7 +178,7 @@ class BoneConstraintsDialog(QDialog):
         ctrl_grid = QGridLayout()
         ctrl_grid.setHorizontalSpacing(6)
         ctrl_grid.setVerticalSpacing(5)
-        ctrl_grid.addWidget(self._hdr("Control Bones"), 0, 0, 1, 2)
+        ctrl_grid.addWidget(self._hdr("Control Bones", "sliders"), 0, 0, 1, 2)
         ctrl_grid.addWidget(QLabel("Delay"), 0, 4, Qt.AlignmentFlag.AlignCenter)
 
         ctrl_grid.addWidget(QLabel("Angle"), 1, 0)
@@ -223,9 +227,18 @@ class BoneConstraintsDialog(QDialog):
         root.addWidget(_divider())
 
         # 4. Bone dynamics
+        dyn_hdr_row = QHBoxLayout()
+        dyn_hdr_row.setContentsMargins(0, 0, 0, 0)
+        dyn_hdr_row.setSpacing(5)
+        dyn_ic = QLabel()
+        dyn_ic.setFixedSize(13, 13)
+        self._hdr_icons.append((dyn_ic, "fx_sparkles"))
         self._dyn_chk = QCheckBox("Bone dynamics")
         self._dyn_chk.setChecked(bone.dynamics_enabled)
-        root.addWidget(self._dyn_chk)
+        dyn_hdr_row.addWidget(dyn_ic)
+        dyn_hdr_row.addWidget(self._dyn_chk)
+        dyn_hdr_row.addStretch()
+        root.addLayout(dyn_hdr_row)
 
         # 1-Click Physics Presets (Fluffy Tail, Soft Ear, Hair, Cape, Off)
         from src.core.rigging.rig_tools import PHYSICS_PRESETS, apply_physics_preset
@@ -238,17 +251,19 @@ class BoneConstraintsDialog(QDialog):
         self._preset_chain_chk = QCheckBox("Chain")
         self._preset_chain_chk.setChecked(True)
         self._preset_chain_chk.setToolTip("Apply preset to selected bone and its child chain")
-        for pid, short in (
-            ("fluffy_tail", "Tail"),
-            ("soft_ear", "Ear"),
-            ("hair", "Hair"),
-            ("cape", "Cape"),
-            ("off", "Off"),
+        for pid, short, ic_name in (
+            ("fluffy_tail", "Tail", "paw"),
+            ("soft_ear", "Ear", "bone"),
+            ("hair", "Hair", "smooth_curve"),
+            ("cape", "Cape", "fog_cloud"),
+            ("off", "Off", "close"),
         ):
             pb = QPushButton(short)
-            pb.setFixedHeight(20)
+            pb.setIconSize(QSize(12, 12))
+            pb.setFixedHeight(22)
             pb.setToolTip(f"1-Click {PHYSICS_PRESETS[pid]['label']} Physics Preset")
             pb.clicked.connect(lambda _c=False, p=pid: self._apply_physics_preset(p))
+            self._icon_btns.append((pb, ic_name))
             preset_row.addWidget(pb)
         preset_row.addWidget(self._preset_chain_chk)
         root.addLayout(preset_row)
@@ -322,7 +337,9 @@ class BoneConstraintsDialog(QDialog):
         btn_row = QHBoxLayout()
         btn_row.addStretch()
         close_btn = QPushButton("Close")
-        close_btn.setFixedSize(70, 24)
+        close_btn.setIconSize(QSize(12, 12))
+        close_btn.setFixedSize(84, 24)
+        self._icon_btns.append((close_btn, "check"))
         close_btn.clicked.connect(self.accept)
         btn_row.addWidget(close_btn)
         root.addLayout(btn_row)
@@ -333,19 +350,36 @@ class BoneConstraintsDialog(QDialog):
         light = is_light_mode()
         self.setStyleSheet(_build_bone_constraints_qss(light))
         hdr_col = "#0F172A" if light else "#EAEAEA"
+        ic_acc = "#0369A1" if light else "#5CC8D7"
+        btn_ic = "#334155" if light else "#CBD5E1"
         sub_col = "#475569" if light else "#9CA3AF"
         div_col = "#CBD5E1" if light else "#3D3D3D"
         for lbl in self._hdr_lbls:
             lbl.setStyleSheet(f"color: {hdr_col}; font-weight: 600; font-size: 11px;")
+        for ic_lbl, ic_name in self._hdr_icons:
+            ic_lbl.setPixmap(make_studio_icon(ic_name, color=ic_acc, size=13).pixmap(13, 13))
+        for btn, ic_name in self._icon_btns:
+            btn.setIcon(make_studio_icon(ic_name, color=btn_ic, size=12))
         if self._preset_lbl is not None:
             self._preset_lbl.setStyleSheet(f"color: {sub_col}; font-size: 10px;")
         for div in self.findChildren(QFrame, "BoneConstraintDivider"):
             div.setStyleSheet(f"background-color: {div_col}; max-height: 1px; border: none;")
 
-    def _hdr(self, text: str) -> QLabel:
+    def _hdr(self, text: str, icon_name: str = "") -> QWidget:
+        wrap = QWidget()
+        row = QHBoxLayout(wrap)
+        row.setContentsMargins(0, 0, 0, 0)
+        row.setSpacing(5)
+        if icon_name:
+            ic_lbl = QLabel()
+            ic_lbl.setFixedSize(13, 13)
+            self._hdr_icons.append((ic_lbl, icon_name))
+            row.addWidget(ic_lbl)
         lbl = QLabel(text)
         self._hdr_lbls.append(lbl)
-        return lbl
+        row.addWidget(lbl)
+        row.addStretch()
+        return wrap
 
     def _spin(self, val: float, lo: float, hi: float, suffix: str, dec: int) -> QDoubleSpinBox:
         s = QDoubleSpinBox()
@@ -393,13 +427,17 @@ class BoneConstraintsDialog(QDialog):
         return targets
 
     def _set_attr(self, attr: str, value) -> None:
+        own_tx = self._state.begin_undo_transaction(f"Bone Constraint: {attr}")
         for b in self._target_bones():
             setattr(b, attr, value)
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._state.scene_dirty.emit()
 
     def _apply_limits(self, enabled: bool) -> None:
         self._min_ang.setEnabled(enabled)
         self._max_ang.setEnabled(enabled)
+        own_tx = self._state.begin_undo_transaction("Bone Angle Constraints")
         for b in self._target_bones():
             if enabled:
                 b.min_angle = self._min_ang.value()
@@ -407,6 +445,8 @@ class BoneConstraintsDialog(QDialog):
             else:
                 b.min_angle = None
                 b.max_angle = None
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._state.scene_dirty.emit()
 
     def _sync_dyn_enabled(self) -> None:
@@ -421,8 +461,11 @@ class BoneConstraintsDialog(QDialog):
             w.setEnabled(master and self._dyn_scl.isChecked())
 
     def _toggle_dynamics(self, enabled: bool) -> None:
+        own_tx = self._state.begin_undo_transaction("Toggle Bone Dynamics")
         for b in self._target_bones():
             b.dynamics_enabled = enabled
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._sync_dyn_enabled()
         self._state.scene_dirty.emit()
 

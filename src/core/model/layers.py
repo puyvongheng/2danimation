@@ -190,6 +190,12 @@ class Layer:
     auto_shading_threshold: int = 0
     comp_noise: int = 0
     pixelation: int = 0
+    art_style: str = "none"  # "none", "rough_paper", "canvas", "sketch", "crosshatch", "watercolor", "oil_paint", "halftone", "charcoal", "vintage", "posterize", "stipple", "woodcut", "pixelate"
+    art_style_strength: float = 0.72
+    art_style_scale: float = 1.0
+    art_style_animate: bool = False
+    art_style_interval: int = 2
+    art_noise_color: bool = False
     flip_h: bool = False
     flip_v: bool = False
     scale_compensation: bool = True
@@ -397,6 +403,13 @@ class TextLayer(Layer):
     box_padding: float = 14.0
     box_border_color: str = "#38BDF8"
     box_border_width: float = 1.8
+    box_style: str = "solid"  # "solid", "dashed", "comic", "double", "pill"
+    text_style_preset: str = "none"
+    text_extrude_color: str = ""
+    text_glow_color: str = ""
+    text_glow_radius: float = 0.0
+    text_rgb_split: float = 0.0
+    text_hollow: bool = False
     text_path_layer_id: str | None = None
     path_offset: float = 0.0
 

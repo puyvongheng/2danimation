@@ -3,6 +3,7 @@ from PyInstaller.utils.hooks import collect_submodules
 
 hiddenimports = []
 hiddenimports += collect_submodules('src')
+hiddenimports += ['scipy.ndimage', 'scipy.spatial']
 
 
 a = Analysis(
@@ -14,7 +15,7 @@ a = Analysis(
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
-    excludes=['torch', 'torchvision', 'torchaudio', 'sklearn', 'scipy', 'matplotlib', 'pandas', 'tensorflow', 'keras', 'dask', 'cupy', 'numba', 'transformers', 'onnxruntime', 'pytest', 'IPython', 'jupyter', 'notebook', 'tkinter', 'PyQt5', 'PyQt6', 'wx'],
+    excludes=['torch', 'torchvision', 'torchaudio', 'sklearn', 'matplotlib', 'pandas', 'tensorflow', 'keras', 'dask', 'cupy', 'numba', 'transformers', 'onnxruntime', 'pytest', 'IPython', 'jupyter', 'notebook', 'tkinter', 'PyQt5', 'PyQt6', 'wx'],
     noarchive=False,
     optimize=0,
 )

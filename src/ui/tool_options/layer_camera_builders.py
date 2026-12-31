@@ -124,19 +124,53 @@ class LayerCameraToolOptionsMixin:
                 ("↑ Up (+90°)", 90.0),
                 ("← Left (180°)", 180.0),
                 ("↓ Down (-90°)", -90.0),
+                ("Custom", None),
             ]
             for d_lbl, d_ang in dir_presets:
                 dir_cb.addItem(d_lbl, d_ang)
-            cur_off = float(getattr(sel_lyr, "orient_angle_offset", 0.0)) if sel_lyr is not None else 0.0
-            match_idx = next((i for i, (_, a) in enumerate(dir_presets) if abs(a - cur_off) < 0.5), -1)
-            if match_idx >= 0:
-                dir_cb.setCurrentIndex(match_idx)
+            def _get_orient_offset(lyr: Layer | None, frame: float) -> float:
+                if lyr is None:
+                    return 0.0
+                tr_o = lyr.tracks.get("orient_angle_offset")
+                if tr_o is not None and tr_o.keyframes:
+                    return float(evaluate_track(tr_o, frame))
+                return float(getattr(lyr, "orient_angle_offset", 0.0))
+
+            cur_off = _get_orient_offset(sel_lyr, float(self._state.current_frame))
+
+            def _sync_dir_combo(val: float) -> None:
+                m_idx = next(
+                    (i for i, (_, a) in enumerate(dir_presets) if a is not None and abs(a - val) < 0.5),
+                    len(dir_presets) - 1,
+                )
+                dir_cb.blockSignals(True)
+                dir_cb.setCurrentIndex(m_idx)
+                dir_cb.blockSignals(False)
+
+            _sync_dir_combo(cur_off)
 
             def _set_orient_offset(val: float) -> None:
                 l = self._state.get_selected_layer()
                 if l is None:
                     return
-                l.orient_angle_offset = float(val)
+                own_tx = self._state.begin_undo_transaction("Set Auto-Orient Offset")
+                fr = int(self._state.current_frame)
+                tr_o = l.tracks.get("orient_angle_offset")
+                if tr_o is None:
+                    tr_o = KeyframeTrack("orient_angle_offset", float(getattr(l, "orient_angle_offset", 0.0)))
+                    l.tracks["orient_angle_offset"] = tr_o
+                if fr == 0:
+                    l.orient_angle_offset = float(val)
+                    tr_o.default_value = float(val)
+                    if tr_o.keyframes:
+                        tr_o.set_keyframe(0, float(val), InterpolationType.SMOOTH)
+                else:
+                    if all(kf.frame != 0 for kf in tr_o.keyframes):
+                        tr_o.set_keyframe(0, float(tr_o.default_value), InterpolationType.SMOOTH)
+                    tr_o.set_keyframe(fr, float(val), InterpolationType.SMOOTH)
+                if own_tx:
+                    self._state.commit_undo_transaction()
+                _sync_dir_combo(float(val))
                 self._state.scene_dirty.emit()
                 if self._viewport is not None:
                     self._viewport.update()
@@ -145,7 +179,11 @@ class LayerCameraToolOptionsMixin:
             off_sp.setFixedWidth(68)
             off_sp.setDecimals(1)
             off_sp.setSuffix("°")
-            off_sp.setToolTip("កែមុំក្បាល Object បន្ថែម (Heading Angle Offset)")
+            off_sp.setToolTip("កែមុំក្បាល Object តាម Frame នីមួយៗ (Keyframeable Heading Angle Offset)")
+            self._orient_offset_spin = off_sp
+            self._orient_dir_combo = dir_cb
+            self._orient_dir_presets = dir_presets
+            self._orient_layer_id = sel_lyr.id if sel_lyr is not None else None
 
             def _on_dir_preset(_i: int) -> None:
                 ang = dir_cb.currentData()
@@ -158,7 +196,17 @@ class LayerCameraToolOptionsMixin:
                 l = self._state.get_selected_layer()
                 if l is None:
                     return
+                own_tx = self._state.begin_undo_transaction("Toggle Auto-Orient")
+                if checked and abs(float(getattr(l, "origin_x", 0.0))) < 1e-4 and abs(float(getattr(l, "origin_y", 0.0))) < 1e-4:
+                    tf_cur = evaluate_layer_transform(l, float(self._state.current_frame))
+                    if abs(tf_cur.rotation) < 1e-3 and abs(tf_cur.scale_x - 1.0) < 1e-3 and abs(tf_cur.scale_y - 1.0) < 1e-3 and self._viewport is not None:
+                        lc = self._viewport._layer_local_center_offset(l, float(self._state.current_frame))
+                        if abs(lc.x()) > 1e-3 or abs(lc.y()) > 1e-3:
+                            l.origin_x = float(lc.x())
+                            l.origin_y = float(lc.y())
                 l.orient_to_motion_path = bool(checked)
+                if own_tx:
+                    self._state.commit_undo_transaction()
                 dir_cb.setEnabled(bool(checked))
                 off_sp.setEnabled(bool(checked))
                 self._state.scene_dirty.emit()
@@ -294,9 +342,15 @@ class LayerCameraToolOptionsMixin:
                     seg_f0 = kfs[i]
                     break
             if gamma is None:
+                if seg_f0 not in lyr.motion_timing:
+                    return
+                own_tx = self._state.begin_undo_transaction("Motion Path Spacing")
                 lyr.motion_timing.pop(seg_f0, None)
             else:
+                own_tx = self._state.begin_undo_transaction("Motion Path Spacing")
                 lyr.motion_timing[seg_f0] = float(gamma)
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._state.scene_dirty.emit()
             if self._viewport is not None:
                 self._viewport.update()
@@ -488,7 +542,12 @@ class LayerCameraToolOptionsMixin:
             return
 
         def _reset_crop() -> None:
+            if lyr.crop_rect is None:
+                return
+            own_tx = self._state.begin_undo_transaction("Reset Image Crop")
             lyr.crop_rect = None
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._state.scene_dirty.emit()
 
         def _center_img() -> None:
@@ -500,8 +559,12 @@ class LayerCameraToolOptionsMixin:
                 cy = (v0 + v1) * 0.5 * h
             else:
                 cx, cy = w * 0.5, h * 0.5
+            own_tx = self._state.begin_undo_transaction("Center Image")
             self._state.set_layer_property_keyframe(lyr, "x", self._state.doc.width * 0.5 - cx - lyr.origin_x, emit_dirty=False)
-            self._state.set_layer_property_keyframe(lyr, "y", self._state.doc.height * 0.5 - cy - lyr.origin_y, emit_dirty=True)
+            self._state.set_layer_property_keyframe(lyr, "y", self._state.doc.height * 0.5 - cy - lyr.origin_y, emit_dirty=False)
+            if own_tx:
+                self._state.commit_undo_transaction()
+            self._state.scene_dirty.emit()
 
         self._layout.addWidget(self._btn("Reset Crop", _reset_crop))
         self._layout.addWidget(self._btn("Center Image", _center_img))
@@ -557,7 +620,16 @@ class LayerCameraToolOptionsMixin:
         sp_o.setSuffix("%")
         self._layout.addWidget(sp_o)
 
-        self._layout.addWidget(self._btn("Clear Mask", lambda: (lyr.mask_strokes.clear(), self._state.scene_dirty.emit())))
+        def _clear_mask() -> None:
+            if not lyr.mask_strokes:
+                return
+            own_tx = self._state.begin_undo_transaction("Clear Layer Mask")
+            lyr.mask_strokes.clear()
+            if own_tx:
+                self._state.commit_undo_transaction()
+            self._state.scene_dirty.emit()
+
+        self._layout.addWidget(self._btn("Clear Mask", _clear_mask))
 
     def _build_follow_path_options(self) -> None:
         """Moho Follow Path bar: target VectorLayer path, Path %, Rotate to Path, Clear."""
@@ -583,9 +655,14 @@ class LayerCameraToolOptionsMixin:
                 if dl.id == lyr.follow_path_layer_id:
                     sel_idx = cb.count() - 1
         cb.setCurrentIndex(sel_idx)
-        cb.currentIndexChanged.connect(
-            lambda _i, c=cb, l=lyr: (setattr(l, "follow_path_layer_id", c.currentData()), self._state.scene_dirty.emit())
-        )
+        def _on_follow_target(_i: int, c=cb, l=lyr) -> None:
+            own_tx = self._state.begin_undo_transaction("Set Follow Path")
+            setattr(l, "follow_path_layer_id", c.currentData())
+            if own_tx:
+                self._state.commit_undo_transaction()
+            self._state.scene_dirty.emit()
+
+        cb.currentIndexChanged.connect(_on_follow_target)
         self._layout.addWidget(cb)
 
         self._layout.addWidget(self._lbl("Position %:"))
@@ -593,23 +670,42 @@ class LayerCameraToolOptionsMixin:
         cur_pct = (float(evaluate_track(prog_tr, float(self._state.current_frame))) if prog_tr else 0.0) * 100.0
 
         def _on_pct(val: float) -> None:
+            own_tx = self._state.begin_undo_transaction("Set Follow Path Progress")
             if "path_progress" not in lyr.tracks:
                 lyr.tracks["path_progress"] = KeyframeTrack("path_progress", 0.0)
-            lyr.tracks["path_progress"].set_keyframe(self._state.current_frame, max(0.0, min(1.0, val / 100.0)), InterpolationType.SMOOTH)
+            tr = lyr.tracks["path_progress"]
+            if self._state.current_frame > 0 and all(kf.frame != 0 for kf in tr.keyframes):
+                tr.set_keyframe(0, tr.default_value, InterpolationType.SMOOTH)
+            tr.set_keyframe(self._state.current_frame, max(0.0, min(1.0, val / 100.0)), InterpolationType.SMOOTH)
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._state.scene_dirty.emit()
 
         sp = self._num_spin(cur_pct, 0.0, 100.0, 1.0, _on_pct)
         sp.setSuffix("%")
         self._layout.addWidget(sp)
 
+        def _on_follow_rot(ch: bool, l=lyr) -> None:
+            own_tx = self._state.begin_undo_transaction("Toggle Follow Path Rotate")
+            setattr(l, "follow_path_rotate", ch)
+            if own_tx:
+                self._state.commit_undo_transaction()
+            self._state.scene_dirty.emit()
+
         rot_chk = QCheckBox("Rotate to Follow Path")
         rot_chk.setChecked(bool(lyr.follow_path_rotate))
-        rot_chk.toggled.connect(lambda ch, l=lyr: (setattr(l, "follow_path_rotate", ch), self._state.scene_dirty.emit()))
+        rot_chk.toggled.connect(_on_follow_rot)
         self._layout.addWidget(rot_chk)
 
-        self._layout.addWidget(
-            self._btn("Clear", lambda _=False, l=lyr: (setattr(l, "follow_path_layer_id", None), self._state.selection_changed.emit(), self._state.scene_dirty.emit()))
-        )
+        def _clear_follow(_=False, l=lyr) -> None:
+            own_tx = self._state.begin_undo_transaction("Clear Follow Path")
+            setattr(l, "follow_path_layer_id", None)
+            if own_tx:
+                self._state.commit_undo_transaction()
+            self._state.selection_changed.emit()
+            self._state.scene_dirty.emit()
+
+        self._layout.addWidget(self._btn("Clear", _clear_follow))
 
     def _build_shear_layer_options(self) -> None:
         """Moho Shear Layer bar: Shear X / Y / Z + Reset."""
@@ -627,10 +723,14 @@ class LayerCameraToolOptionsMixin:
             sz = self._num_spin(0.0, -10.0, 10.0, 0.05, lambda _v: None)
             sz.setEnabled(False)
             self._layout.addWidget(sz)
-            self._layout.addWidget(self._btn("Reset", lambda _=False, l=lyr: (
-                self._state.set_layer_property_keyframe(l, "shear_x", 0.0),
-                self._state.set_layer_property_keyframe(l, "shear_y", 0.0),
-            )))
+            def _reset_shear(_=False, l=lyr) -> None:
+                own_tx = self._state.begin_undo_transaction("Reset Shear")
+                self._state.set_layer_property_keyframe(l, "shear_x", 0.0)
+                self._state.set_layer_property_keyframe(l, "shear_y", 0.0)
+                if own_tx:
+                    self._state.commit_undo_transaction()
+
+            self._layout.addWidget(self._btn("Reset", _reset_shear))
         else:
             for txt in ("X:", "Y:", "Z:"):
                 self._layout.addWidget(self._lbl(txt))
@@ -651,10 +751,14 @@ class LayerCameraToolOptionsMixin:
             ry = self._num_spin(tf.rotate_y, -3600.0, 3600.0, 1.0, lambda v, l=lyr: self._state.set_layer_property_keyframe(l, "rotate_y", v))
             ry.setSuffix("°")
             self._layout.addWidget(ry)
-            self._layout.addWidget(self._btn("Reset", lambda _=False, l=lyr: (
-                self._state.set_layer_property_keyframe(l, "rotate_x", 0.0),
-                self._state.set_layer_property_keyframe(l, "rotate_y", 0.0),
-            )))
+            def _reset_rot_xy(_=False, l=lyr) -> None:
+                own_tx = self._state.begin_undo_transaction("Reset Layer XY Rotation")
+                self._state.set_layer_property_keyframe(l, "rotate_x", 0.0)
+                self._state.set_layer_property_keyframe(l, "rotate_y", 0.0)
+                if own_tx:
+                    self._state.commit_undo_transaction()
+
+            self._layout.addWidget(self._btn("Reset", _reset_rot_xy))
         else:
             for txt in ("X rotation:", "Y rotation:"):
                 self._layout.addWidget(self._lbl(txt))
@@ -668,16 +772,29 @@ class LayerCameraToolOptionsMixin:
         lyr = self._state.get_selected_layer()
         self._layout.addWidget(self._lbl("Origin  X:"))
         if lyr is not None:
+            def _set_origin_axis(axis: str, v: float, l=lyr) -> None:
+                own_tx = self._state.begin_undo_transaction("Set Layer Origin")
+                setattr(l, axis, v)
+                if own_tx:
+                    self._state.commit_undo_transaction()
+                self._state.scene_dirty.emit()
+
+            def _reset_origin(_=False, l=lyr) -> None:
+                own_tx = self._state.begin_undo_transaction("Reset Layer Origin")
+                setattr(l, "origin_x", 0.0)
+                setattr(l, "origin_y", 0.0)
+                if own_tx:
+                    self._state.commit_undo_transaction()
+                self._state.scene_dirty.emit()
+
             self._layout.addWidget(
-                self._num_spin(lyr.origin_x, -9999.0, 9999.0, 1.0, lambda v, l=lyr: (setattr(l, "origin_x", v), self._state.scene_dirty.emit()))
+                self._num_spin(lyr.origin_x, -9999.0, 9999.0, 1.0, lambda v: _set_origin_axis("origin_x", v))
             )
             self._layout.addWidget(self._lbl("Y:"))
             self._layout.addWidget(
-                self._num_spin(lyr.origin_y, -9999.0, 9999.0, 1.0, lambda v, l=lyr: (setattr(l, "origin_y", v), self._state.scene_dirty.emit()))
+                self._num_spin(lyr.origin_y, -9999.0, 9999.0, 1.0, lambda v: _set_origin_axis("origin_y", v))
             )
-            self._layout.addWidget(
-                self._btn("Reset", lambda _=False, l=lyr: (setattr(l, "origin_x", 0.0), setattr(l, "origin_y", 0.0), self._state.scene_dirty.emit()))
-            )
+            self._layout.addWidget(self._btn("Reset", _reset_origin))
         else:
             for lbl_txt in (None, "Y:"):
                 if lbl_txt:
@@ -702,7 +819,10 @@ class LayerCameraToolOptionsMixin:
             return float(evaluate_track(tr, frame)) if tr is not None else default
 
         def _set_cam(prop: str, val: float) -> None:
+            own_tx = self._state.begin_undo_transaction("Edit Camera")
             self._state.set_camera_property_keyframe(prop, val)
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._viewport.update()
 
         def _cam_spin(val: float, lo: float, hi: float, step: float, slot, *, decimals: int = 4, suffix: str = "", width: int = 72) -> QDoubleSpinBox:

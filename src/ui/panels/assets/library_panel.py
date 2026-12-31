@@ -1,21 +1,32 @@
 from __future__ import annotations
 
+import time
 from pathlib import Path
 from typing import Callable
 
-from PySide6.QtCore import QMimeData, QPoint, QSize, Qt
+from PySide6.QtCore import QMimeData, QPoint, QSize, Qt, QTimer
 from PySide6.QtGui import QColor, QDrag, QIcon, QImage, QPainter, QPixmap
 from PySide6.QtWidgets import (
     QComboBox,
+    QFrame,
+    QGridLayout,
     QHBoxLayout,
+    QLabel,
+    QLineEdit,
     QListWidget,
     QListWidgetItem,
     QMenu,
     QMessageBox,
     QPushButton,
+    QScrollArea,
     QVBoxLayout,
     QWidget,
 )
+
+from src.core.presets.asset_motion_specs import AssetMotionSpec, classify_asset_motion
+from src.ui.panels.assets.asset_preview_modal import AssetPreviewModal
+from src.ui.panels.assets.live_asset_card import LiveAssetCard
+from src.ui.theme import is_light_mode
 
 from src.core.math.vec2 import Vec2
 from src.core.presets.cambodian_farmer_rig import create_cambodian_farmer_rig
@@ -389,20 +400,135 @@ class _DraggableLibraryList(QListWidget):
 
 
 class LibraryPanel(QWidget):
-    """Visual Asset Library to browse, right-click, and drag-and-drop Characters, BGs, and Props."""
+    """Library — Live Animated Assets with LIVE/ANIMATED badges, global playback & Motion Inspector."""
 
     def __init__(self, state: StudioState, parent: QWidget | None = None) -> None:
         super().__init__(parent)
         self._state = state
         self._factories: dict[str, Callable[[], Layer]] = {}
+        self._entry_meta: dict[str, tuple[str, AssetMotionSpec | None, QPixmap | None]] = {}
+        self._cards: list[LiveAssetCard] = []
+        self._selected_keys: set[str] = set()
+        self._active_tab: str = "all_assets"
+        self._playing_all: bool = True
+        self._global_speed: float = 1.0
+        self._phase: float = 0.0
+        self._last_tick: float = time.monotonic()
+
+        self._anim_timer = QTimer(self)
+        self._anim_timer.setInterval(45)
+        self._anim_timer.timeout.connect(self._on_anim_tick)
+
+        from src.ui.modern_icons import make_studio_icon
 
         layout = QVBoxLayout(self)
-        layout.setContentsMargins(6, 6, 6, 6)
+        layout.setContentsMargins(8, 8, 8, 6)
+        layout.setSpacing(6)
 
+        # Header Row: Icon + Title + Live Asset Count Badge
+        hdr = QHBoxLayout()
+        hdr.setSpacing(6)
+        hdr_ic = QLabel()
+        hdr_ic.setPixmap(make_studio_icon("play", size=16).pixmap(16, 16))
+        hdr.addWidget(hdr_ic)
+        self._hdr_title = QLabel("Library — Live Animated Assets")
+        self._hdr_title.setObjectName("LibHeaderTitle")
+        hdr.addWidget(self._hdr_title)
+        self._count_pill = QLabel("● 0 / 0 Assets")
+        self._count_pill.setObjectName("LibCountPill")
+        hdr.addWidget(self._count_pill)
+        hdr.addStretch()
+        layout.addLayout(hdr)
+
+        # Dropdown + Search Row
+        top_row = QHBoxLayout()
+        top_row.setSpacing(6)
         self._cat_combo = QComboBox()
-        self._cat_combo.currentIndexChanged.connect(lambda _i: self._repopulate_list_only())
-        layout.addWidget(self._cat_combo)
+        self._cat_combo.currentIndexChanged.connect(lambda _i: self._on_combo_changed())
+        top_row.addWidget(self._cat_combo, stretch=1)
 
+        self._search_edit = QLineEdit()
+        self._search_edit.setPlaceholderText("Search Khmer, English, or tag... / ស្វែងរក")
+        self._search_edit.setClearButtonEnabled(True)
+        self._search_edit.textChanged.connect(lambda _t: self._repopulate_list_only())
+        top_row.addWidget(self._search_edit, stretch=1)
+        layout.addLayout(top_row)
+
+        # Category Tabs Row
+        tab_row = QHBoxLayout()
+        tab_row.setSpacing(4)
+        self._tab_btns: dict[str, QPushButton] = {}
+        for tid, tlabel in (
+            ("all_assets", "All Assets"),
+            ("trees", "Trees (ដើមឈើ)"),
+            ("3d_scenes", "3D Scenes (ឈុត 3D)"),
+            ("animated", "Animated (មាន Animation)"),
+        ):
+            tb = QPushButton(tlabel)
+            tb.setObjectName("LibTabBtn")
+            tb.setCheckable(True)
+            tb.setChecked(tid == "all_assets")
+            tb.clicked.connect(lambda _c=False, k=tid: self._set_category_tab(k))
+            self._tab_btns[tid] = tb
+            tab_row.addWidget(tb)
+        tab_row.addStretch()
+        layout.addLayout(tab_row)
+
+        # Global Live Playback Controls Bar
+        ctrl_row = QHBoxLayout()
+        ctrl_row.setSpacing(6)
+        self._play_all_btn = QPushButton("Pause All")
+        self._play_all_btn.setObjectName("LibPlayAllBtn")
+        self._play_all_btn.setIcon(make_studio_icon("pause", size=13))
+        self._play_all_btn.setIconSize(QSize(13, 13))
+        self._play_all_btn.setCheckable(True)
+        self._play_all_btn.setChecked(True)
+        self._play_all_btn.clicked.connect(self._toggle_play_all)
+        ctrl_row.addWidget(self._play_all_btn)
+
+        self._speed_combo = QComboBox()
+        self._speed_combo.addItems(["0.5x", "1x", "2x"])
+        self._speed_combo.setCurrentText("1x")
+        self._speed_combo.currentTextChanged.connect(self._on_speed_changed)
+        ctrl_row.addWidget(self._speed_combo)
+
+        self._compact_btn = QPushButton("Compact")
+        self._compact_btn.setIcon(make_studio_icon("grid", size=13))
+        self._compact_btn.setIconSize(QSize(13, 13))
+        self._compact_btn.setCheckable(True)
+        self._compact_btn.setChecked(False)
+        self._compact_btn.toggled.connect(lambda _c: self._repopulate_list_only())
+        ctrl_row.addWidget(self._compact_btn)
+
+        self._tags_btn = QPushButton("Tags")
+        self._tags_btn.setIcon(make_studio_icon("color_tag", size=13))
+        self._tags_btn.setIconSize(QSize(13, 13))
+        self._tags_btn.setCheckable(True)
+        self._tags_btn.setChecked(False)
+        self._tags_btn.toggled.connect(lambda _c: self._repopulate_list_only())
+        ctrl_row.addWidget(self._tags_btn)
+
+        self._selected_lbl = QLabel("Selected: 0")
+        self._selected_lbl.setObjectName("LibSelectedLbl")
+        ctrl_row.addWidget(self._selected_lbl)
+        ctrl_row.addStretch()
+        layout.addLayout(ctrl_row)
+
+        # Scrollable Live Card Grid
+        self._grid_scroll = QScrollArea()
+        self._grid_scroll.setWidgetResizable(True)
+        self._grid_scroll.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
+        self._grid_scroll.setFrameShape(QFrame.Shape.NoFrame)
+        self._grid_host = QWidget()
+        self._grid_layout = QGridLayout(self._grid_host)
+        self._grid_layout.setContentsMargins(0, 2, 0, 2)
+        self._grid_layout.setSpacing(8)
+        self._grid_layout.setColumnStretch(0, 1)
+        self._grid_layout.setColumnStretch(1, 1)
+        self._grid_scroll.setWidget(self._grid_host)
+        layout.addWidget(self._grid_scroll, stretch=1)
+
+        # Keep hidden backing QListWidget synced for tests, classic drag-drop & selection helpers
         self._list = _DraggableLibraryList()
         self._list.setViewMode(QListWidget.ViewMode.IconMode)
         self._list.setIconSize(QSize(84, 84))
@@ -412,9 +538,9 @@ class LibraryPanel(QWidget):
         self._list.setContextMenuPolicy(Qt.ContextMenuPolicy.CustomContextMenu)
         self._list.customContextMenuRequested.connect(self._open_context_menu)
         self._list.itemDoubleClicked.connect(lambda _it: self._add_selected())
+        self._list.setVisible(False)
         layout.addWidget(self._list)
 
-        from src.ui.modern_icons import make_studio_icon
         add_btn = QPushButton("Add Selected to Scene")
         self._add_btn = add_btn
         add_btn.setIcon(make_studio_icon("plus", size=14))
@@ -440,7 +566,87 @@ class LibraryPanel(QWidget):
         lib_row.addWidget(refresh_btn)
         layout.addLayout(lib_row)
 
+        self.apply_theme_styles()
         self.refresh_library()
+        if self._playing_all:
+            self._anim_timer.start()
+
+    def apply_theme_styles(self) -> None:
+        light = is_light_mode()
+        bg = "#F8FAFC" if light else "#0F131A"
+        inp = "#FFFFFF" if light else "#181D26"
+        border = "#CBD5E1" if light else "#2A3240"
+        fg = "#0F172A" if light else "#F1F5F9"
+        sub = "#475569" if light else "#94A3B8"
+        self.setStyleSheet(
+            f"LibraryPanel {{ background-color: {bg}; color: {fg}; }}"
+            f"#LibHeaderTitle {{ color: {fg}; font-family: 'Inter', 'Kantumruy Pro', sans-serif; font-size: 13px; font-weight: 700; }}"
+            "#LibCountPill { color: #34D399; background-color: rgba(6, 78, 59, 175); border: 1px solid rgba(52, 211, 153, 120); border-radius: 9px; padding: 1px 8px; font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 10px; font-weight: 600; }"
+            f"#LibSelectedLbl {{ color: {'#2563EB' if light else '#60A5FA'}; font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 11px; font-weight: 600; }}"
+            f"QComboBox, QLineEdit {{ background-color: {inp}; color: {fg}; border: 1px solid {border}; border-radius: 5px; padding: 4px 8px; font-size: 11px; }}"
+            f"QComboBox QAbstractItemView {{ background-color: {inp}; color: {fg}; selection-background-color: #2563EB; selection-color: #FFFFFF; }}"
+            f"QPushButton {{ background-color: {inp}; color: {sub}; border: 1px solid {border}; border-radius: 5px; padding: 4px 9px; font-family: 'Inter', 'Kantumruy Pro', sans-serif; font-size: 11px; }}"
+            f"QPushButton:hover {{ color: {fg}; border-color: #3B82F6; }}"
+            "QPushButton:checked { background-color: #2563EB; color: #FFFFFF; border-color: #3B82F6; font-weight: 600; }"
+            f"QScrollArea {{ background: transparent; border: none; }}"
+            f"QWidget#LibGridHost {{ background: transparent; }}"
+        )
+        self._grid_host.setObjectName("LibGridHost")
+        for c in self._cards:
+            c.apply_theme_styles()
+
+    def _set_category_tab(self, tab_id: str) -> None:
+        self._active_tab = tab_id
+        for k, b in self._tab_btns.items():
+            b.setChecked(k == tab_id)
+        self._repopulate_list_only()
+
+    def _on_combo_changed(self) -> None:
+        # Choosing a specific combo folder switches tab back to All Assets view
+        self._active_tab = "all_assets"
+        for k, b in self._tab_btns.items():
+            b.setChecked(k == "all_assets")
+        self._repopulate_list_only()
+
+    def _toggle_play_all(self) -> None:
+        from src.ui.modern_icons import make_studio_icon
+        self._playing_all = self._play_all_btn.isChecked()
+        self._play_all_btn.setText("Pause All" if self._playing_all else "Play All")
+        self._play_all_btn.setIcon(make_studio_icon("pause" if self._playing_all else "play", size=13))
+        if self._playing_all:
+            self._last_tick = time.monotonic()
+            if not self._anim_timer.isActive() and self.isVisible():
+                self._anim_timer.start()
+        elif self._anim_timer.isActive():
+            self._anim_timer.stop()
+
+    def _on_speed_changed(self, text: str) -> None:
+        try:
+            self._global_speed = max(0.25, min(3.0, float(text.rstrip("x"))))
+        except ValueError:
+            self._global_speed = 1.0
+
+    def _on_anim_tick(self) -> None:
+        if not self._playing_all:
+            return
+        now = time.monotonic()
+        dt = min(0.1, max(0.0, now - self._last_tick))
+        self._last_tick = now
+        self._phase += dt * self._global_speed
+        for card in self._cards:
+            if card.spec is not None:
+                card.set_phase(self._phase)
+
+    def showEvent(self, event) -> None:  # noqa: N802
+        if self._playing_all and not self._anim_timer.isActive():
+            self._last_tick = time.monotonic()
+            self._anim_timer.start()
+        super().showEvent(event)
+
+    def hideEvent(self, event) -> None:  # noqa: N802
+        if self._anim_timer.isActive():
+            self._anim_timer.stop()
+        super().hideEvent(event)
 
     def refresh_icons(self) -> None:
         from src.ui.modern_icons import make_studio_icon
@@ -448,12 +654,13 @@ class LibraryPanel(QWidget):
             b = getattr(self, attr, None)
             if b is not None:
                 b.setIcon(make_studio_icon(nm, size=14))
+        self._play_all_btn.setIcon(make_studio_icon("pause" if self._playing_all else "play", size=13))
 
     def _sync_category_combo(self) -> None:
         prev_data = self._cat_combo.currentData() if self._cat_combo.count() else "all"
         self._cat_combo.blockSignals(True)
         self._cat_combo.clear()
-        self._cat_combo.addItem("All Assets (ទាំងអស់)", "all")
+        self._cat_combo.addItem("All Assets (ធាតុទាំងអស់)", "all")
         self._cat_combo.addItem("Built-in: Cinematic Trees, 3D Roads & Water", "builtin_cine")
         self._cat_combo.addItem("Built-in: 3D Models (ផ្ទះ តួអង្គ ដើមឈើ 3D)", "builtin_3d")
         self._cat_combo.addItem("Built-in: Characters (តួអង្គមនុស្ស)", "builtin_char")
@@ -463,7 +670,7 @@ class LibraryPanel(QWidget):
         self._cat_combo.addItem("Built-in: Scenery & Nature (ធម្មជាតិ ភ្នំ វាលស្រែ បឹង ផ្លូវ)", "builtin_nat")
         self._cat_combo.addItem("Built-in: Backgrounds (ផ្ទៃខាងក្រោយ)", "builtin_bg")
         self._cat_combo.addItem("Built-in: Props (សម្ភារៈ)", "builtin_prop")
-        moho_lib = Path(__file__).resolve().parents[3] / "assets" / "Resources" / "Support" / "Common" / "Library"
+        moho_lib = Path(__file__).resolve().parents[4] / "assets" / "Resources" / "Support" / "Common" / "Library"
         if moho_lib.is_dir():
             self._cat_combo.addItem("Moho Resources: Library (រូបភាព/Props)", "moho_res_lib")
 
@@ -483,7 +690,74 @@ class LibraryPanel(QWidget):
     def _repopulate_list_only(self) -> None:
         self._list.clear()
         self._factories.clear()
+        self._entry_meta.clear()
+        while self._grid_layout.count():
+            item = self._grid_layout.takeAt(0)
+            w = item.widget()
+            if w is not None:
+                w.deleteLater()
+        self._cards.clear()
         self._populate()
+        self._build_live_cards()
+
+    def _build_live_cards(self) -> None:
+        total = self._list.count()
+        compact = self._compact_btn.isChecked()
+        show_tags = self._tags_btn.isChecked()
+        cols = 3 if compact else 2
+        for ci in range(3):
+            self._grid_layout.setColumnStretch(ci, 1 if ci < cols else 0)
+        shown = 0
+        for i in range(total):
+            it = self._list.item(i)
+            key = str(it.data(Qt.ItemDataRole.UserRole) or "")
+            label, spec, fb_pm = self._entry_meta.get(key, (it.text(), classify_asset_motion(key, it.text()), it.icon().pixmap(84, 84)))
+            card = LiveAssetCard(
+                key,
+                label,
+                spec,
+                fallback_pixmap=fb_pm,
+                compact=compact,
+                show_tags=show_tags,
+                parent=self._grid_host,
+            )
+            card.set_selected(key in self._selected_keys)
+            card.set_phase(self._phase)
+            card.clicked.connect(self._on_card_clicked)
+            card.double_clicked.connect(self._on_card_double_clicked)
+            card.preview_requested.connect(self._open_preview_modal)
+            self._grid_layout.addWidget(card, shown // cols, shown % cols)
+            self._cards.append(card)
+            shown += 1
+
+        # Push rows to top nicely
+        self._grid_layout.setRowStretch((shown // cols) + 1, 1)
+        all_total = max(shown, int(getattr(self, "_unfiltered_total", total)))
+        self._count_pill.setText(f"● {shown} / {all_total} Assets")
+        self._selected_lbl.setText(f"Selected: {len(self._selected_keys)}")
+
+    def _on_card_clicked(self, key: str) -> None:
+        self._selected_keys = {key}
+        for c in self._cards:
+            c.set_selected(c.key == key)
+        for i in range(self._list.count()):
+            if str(self._list.item(i).data(Qt.ItemDataRole.UserRole) or "") == key:
+                self._list.setCurrentRow(i)
+                break
+        self._selected_lbl.setText(f"Selected: {len(self._selected_keys)}")
+
+    def _on_card_double_clicked(self, key: str) -> None:
+        self._on_card_clicked(key)
+        self._add_selected(edit_after=False)
+
+    def _open_preview_modal(self, key: str) -> None:
+        meta = self._entry_meta.get(key)
+        if meta is None:
+            return
+        label, spec, fb_pm = meta
+        dlg = AssetPreviewModal(key, label, spec, fallback_pixmap=fb_pm, parent=self)
+        dlg.add_requested.connect(self._on_card_double_clicked)
+        dlg.exec()
 
     def _save_selected_to_library(self) -> None:
         layer = self._state.get_selected_layer()
@@ -520,7 +794,7 @@ class LibraryPanel(QWidget):
         cy = self._state.doc.height * 0.65
         cat_data = str(self._cat_combo.currentData() or "all") if hasattr(self, "_cat_combo") else "all"
 
-        char_dir = Path(__file__).resolve().parent.parent.parent.parent / "assets" / "characters" / "Khmer_Moho_Modular_HD"
+        char_dir = Path(__file__).resolve().parents[4] / "assets" / "characters" / "Khmer_Moho_Modular_HD"
         def _make_3d_asset(kind: str, label_name: str) -> Mesh3DLayer:
             _nm, verts, faces, fcols, base_col = create_primitive_mesh3d_data(kind, scale_px=60.0)
             lyr = Mesh3DLayer(
@@ -631,10 +905,35 @@ class LibraryPanel(QWidget):
 
         # Register cinematic trees, 3D perspective roads, volumetric FX & reflective water
         from src.core.presets.cinematic_library import build_cinematic_entries, get_thumb_path
+        search_q = self._search_edit.text().strip().lower() if hasattr(self, "_search_edit") else ""
+        active_tab = getattr(self, "_active_tab", "all_assets")
+
+        def _passes_tab_and_search(key: str, label: str, spec: AssetMotionSpec | None) -> bool:
+            if active_tab == "trees" and not (spec is not None and spec.category == "trees"):
+                return False
+            if active_tab == "3d_scenes" and not (spec is not None and spec.category == "3d_scenes"):
+                return False
+            if active_tab == "animated" and spec is None:
+                return False
+            if search_q:
+                tag_blob = " ".join(spec.tags).lower() if spec is not None else ""
+                if (
+                    search_q not in label.lower()
+                    and search_q not in key.lower()
+                    and search_q not in tag_blob
+                ):
+                    return False
+            return True
+
         cine_entries = build_cinematic_entries(cx, cy)
+        self._unfiltered_total = 0
         for ckey, clabel, cthumb, cfactory in cine_entries:
             self._factories[ckey] = cfactory
             if not _matches_builtin(ckey):
+                continue
+            self._unfiltered_total += 1
+            spec = classify_asset_motion(ckey, clabel)
+            if not _passes_tab_and_search(ckey, clabel, spec):
                 continue
             tp = get_thumb_path(cthumb)
             if tp.exists():
@@ -645,6 +944,7 @@ class LibraryPanel(QWidget):
                 if ico is None:
                     ico = _render_preview_icon(cfactory())
                     _LIBRARY_ICON_CACHE[ck] = ico
+            self._entry_meta[ckey] = (clabel, spec, ico.pixmap(84, 84))
             item = QListWidgetItem(ico, clabel)
             item.setData(Qt.ItemDataRole.UserRole, ckey)
             self._list.addItem(item)
@@ -653,11 +953,16 @@ class LibraryPanel(QWidget):
             self._factories[key] = factory
             if not _matches_builtin(key):
                 continue
+            self._unfiltered_total += 1
+            spec = classify_asset_motion(key, label)
+            if not _passes_tab_and_search(key, label, spec):
+                continue
             ck = (key, 0)
             ico = _LIBRARY_ICON_CACHE.get(ck)
             if ico is None:
                 ico = _render_preview_icon(factory())
                 _LIBRARY_ICON_CACHE[ck] = ico
+            self._entry_meta[key] = (label, spec, ico.pixmap(84, 84))
             item = QListWidgetItem(ico, label)
             item.setData(Qt.ItemDataRole.UserRole, key)
             self._list.addItem(item)
@@ -692,8 +997,14 @@ class LibraryPanel(QWidget):
                     if ico is None:
                         ico = _render_preview_icon(_load_asset())
                         _LIBRARY_ICON_CACHE[ck] = ico
+                    self._unfiltered_total += 1
                     group_tag = f"[{rel_folder}] " if rel_folder != "." else ""
-                    item = QListWidgetItem(ico, f"{group_tag}{asset_path.stem}")
+                    lbl = f"{group_tag}{asset_path.stem}"
+                    spec = classify_asset_motion(key, lbl)
+                    if not _passes_tab_and_search(key, lbl, spec):
+                        continue
+                    self._entry_meta[key] = (lbl, spec, ico.pixmap(84, 84))
+                    item = QListWidgetItem(ico, lbl)
                     item.setToolTip(str(asset_path))
                     item.setData(Qt.ItemDataRole.UserRole, key)
                     self._list.addItem(item)
@@ -702,7 +1013,7 @@ class LibraryPanel(QWidget):
 
         if cat_data == "moho_res_lib":
             from src.core.model.layers import ImageLayer
-            moho_lib = Path(__file__).resolve().parents[3] / "assets" / "Resources" / "Support" / "Common" / "Library"
+            moho_lib = Path(__file__).resolve().parents[4] / "assets" / "Resources" / "Support" / "Common" / "Library"
             if moho_lib.is_dir():
                 for png in sorted(moho_lib.rglob("*.png"))[:80]:
                     key = f"moho_img:{png}"
@@ -711,7 +1022,13 @@ class LibraryPanel(QWidget):
                         return ImageLayer(name=p.stem, image_path=str(p))
 
                     self._factories[key] = _make_img
-                    item = QListWidgetItem(QIcon(str(png)), png.stem)
+                    self._unfiltered_total += 1
+                    spec = classify_asset_motion(key, png.stem)
+                    if not _passes_tab_and_search(key, png.stem, spec):
+                        continue
+                    ico_m = QIcon(str(png))
+                    self._entry_meta[key] = (png.stem, spec, ico_m.pixmap(84, 84))
+                    item = QListWidgetItem(ico_m, png.stem)
                     item.setToolTip(str(png))
                     item.setData(Qt.ItemDataRole.UserRole, key)
                     self._list.addItem(item)

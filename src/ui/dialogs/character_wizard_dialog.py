@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import random
 
-from PySide6.QtCore import QRectF, Qt
+from PySide6.QtCore import QRectF, QSize, Qt
 from PySide6.QtGui import QColor, QPainter, QPen
 from PySide6.QtWidgets import (
     QCheckBox, QComboBox, QDialog, QFormLayout, QGroupBox, QHBoxLayout, QLabel, QLineEdit, QPushButton, QSlider, QTabWidget, QVBoxLayout, QWidget
@@ -15,6 +15,7 @@ from src.core.model.layers import BoneLayer, VectorLayer
 from src.core.model.shapes import VectorPath, VectorPoint
 from src.core.model.types import ShapeStyle
 from src.state.studio_state import StudioState
+from src.ui.modern_icons import make_studio_icon
 
 
 class _WizardPreviewWidget(QWidget):
@@ -193,10 +194,16 @@ class CharacterWizardDialog(QDialog):
         btns = QHBoxLayout()
         btns.addStretch()
         ok_btn = QPushButton("OK")
+        ok_btn.setIcon(make_studio_icon("check", size=13))
+        ok_btn.setIconSize(QSize(13, 13))
         ok_btn.clicked.connect(self._create_character)
         cancel_btn = QPushButton("Cancel")
+        cancel_btn.setIcon(make_studio_icon("close", size=13))
+        cancel_btn.setIconSize(QSize(13, 13))
         cancel_btn.clicked.connect(self.reject)
         rand_btn = QPushButton("Randomize")
+        rand_btn.setIcon(make_studio_icon("fx_sparkles", size=13))
+        rand_btn.setIconSize(QSize(13, 13))
         rand_btn.clicked.connect(self._randomize)
         btns.addWidget(ok_btn)
         btns.addWidget(cancel_btn)

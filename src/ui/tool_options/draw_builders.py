@@ -392,15 +392,46 @@ class DrawToolOptionsMixin:
         self._layout.addWidget(bez_btn)
 
     def _build_text_tool_options(self) -> None:
+        from PySide6.QtCore import QSize
+        from src.core.presets.text_styles import TEXT_POP_MOTIONS
+        from src.ui.modern_icons import make_studio_icon
+
         sel = self._state.get_selected_layer()
-        add_txt_btn = self._btn("+ Add Text", lambda: (
+        add_txt_btn = self._btn("Add Text", lambda: (
             self._state.insert_text_or_speech_bubble("សួស្តី! Text", speech_bubble=False),
             self.rebuild(),
         ))
+        add_txt_btn.setIcon(make_studio_icon("plus", size=12))
+        add_txt_btn.setIconSize(QSize(12, 12))
         add_txt_btn.setToolTip("Insert a new Khmer / English Text Layer at current frame")
         self._layout.addWidget(add_txt_btn)
+
+        def _open_text_styles(tab_idx: int = 0) -> None:
+            from src.ui.dialogs.text_styles_dialog import TextStylesDialog
+            cur_sel = self._state.get_selected_layer()
+            dlg = TextStylesDialog(
+                self._state,
+                cur_sel if isinstance(cur_sel, TextLayer) else None,
+                self.window(),
+                initial_tab=tab_idx,
+            )
+            dlg.exec()
+            self.rebuild()
+
+        styles_btn = self._btn("Styles (18)", lambda: _open_text_styles(0))
+        styles_btn.setIcon(make_studio_icon("fx_sparkles", size=12))
+        styles_btn.setIconSize(QSize(12, 12))
+        styles_btn.setToolTip("Open 18 Video Text Styles Gallery (3D Gold, Neon, Comic, Glass, Chrome...)")
+        self._layout.addWidget(styles_btn)
+
+        motions_btn = self._btn("Motions (12)", lambda: _open_text_styles(1))
+        motions_btn.setIcon(make_studio_icon("bolt", size=12))
+        motions_btn.setIconSize(QSize(12, 12))
+        motions_btn.setToolTip("Open 12 Pop-In Motion Animations Gallery (Pop, Slam, Whip, Flip 3D, Focus...)")
+        self._layout.addWidget(motions_btn)
+
         if not isinstance(sel, TextLayer):
-            self._layout.addWidget(self._lbl("Click on Stage or '+ Add Text' to add Khmer / English Text"))
+            self._layout.addWidget(self._lbl("Click on Stage, 'Add Text', or 'Styles (18)' to create animated text"))
             return
 
         def _edit_txt(lyr=sel):
@@ -466,9 +497,24 @@ class DrawToolOptionsMixin:
         mot_cb = QComboBox()
         mot_cb.setFixedHeight(22)
         for m_id, m_lbl in [
-            ("none", "None"), ("typing", "Typing"), ("word_pop", "Word Pop"), ("char_wave", "Char Wave"),
-            ("type_bounce", "Type Bounce"), ("reveal_clip", "Reveal Clip"), ("bounce", "Bounce"),
-            ("pop", "Pop"), ("fade", "Fade"), ("slide_up", "Slide Up"), ("wave", "Wave"), ("glitch", "Glitch"),
+            ("none", "None"),
+            ("pop", "Pop Bounce"),
+            ("zoom_punch", "Zoom Punch / Slam"),
+            ("slide_up", "Slide Up Reveal"),
+            ("slide_left_whip", "Slide Left Whip"),
+            ("typing", "Typewriter Reveal"),
+            ("elastic_stretch", "Elastic Stretch"),
+            ("glitch", "Glitch Flash In"),
+            ("flip_3d_x", "3D Flip X"),
+            ("blur_focus", "Blur Focus In"),
+            ("wave", "Wave Tilt / Swing"),
+            ("bounce", "Drop Bounce"),
+            ("rotate_spin", "Rotate Spin In"),
+            ("word_pop", "Word Pop"),
+            ("char_wave", "Char Wave"),
+            ("type_bounce", "Type Bounce"),
+            ("reveal_clip", "Reveal Clip"),
+            ("fade", "Fade"),
         ]:
             mot_cb.addItem(m_lbl, m_id)
         cur_m = getattr(sel, "motion_mode", "typing")

@@ -68,7 +68,7 @@ class Gizmo3DOverlay:
             th = fm.height() + 4
             painter.setPen(Qt.PenStyle.NoPen)
             painter.setBrush(QBrush(QColor("#FF2D78")))
-            painter.drawRoundedRect(QRectF(-tw * 0.5, -th - 4, tw, th), 4, 4)
+            painter.drawRect(QRectF(-tw * 0.5, -th - 4, tw, th))
             painter.setPen(QColor("#FFFFFF"))
             painter.drawText(QRectF(-tw * 0.5, -th - 4, tw, th), Qt.AlignmentFlag.AlignCenter, lbl)
             painter.restore()
@@ -145,7 +145,7 @@ class Gizmo3DOverlay:
             pill = QRectF(scr_o.x() + 14.0, scr_o.y() - fm.height() - 12.0, fm.horizontalAdvance(txt) + 14.0, fm.height() + 6.0)
             painter.setBrush(QColor(15, 23, 42, 230))
             painter.setPen(QPen(QColor("#38BDF8"), 1.0))
-            painter.drawRoundedRect(pill, 4.0, 4.0)
+            painter.drawRect(pill)
             painter.setPen(QColor("#F8FAFC"))
             painter.drawText(pill, Qt.AlignmentFlag.AlignCenter, txt)
         painter.restore()

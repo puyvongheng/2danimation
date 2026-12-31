@@ -146,6 +146,45 @@ def build_studio_commands(main_win) -> list[PaletteCommand]:
             state.document_changed.emit()
             state.scene_dirty.emit()
     _add("Toggle Layer Style Effects (Show/Hide FX)", "Rig/Layer", "layer style effects fx shadow glow outline toggle draft", "fx_sparkles", lambda: _toggle_default_true_flag("show_layer_effects"))
+
+    from src.engine.rendering.artistic_fx import ART_STYLE_CATALOG
+
+    def _apply_art_style(style_id: str, def_str: float, def_sc: float) -> None:
+        lyr = state.get_selected_layer()
+        if lyr is None:
+            return
+        own_tx = state.begin_undo_transaction(f"Art Style: {style_id}")
+        lyr.art_style = style_id
+        if style_id == "none":
+            lyr.comp_noise = 0
+            lyr.pixelation = 0
+            lyr.art_style_animate = False
+        else:
+            lyr.art_style_strength = float(def_str)
+            lyr.art_style_scale = float(def_sc)
+            if style_id == "vintage":
+                lyr.comp_noise = max(int(getattr(lyr, "comp_noise", 0)), 18)
+            elif style_id == "rough_paper":
+                lyr.comp_noise = max(int(getattr(lyr, "comp_noise", 0)), 10)
+            elif style_id == "charcoal":
+                lyr.comp_noise = max(int(getattr(lyr, "comp_noise", 0)), 14)
+        if own_tx:
+            state.commit_undo_transaction()
+        state.document_changed.emit()
+        state.scene_dirty.emit()
+
+    for _sid, _en, _km, _ds, _dsc in ART_STYLE_CATALOG:
+        _lbl = f"Art Style: {_en} ({_km})" if _sid != "none" else "Art Style: Clear / None (ដកស្តាយផ្ទៃ)"
+        _kw = f"art style fx texture noise grit grain {_sid.replace('_', ' ')} {_en.lower()} {_km}"
+        _add(_lbl, "FX Style", _kw, "fx_sparkles" if _sid != "none" else "reset", lambda s=_sid, d=_ds, sc=_dsc: _apply_art_style(s, d, sc))
+
+    def _open_text_gallery(tab_idx: int) -> None:
+        from src.ui.dialogs.text_styles_dialog import TextStylesDialog
+        TextStylesDialog(state, None, main_win, initial_tab=tab_idx).exec()
+
+    _add("Video Text Styles Gallery (18 Styles)", "Text", "text style 3d gold neon comic glass chrome outline title", "fx_sparkles", lambda: _open_text_gallery(0))
+    _add("Text Pop-In Motions Gallery (16 Animations)", "Text", "text motion animation pop slam whip flip typewriter bounce spin elastic", "bolt", lambda: _open_text_gallery(1))
+    _add("100 Studio Motions Library (1–100)", "Motion", "100 motion presets entrance exit camera text cartoon particles weather glitch loop ui", "motion_diamond", lambda: _open_text_gallery(2))
     _add("Toggle Sort Children by Z Depth", "Rig/Layer", "sort layers depth z order 2.5d head turn group", "layers", lambda: _toggle_layer_flag("sort_layers_by_depth"))
     _add("Toggle Vector Antialiasing (Pixel Edges)", "Rig/Layer", "vector antialiasing pixel art crisp jagged sharp edge", "grid", lambda: _toggle_default_true_flag("antialiasing"))
     _add("Toggle Group Masking", "Rig/Layer", "masking mask group clip show hide", "layers", lambda: _toggle_default_true_flag("show_masking"))

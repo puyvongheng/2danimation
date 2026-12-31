@@ -217,6 +217,7 @@ class Vector3DMaterialsDialog(QDialog):
         lyr = self._state.get_selected_layer()
         if not isinstance(lyr, Mesh3DLayer):
             return
+        own_tx = self._state.begin_undo_transaction("Edit 3D Material / Lighting")
         mat = self.cb_material.currentText()
         lyr.material_preset = mat
         lyr.roughness = float(self.sp_roughness.value())
@@ -226,12 +227,15 @@ class Vector3DMaterialsDialog(QDialog):
         lyr.light_intensity = float(self.sp_lint.value())
         lyr.cast_shadow = bool(self.chk_shadow.isChecked())
         lyr.map_art_path = self.ed_map_art.text().strip()
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._state.scene_dirty.emit()
 
     def _apply(self) -> None:
         lyr = self._state.get_selected_layer()
         if isinstance(lyr, VectorLayer):
             mat = self.cb_material.currentText()
+            own_tx = self._state.begin_undo_transaction("Apply 3D & Materials")
             self._state.apply_vector_3d_materials(
                 mode=self._mode,
                 depth_px=float(self.sp_depth.value()),
@@ -251,5 +255,7 @@ class Vector3DMaterialsDialog(QDialog):
                 cast_shadow=bool(self.chk_shadow.isChecked()),
                 map_art_path=self.ed_map_art.text().strip(),
             )
+            if own_tx:
+                self._state.commit_undo_transaction()
         elif isinstance(lyr, Mesh3DLayer):
             self._sync_live_mesh_props()

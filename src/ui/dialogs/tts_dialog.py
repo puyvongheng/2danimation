@@ -3,6 +3,7 @@ from __future__ import annotations
 import uuid
 from pathlib import Path
 
+from PySide6.QtCore import QSize
 from PySide6.QtWidgets import (
     QCheckBox,
     QComboBox,
@@ -21,6 +22,7 @@ from src.core.model.types import AudioTrack
 from src.engine.audio import extract_wav_peaks, generate_auto_lipsync
 from src.engine.tts import TTS_VOICES, synthesize_tts_to_wav
 from src.state.studio_state import StudioState
+from src.ui.modern_icons import make_studio_icon
 
 
 class TTSDialog(QDialog):
@@ -59,8 +61,12 @@ class TTSDialog(QDialog):
 
         btns = QHBoxLayout()
         gen_btn = QPushButton("Generate & Add Voice")
+        gen_btn.setIcon(make_studio_icon("mic", size=14))
+        gen_btn.setIconSize(QSize(14, 14))
         gen_btn.clicked.connect(self._on_generate)
         close_btn = QPushButton("Cancel")
+        close_btn.setIcon(make_studio_icon("close", size=14))
+        close_btn.setIconSize(QSize(14, 14))
         close_btn.clicked.connect(self.reject)
         btns.addWidget(gen_btn)
         btns.addWidget(close_btn)
@@ -88,14 +94,19 @@ class TTSDialog(QDialog):
                 start_frame=sf,
                 waveform_peaks=peaks,
             )
+            before_audio = self._state.snapshot_audio_tracks()
             self._state.doc.audio_tracks.append(track)
+            self._state.push_audio_tracks_undo(before_audio, "Add TTS Voice")
             if sf + len(peaks) > self._state.doc.total_frames:
                 self._state.doc.total_frames = sf + len(peaks) + 24
 
             if self._lipsync_chk.isChecked():
                 layer = self._state.get_selected_layer()
                 if isinstance(layer, SwitchLayer):
+                    own_tx = self._state.begin_undo_transaction("TTS Auto Lip-Sync")
                     generate_auto_lipsync(peaks, layer, start_frame=sf)
+                    if own_tx:
+                        self._state.commit_undo_transaction()
 
             self._state.document_changed.emit()
             self._state.scene_dirty.emit()

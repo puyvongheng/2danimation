@@ -18,7 +18,12 @@ from src.core.model.layers import VideoLayer
 from src.core.model.layers import WindLayer
 from src.core.model.types import InterpolationType
 from src.core.model.types import ToolType
-from src.state.studio_state.commands import _BgColorCommand, _DocSnapshotCommand
+from src.state.studio_state.commands import (
+    _AudioTracksSnapshotCommand,
+    _BgColorCommand,
+    _DocSnapshotCommand,
+    _SubtitlesSnapshotCommand,
+)
 
 
 class DocumentLayerMixin:
@@ -55,6 +60,35 @@ class DocumentLayerMixin:
         self.undo_stack.push(_BgColorCommand(self, label, prev, new_col))
         self.document_changed.emit()
         self.scene_dirty.emit()
+        return True
+
+    def snapshot_subtitles(self) -> tuple:
+        """Capture lightweight snapshot of document subtitles and cue metadata."""
+        return (
+            list(self.doc.subtitles),
+            dict(self.doc.subtitle_speakers),
+            dict(self.doc.subtitle_switches),
+            dict(self.doc.subtitle_voices),
+        )
+
+    def push_subtitles_undo(self, before: tuple, label: str = "Edit Subtitles") -> bool:
+        """Push a lightweight Undo/Redo command if subtitle data changed."""
+        after = self.snapshot_subtitles()
+        if before == after:
+            return False
+        self.undo_stack.push(_SubtitlesSnapshotCommand(self, label, before, after))
+        return True
+
+    def snapshot_audio_tracks(self) -> list:
+        """Capture lightweight snapshot of document audio tracks."""
+        return copy.deepcopy(self.doc.audio_tracks)
+
+    def push_audio_tracks_undo(self, before: list, label: str = "Edit Audio Tracks") -> bool:
+        """Push a lightweight Undo/Redo command if audio tracks changed."""
+        after = self.snapshot_audio_tracks()
+        if before == after:
+            return False
+        self.undo_stack.push(_AudioTracksSnapshotCommand(self, label, before, after))
         return True
 
     def set_document(self, doc: Document) -> None:

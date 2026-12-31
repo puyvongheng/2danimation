@@ -3,12 +3,16 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from PySide6.QtCore import QSize
 from PySide6.QtGui import QImage
 from PySide6.QtWidgets import (
     QButtonGroup, QComboBox, QGridLayout, QHBoxLayout, QLabel, QPushButton, QScrollArea, QVBoxLayout, QWidget
 )
 
 from src.state.studio_state import StudioState
+from src.ui.modern_icons import make_studio_icon
+
+_PALETTE_CACHE: dict[str, list[str]] = {}
 
 
 _DEFAULT_SWATCHES = [
@@ -39,7 +43,11 @@ class SwatchesPanel(QWidget):
         t_lbl.setStyleSheet("font-size: 11px; font-weight: 600;")
         t_row.addWidget(t_lbl)
         self._fill_t = QPushButton("Fill")
+        self._fill_t.setIcon(make_studio_icon("color_tag", size=12))
+        self._fill_t.setIconSize(QSize(12, 12))
         self._stroke_t = QPushButton("Stroke")
+        self._stroke_t.setIcon(make_studio_icon("sliders", size=12))
+        self._stroke_t.setIconSize(QSize(12, 12))
         for b, tgt in ((self._fill_t, "fill"), (self._stroke_t, "stroke")):
             b.setCheckable(True)
             b.setFixedHeight(22)
@@ -69,7 +77,7 @@ class SwatchesPanel(QWidget):
         self._palette_cb = QComboBox()
         self._palette_cb.setFixedHeight(22)
         self._palette_cb.addItem("Default", "")
-        res_root = Path(__file__).resolve().parents[3] / "assets" / "Resources" / "Support"
+        res_root = Path(__file__).resolve().parents[4] / "assets" / "Resources" / "Support"
         for sub in ("Common/Swatches", "Pro/Swatches"):
             sdir = res_root / sub
             if sdir.is_dir():
@@ -77,6 +85,13 @@ class SwatchesPanel(QWidget):
                     self._palette_cb.addItem(png.stem, str(png))
         self._palette_cb.currentIndexChanged.connect(lambda _i: self._rebuild_swatch_grid())
         sw_row.addWidget(self._palette_cb, 1)
+        pin_btn = QPushButton()
+        pin_btn.setIcon(make_studio_icon("plus", size=12))
+        pin_btn.setIconSize(QSize(12, 12))
+        pin_btn.setFixedSize(24, 22)
+        pin_btn.setToolTip("Pin active Fill/Stroke color to Recent Colors")
+        pin_btn.clicked.connect(self._pin_active_color)
+        sw_row.addWidget(pin_btn)
         root.addLayout(sw_row)
 
         scroll = QScrollArea()
@@ -91,9 +106,25 @@ class SwatchesPanel(QWidget):
         scroll.setWidget(grid_host)
         root.addWidget(scroll, 1)
 
+    def _pin_active_color(self) -> None:
+        hx = (
+            self._state.active_stroke_color
+            if self._target == "stroke"
+            else self._state.active_fill_color
+        )
+        if hx:
+            if hx in self._recent:
+                self._recent.remove(hx)
+            self._recent.insert(0, hx)
+            self._recent = self._recent[:8]
+            self._rebuild_recent()
+
     def _sample_swatch_image(self, path_str: str) -> list[str]:
         if not path_str:
             return list(_DEFAULT_SWATCHES)
+        cached = _PALETTE_CACHE.get(path_str)
+        if cached is not None:
+            return cached
         img = QImage(path_str)
         if img.isNull():
             return list(_DEFAULT_SWATCHES)
@@ -112,8 +143,11 @@ class SwatchesPanel(QWidget):
                         seen.add(hx)
                         colors.append(hx)
                         if len(colors) >= 32:
+                            _PALETTE_CACHE[path_str] = colors
                             return colors
-        return colors or list(_DEFAULT_SWATCHES)
+        result = colors or list(_DEFAULT_SWATCHES)
+        _PALETTE_CACHE[path_str] = result
+        return result
 
     def _rebuild_swatch_grid(self) -> None:
         while self._swatch_grid.count():

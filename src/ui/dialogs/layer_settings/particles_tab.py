@@ -1,13 +1,14 @@
 """Particles tab for ParticleLayer in Layer Settings."""
 from __future__ import annotations
 
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtWidgets import QCheckBox, QFormLayout, QHBoxLayout, QPushButton, QSlider, QWidget
 
 from src.core.interpolation.evaluator import evaluate_layer_transform
 from src.core.model.layers import ImageLayer, Layer, ParticleLayer
 from src.ui.components.spinner import MathDoubleSpinBox as QDoubleSpinBox, MathSpinBox as QSpinBox
 from src.ui.dialogs.layer_settings.base_tab import BaseLayerSettingsTab
+from src.ui.modern_icons import make_studio_icon
 
 
 class ParticlesTab(BaseLayerSettingsTab):
@@ -43,6 +44,8 @@ class ParticlesTab(BaseLayerSettingsTab):
         self.pt_margin_slider.setRange(-500, 500)
         self.pt_margin_slider.setValue(max(-500, min(500, int(round(self.pt_margin.value())))))
         self.pt_margin_trim_btn = QPushButton("Auto-Trim PNG")
+        self.pt_margin_trim_btn.setIcon(make_studio_icon("scissors", size=13))
+        self.pt_margin_trim_btn.setIconSize(QSize(13, 13))
         self.pt_margin_trim_btn.setToolTip("Automatically trim transparent PNG side margins so modular tiles join edge-to-edge")
 
         def _on_slider(val: int) -> None:

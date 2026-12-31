@@ -3702,6 +3702,7 @@ def test_fill_builders_gradient_and_line_width_undo() -> None:
     vp.deleteLater()
 
 
+
 def test_draw_flip_points_and_scene3d_toolbar_undo() -> None:
     from PySide6.QtWidgets import QApplication, QPushButton
     from src.core.math.vec2 import Vec2
@@ -3750,3 +3751,1429 @@ def test_draw_flip_points_and_scene3d_toolbar_undo() -> None:
 
     bar.deleteLater()
     vp.deleteLater()
+
+
+
+def test_tool_options_bar_delete_does_not_crash_queued_height_sync() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.state.studio_state import StudioState
+    from src.ui.tool_options_bar import ToolOptionsBar
+    from src.ui.viewport import ViewportWidget
+
+    app = QApplication.instance() or QApplication([])
+    st = StudioState()
+    vp = ViewportWidget(st)
+    bar = ToolOptionsBar(st, vp)
+    bar.rebuild()
+    bar.deleteLater()
+    for _ in range(4):
+        app.processEvents()
+    vp.deleteLater()
+
+
+def test_layer_camera_builders_follow_path_crop_and_mask_undo() -> None:
+    from PySide6.QtWidgets import QApplication, QCheckBox, QDoubleSpinBox, QPushButton
+    from src.core.model.layers import ImageLayer, VectorLayer
+    from src.core.model.types import ToolType
+    from src.state.studio_state import StudioState
+    from src.ui.tool_options_bar import ToolOptionsBar
+    from src.ui.viewport import ViewportWidget
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    vp = ViewportWidget(st)
+    img = ImageLayer(name="BG", crop_rect=(0.1, 0.1, 0.9, 0.9))
+    img.mask_strokes = [{"x": 10.0, "y": 10.0, "r": 20.0, "mode": "erase"}]
+    follower = VectorLayer(name="Ball", follow_path_layer_id="path_1")
+    st.doc.layers = [img, follower]
+
+    bar = ToolOptionsBar(st, vp)
+    # Follow Path: Position % at frame 10 (Frame-0 anchor + undo), Rotate toggle, Clear
+    st.select_layer(follower.id)
+    st.set_frame(10)
+    st.set_tool(ToolType.FOLLOW_PATH)
+    bar.rebuild()
+    pct_sp = next(sp for sp in bar.findChildren(QDoubleSpinBox) if sp.suffix() == "%")
+    pct_sp.setValue(45.0)
+    tr = st.doc.layers[1].tracks["path_progress"]
+    frames = [kf.frame for kf in tr.keyframes]
+    assert 0 in frames and 10 in frames
+    st.undo_stack.undo()
+    assert st.doc.layers[1].tracks["path_progress"].keyframes == []
+
+    bar.rebuild()
+    rot_chk = next(c for c in bar.findChildren(QCheckBox) if "Rotate" in c.text())
+    rot_chk.setChecked(False)
+    assert st.doc.layers[1].follow_path_rotate is False
+    st.undo_stack.undo()
+    assert st.doc.layers[1].follow_path_rotate is True
+
+    bar.rebuild()
+    clr_btn = next(b for b in bar.findChildren(QPushButton) if b.text() == "Clear")
+    clr_btn.click()
+    assert st.doc.layers[1].follow_path_layer_id is None
+    st.undo_stack.undo()
+    assert st.doc.layers[1].follow_path_layer_id == "path_1"
+
+    # Crop Image: Reset Crop undo
+    st.select_layer(img.id)
+    st.set_tool(ToolType.CROP_IMAGE)
+    bar.rebuild()
+    rst_btn = next(b for b in bar.findChildren(QPushButton) if b.text() == "Reset Crop")
+    rst_btn.click()
+    assert st.doc.layers[0].crop_rect is None
+    st.undo_stack.undo()
+    assert st.doc.layers[0].crop_rect == (0.1, 0.1, 0.9, 0.9)
+
+    # Image Mask: Clear Mask undo
+    st.set_tool(ToolType.IMAGE_MASK)
+    bar.rebuild()
+    clr_mask_btn = next(b for b in bar.findChildren(QPushButton) if b.text() == "Clear Mask")
+    clr_mask_btn.click()
+    assert st.doc.layers[0].mask_strokes == []
+    st.undo_stack.undo()
+    assert len(st.doc.layers[0].mask_strokes) == 1
+
+    bar.deleteLater()
+    vp.deleteLater()
+
+
+
+def test_rig_builders_force_and_wind_field_undo_with_enclosing_bone() -> None:
+    from PySide6.QtWidgets import QApplication, QComboBox, QPushButton
+    from src.core.model.layers import BoneLayer, VectorLayer, WindLayer
+    from src.core.model.types import ToolType
+    from src.state.studio_state import StudioState
+    from src.ui.tool_options_bar import ToolOptionsBar
+    from src.ui.viewport import ViewportWidget
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    vp = ViewportWidget(st)
+    bl = BoneLayer(name="HeroRig")
+    child_v = VectorLayer(name="Hair")
+    bl.children = [child_v]
+    bl.force_enabled = False
+    wind = WindLayer(name="Breeze")
+    st.doc.layers = [bl, wind]
+    st.select_layer(child_v.id)
+
+    bar = ToolOptionsBar(st, vp)
+    st.set_tool(ToolType.FORCE)
+    bar.rebuild()
+    on_btn = next(b for b in bar.findChildren(QPushButton) if b.text().startswith("Force:"))
+    on_btn.setChecked(True)
+    assert st.doc.layers[0].force_enabled is True
+    st.undo_stack.undo()
+    assert st.doc.layers[0].force_enabled is False
+
+    # Turn on + set wind_strength then reset in 1 undo step
+    st.doc.layers[0].force_enabled = True
+    st.doc.layers[0].tracks["wind_strength"].default_value = 35.0
+    bar.rebuild()
+    off_btn = next(b for b in bar.findChildren(QPushButton) if b.text() == "Off (0)")
+    off_btn.click()
+    assert st.doc.layers[0].force_enabled is False
+    assert float(st.doc.layers[0].tracks["wind_strength"].default_value) == 0.0
+    st.undo_stack.undo()
+    assert st.doc.layers[0].force_enabled is True
+    assert float(st.doc.layers[0].tracks["wind_strength"].default_value) == 35.0
+
+    # Wind Field pattern undo
+    st.select_layer(wind.id)
+    st.set_tool(ToolType.WIND_FIELD)
+    bar.rebuild()
+    pat_cb = next(cb for cb in bar.findChildren(QComboBox) if cb.findData("circular") >= 0)
+    pat_cb.setCurrentIndex(pat_cb.findData("circular"))
+    assert st.doc.layers[1].wind_pattern == "circular"
+    st.undo_stack.undo()
+    assert st.doc.layers[1].wind_pattern == "flow"
+
+    bar.deleteLater()
+    vp.deleteLater()
+
+
+
+def test_viewport_and_layer_panel_teardown_timers_safe() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.core.model.layers import VectorLayer
+    from src.state.studio_state import StudioState
+    from src.ui.panels.layers.layer_panel import LayerPanel
+    from src.ui.viewport import ViewportWidget
+
+    app = QApplication.instance() or QApplication([])
+    st = StudioState()
+    v1 = VectorLayer(name="L1")
+    v2 = VectorLayer(name="L2")
+    st.doc.layers = [v1, v2]
+    st.select_layer(v2.id)
+
+    vp = ViewportWidget(st)
+    lp = LayerPanel(st)
+    lp.refresh()
+    vp._schedule_settled_refit()
+    lp._sync_selection()
+    vp.deleteLater()
+    lp.deleteLater()
+    for _ in range(4):
+        app.processEvents()
+
+
+def test_toolbar_origin_shear_rotate_xy_and_statusbar_theme_parity() -> None:
+    from PySide6.QtWidgets import QApplication, QDoubleSpinBox, QPushButton
+    from src.core.model.keyframes import KeyframeTrack
+    from src.core.model.layers import VectorLayer
+    from src.core.model.types import ToolType
+    from src.state.studio_state import StudioState
+    from src.ui.main_window import MainWindow
+    from src.ui.theme import apply_theme
+    from src.ui.tool_options_bar import ToolOptionsBar
+    from src.ui.viewport import ViewportWidget
+
+    app = QApplication.instance() or QApplication([])
+    st = StudioState()
+    vec = VectorLayer(name="Box")
+    vec.tracks["shear_x"] = KeyframeTrack("shear_x", 0.5)
+    vec.tracks["shear_y"] = KeyframeTrack("shear_y", -0.3)
+    vec.tracks["rotate_x"].default_value = 20.0
+    vec.tracks["rotate_y"].default_value = 35.0
+    st.doc.layers = [vec]
+    st.select_layer(vec.id)
+
+    vp = ViewportWidget(st)
+    bar = ToolOptionsBar(st, vp)
+
+    st.set_tool(ToolType.SET_ORIGIN)
+    bar.rebuild()
+    spins = bar.findChildren(QDoubleSpinBox)
+    spins[0].setValue(42.0)
+    assert abs(st.doc.layers[0].origin_x - 42.0) < 1e-6
+    st.undo_stack.undo()
+    assert abs(st.doc.layers[0].origin_x - 0.0) < 1e-6
+    st.doc.layers[0].origin_x = 12.0
+    st.doc.layers[0].origin_y = 24.0
+    bar.rebuild()
+    rst_orig = next(b for b in bar.findChildren(QPushButton) if b.text() == "Reset")
+    rst_orig.click()
+    assert abs(st.doc.layers[0].origin_x) < 1e-6 and abs(st.doc.layers[0].origin_y) < 1e-6
+    st.undo_stack.undo()
+    assert abs(st.doc.layers[0].origin_x - 12.0) < 1e-6 and abs(st.doc.layers[0].origin_y - 24.0) < 1e-6
+
+    st.set_tool(ToolType.SHEAR_LAYER)
+    bar.rebuild()
+    rst_sh = next(b for b in bar.findChildren(QPushButton) if b.text() == "Reset")
+    rst_sh.click()
+    assert abs(float(st.doc.layers[0].tracks["shear_x"].default_value)) < 1e-6
+    assert abs(float(st.doc.layers[0].tracks["shear_y"].default_value)) < 1e-6
+    st.undo_stack.undo()
+    assert abs(float(st.doc.layers[0].tracks["shear_x"].default_value) - 0.5) < 1e-6
+    assert abs(float(st.doc.layers[0].tracks["shear_y"].default_value) + 0.3) < 1e-6
+
+    st.set_tool(ToolType.ROTATE_LAYER_XY)
+    bar.rebuild()
+    rst_rxy = next(b for b in bar.findChildren(QPushButton) if b.text() == "Reset")
+    rst_rxy.click()
+    assert abs(float(st.doc.layers[0].tracks["rotate_x"].default_value)) < 1e-6
+    assert abs(float(st.doc.layers[0].tracks["rotate_y"].default_value)) < 1e-6
+    st.undo_stack.undo()
+    assert abs(float(st.doc.layers[0].tracks["rotate_x"].default_value) - 20.0) < 1e-6
+    assert abs(float(st.doc.layers[0].tracks["rotate_y"].default_value) - 35.0) < 1e-6
+
+    bar.deleteLater()
+    vp.deleteLater()
+
+
+    mw = MainWindow()
+    try:
+        apply_theme(app, "light", persist=False)
+        mw.apply_theme_styles()
+        assert "#475569" in mw._proc_log_lbl.styleSheet()
+        assert "#475569" in mw._ver_lbl.styleSheet()
+        apply_theme(app, "dark", persist=False)
+        mw.apply_theme_styles()
+        assert "#94A3B8" in mw._proc_log_lbl.styleSheet()
+        assert "#64748B" in mw._ver_lbl.styleSheet()
+    finally:
+        apply_theme(app, "dark", persist=False)
+        mw.close()
+        mw.deleteLater()
+
+
+def test_layer_panel_compact_count_badge_and_stage_container_null_combo_guards() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.core.model.layers import VectorLayer
+    from src.state.studio_state import StudioState
+    from src.ui.panels.layers.layer_panel import LayerPanel
+    from src.ui.stage_container import StageContainerWidget
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    st.doc.layers = [VectorLayer(name="A"), VectorLayer(name="B"), VectorLayer(name="C")]
+    lp = LayerPanel(st)
+    lp.refresh()
+    assert lp._layer_count_lbl.text() == "3"
+    assert lp._layer_count_lbl.toolTip() == "3 layers"
+
+    sc = StageContainerWidget(st)
+    sc._on_cam_preset_selected(0)
+    sc._on_char_view_selected(0)
+
+    lp.deleteLater()
+    sc.deleteLater()
+
+
+def test_main_window_release_layer_and_import_image_undo(tmp_path, monkeypatch) -> None:
+    from PySide6.QtGui import QImage
+    from PySide6.QtWidgets import QApplication
+    from src.core.model.layers import ImageLayer, VectorLayer
+    import src.ui.main_window as mw_mod
+    from src.ui.main_window import MainWindow
+
+    QApplication.instance() or QApplication([])
+    mw = MainWindow()
+    try:
+        v = VectorLayer(name="BoundVec", bound_bone_id="b1")
+        mw.state.doc.layers.append(v)
+        mw.state.select_layer(v.id)
+        mw._release_selected_layer()
+        assert mw.state.doc.find_layer(v.id).bound_bone_id is None
+        mw.state.undo_stack.undo()
+        assert mw.state.doc.find_layer(v.id).bound_bone_id == "b1"
+
+        png_path = tmp_path / "dot.png"
+        img = QImage(4, 4, QImage.Format.Format_ARGB32)
+        img.fill(0xFFFF0000)
+        assert img.save(str(png_path))
+        before_cnt = len(mw.state.doc.layers)
+        monkeypatch.setattr(mw_mod.QFileDialog, "getOpenFileName", lambda *_a, **_kw: (str(png_path), ""))
+        mw._import_image()
+        assert len(mw.state.doc.layers) == before_cnt + 1
+        assert isinstance(mw.state.get_selected_layer(), ImageLayer)
+        mw.state.undo_stack.undo()
+        assert len(mw.state.doc.layers) == before_cnt
+    finally:
+        mw.close()
+        mw.deleteLater()
+
+
+def test_precomputed_layer_bone_xform_matches_reference() -> None:
+    from src.core.math.vec2 import Vec2
+    from src.core.model.bones import Bone
+    from src.core.model.layers import VectorLayer
+    from src.core.model.types import InterpolationType
+    from src.core.rigging.solver import (
+        BoneWorldPose,
+        deform_layer_local_point_with_bones,
+        deform_layer_local_xy_with_bones,
+        precompute_layer_bone_xform,
+    )
+
+    b1 = Bone(name="Upper", position=Vec2(10.0, 20.0), length=60.0, angle=15.0)
+    b2 = Bone(name="Lower", parent_id=b1.id, length=50.0, angle=-20.0)
+    rest_poses = {
+        b1.id: BoneWorldPose(b1, Vec2(10.0, 20.0), Vec2(68.0, 35.0), 15.0, stretch=1.0, squash_y=1.0),
+        b2.id: BoneWorldPose(b2, Vec2(68.0, 35.0), Vec2(117.0, 30.0), -5.0, stretch=1.0, squash_y=1.0),
+    }
+    curr_poses = {
+        b1.id: BoneWorldPose(b1, Vec2(25.0, 5.0), Vec2(80.0, 55.0), 42.0, stretch=1.15, squash_y=0.9),
+        b2.id: BoneWorldPose(b2, Vec2(80.0, 55.0), Vec2(100.0, 105.0), 70.0, stretch=0.88, squash_y=1.12),
+    }
+    weights = {b1.id: 0.65, b2.id: 0.35}
+
+    lyr = VectorLayer(name="Arm", origin_x=15.0, origin_y=-25.0)
+    lyr.tracks["x"].default_value = 30.0
+    lyr.tracks["y"].default_value = -12.0
+    lyr.tracks["rotation"].default_value = 10.0
+    lyr.tracks["scale_x"].default_value = 1.2
+    lyr.tracks["scale_y"].default_value = 0.85
+    lyr.tracks["x"].set_keyframe(0, 30.0, InterpolationType.LINEAR)
+    lyr.tracks["y"].set_keyframe(0, -12.0, InterpolationType.LINEAR)
+    lyr.tracks["x"].set_keyframe(12, 85.0, InterpolationType.LINEAR)
+    lyr.tracks["y"].set_keyframe(12, 44.0, InterpolationType.LINEAR)
+    lyr.tracks["rotation"].set_keyframe(12, 37.5, InterpolationType.LINEAR)
+    lyr.tracks["scale_x"].set_keyframe(12, 1.4, InterpolationType.LINEAR)
+    lyr.tracks["scale_y"].set_keyframe(12, 0.75, InterpolationType.LINEAR)
+
+    xf = precompute_layer_bone_xform(lyr, 12.0)
+    for px, py in [(0.0, 0.0), (15.0, -25.0), (72.3, 41.8), (-19.4, 88.1), (135.0, -40.0)]:
+        ref = deform_layer_local_point_with_bones(Vec2(px, py), weights, lyr, 12.0, rest_poses, curr_poses)
+        fx, fy = deform_layer_local_xy_with_bones(px, py, weights, rest_poses, curr_poses, xf)
+        assert abs(fx - ref.x) < 1e-9
+        assert abs(fy - ref.y) < 1e-9
+
+    ident_lyr = VectorLayer(name="Ident")
+    ident_xf = precompute_layer_bone_xform(ident_lyr, 0.0)
+    assert ident_xf == (None, None)
+    ref_i = deform_layer_local_point_with_bones(Vec2(33.0, 44.0), weights, ident_lyr, 0.0, rest_poses, curr_poses)
+    fx_i, fy_i = deform_layer_local_xy_with_bones(33.0, 44.0, weights, rest_poses, curr_poses, ident_xf)
+    assert abs(fx_i - ref_i.x) < 1e-9
+    assert abs(fy_i - ref_i.y) < 1e-9
+
+
+def test_character_editor_and_vector_3d_dialogs_undo() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.core.model.bones import Bone
+    from src.core.model.layers import BoneLayer, Mesh3DLayer, VectorLayer
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.character_editor_dialog import CharacterEditorDialog
+    from src.ui.dialogs.vector_3d_dialog import Vector3DMaterialsDialog
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    b0 = Bone(name="Root", length=50.0)
+    part = VectorLayer(name="Torso")
+    bl = BoneLayer(name="Hero", bones=[b0], children=[part])
+    st.doc.layers = [bl]
+    st.select_layer(bl.id)
+
+    dlg = CharacterEditorDialog(bl, st)
+    dlg._on_bind_changed(part, b0.id)
+    assert st.doc.layers[0].children[0].bound_bone_id == b0.id
+    st.undo_stack.undo()
+    assert st.doc.layers[0].children[0].bound_bone_id is None
+    dlg.deleteLater()
+
+    dlg2 = CharacterEditorDialog(st.doc.layers[0], st)
+    dlg2._add_bone()
+    assert len(st.doc.layers[0].bones) == 2
+    st.undo_stack.undo()
+    assert len(st.doc.layers[0].bones) == 1
+    dlg2.deleteLater()
+
+    mesh = Mesh3DLayer(name="Cube", roughness=0.35)
+    st.doc.layers.append(mesh)
+    st.select_layer(mesh.id)
+    v3d = Vector3DMaterialsDialog(st)
+    v3d.sp_roughness.setValue(0.85)
+    assert abs(st.doc.layers[-1].roughness - 0.85) < 1e-6
+    st.undo_stack.undo()
+    assert abs(st.doc.layers[-1].roughness - 0.35) < 1e-6
+    v3d.deleteLater()
+
+
+def test_audio_visualizer_dialog_undo() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.core.model.bones import Bone
+    from src.core.model.layers import AudioVisualizerLayer, BoneLayer
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.audio_visualizer_dialog import AudioVisualizerDialog
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    vis = AudioVisualizerLayer(name="Bars", bar_count=64)
+    bl = BoneLayer(name="Dancer", bones=[Bone(name="Hip", length=40.0)])
+    st.doc.layers = [vis, bl]
+    st.select_layer(vis.id)
+
+    dlg = AudioVisualizerDialog(st, vis)
+    dlg._set_attr("bar_count", 48)
+    assert st.doc.layers[0].bar_count == 48
+    st.undo_stack.undo()
+    assert st.doc.layers[0].bar_count == 64
+    dlg.deleteLater()
+
+    dlg2 = AudioVisualizerDialog(st, st.doc.layers[0])
+    if dlg2._bone_cb.count() > 0:
+        dlg2._add_bone_binding()
+        assert len(st.doc.layers[0].bone_bindings) == 1
+        st.undo_stack.undo()
+        assert len(st.doc.layers[0].bone_bindings) == 0
+    dlg2.deleteLater()
+
+
+def test_srt_panel_subtitle_undo_redo() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.state.studio_state import StudioState
+    from src.ui.panels.audio.srt_panel import SRTPanel
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    panel = SRTPanel(st)
+
+    panel._add_cue()
+    assert len(st.doc.subtitles) == 1
+    st.undo_stack.undo()
+    assert len(st.doc.subtitles) == 0
+    st.undo_stack.redo()
+    assert len(st.doc.subtitles) == 1
+
+    orig_sf = st.doc.subtitles[0][0]
+    panel._set_cue_frame(0, True, 12)
+    assert st.doc.subtitles[0][0] == 12
+    st.undo_stack.undo()
+    assert st.doc.subtitles[0][0] == orig_sf
+
+    prev_spk = st.doc.subtitle_speakers.get(0)
+    panel._set_cue_speaker(0, "char_1")
+    assert st.doc.subtitle_speakers[0] == "char_1"
+    st.undo_stack.undo()
+    assert st.doc.subtitle_speakers.get(0) == prev_spk
+
+    panel.table.setCurrentCell(0, 0)
+    panel._delete_cue()
+    assert len(st.doc.subtitles) == 0
+    st.undo_stack.undo()
+    assert len(st.doc.subtitles) == 1
+    panel.deleteLater()
+
+
+def test_rest_pose_cache_invalidates_on_bone_edit_and_overlays_sharp() -> None:
+    import pathlib
+    from src.core.math.vec2 import Vec2
+    from src.core.model.bones import Bone
+    from src.core.model.layers import BoneLayer
+    from src.core.rigging.solver import solve_bone_layer_poses
+
+    b0 = Bone(name="Root", position=Vec2(10.0, 20.0), length=60.0, angle=0.0)
+    b1 = Bone(name="Child", parent_id=b0.id, length=40.0, angle=30.0)
+    bl = BoneLayer(name="Rig", bones=[b0, b1])
+
+    p1 = solve_bone_layer_poses(bl, 0.0, use_rest_pose=True)
+    p2 = solve_bone_layer_poses(bl, 15.0, use_rest_pose=True)
+    assert abs(p1[b1.id].tip.x - p2[b1.id].tip.x) < 1e-9
+    assert abs(p1[b1.id].tip.y - p2[b1.id].tip.y) < 1e-9
+
+    bl.bones[0].angle = 45.0
+    p3 = solve_bone_layer_poses(bl, 0.0, use_rest_pose=True)
+    assert abs(p3[b0.id].world_angle - 45.0) < 1e-9
+
+    for name in ("gizmo_3d_overlay.py", "vector_overlay.py"):
+        txt = pathlib.Path(f"src/ui/viewport/overlays/{name}").read_text(encoding="utf-8")
+        assert "drawRoundedRect" not in txt
+
+
+def test_audio_tracks_snapshot_undo_redo() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.core.model.types import AudioTrack
+    from src.state.studio_state import StudioState
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    before = st.snapshot_audio_tracks()
+    st.doc.audio_tracks.append(AudioTrack(id="a1", name="Clip1", file_path="clip1.wav"))
+    assert st.push_audio_tracks_undo(before, "Add Clip") is True
+    assert len(st.doc.audio_tracks) == 1
+    st.undo_stack.undo()
+    assert len(st.doc.audio_tracks) == 0
+    st.undo_stack.redo()
+    assert len(st.doc.audio_tracks) == 1
+
+
+def test_all_core_dataclass_constructor_calls_valid() -> None:
+    import ast
+    import dataclasses
+    import importlib
+    import inspect
+    import pathlib
+
+    dc_specs = {}
+    for p in sorted(pathlib.Path("src/core/model").glob("*.py")):
+        if p.name == "__init__.py":
+            continue
+        mod = importlib.import_module(f"src.core.model.{p.stem}")
+        for name, obj in inspect.getmembers(mod, inspect.isclass):
+            if dataclasses.is_dataclass(obj) and obj.__module__ == mod.__name__:
+                fields = dataclasses.fields(obj)
+                all_kw = {f.name for f in fields if f.init}
+                req = [
+                    f.name
+                    for f in fields
+                    if f.init and f.default is dataclasses.MISSING and f.default_factory is dataclasses.MISSING
+                ]
+                dc_specs[name] = (req, all_kw)
+
+    issues = []
+    for p in sorted(pathlib.Path("src").rglob("*.py")):
+        tree = ast.parse(p.read_text(encoding="utf-8"))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id in dc_specs:
+                cls_name = node.func.id
+                req, all_kw = dc_specs[cls_name]
+                if any(isinstance(a, ast.Starred) for a in node.args) or any(k.arg is None for k in node.keywords):
+                    continue
+                kw_names = {k.arg for k in node.keywords if k.arg is not None}
+                bad_kw = kw_names - all_kw
+                if bad_kw:
+                    issues.append((str(p), node.lineno, cls_name, f"UNKNOWN_KW={sorted(bad_kw)}"))
+                n_pos = len(node.args)
+                missing_req = [r for i, r in enumerate(req) if i >= n_pos and r not in kw_names]
+                if missing_req:
+                    issues.append((str(p), node.lineno, cls_name, f"MISSING_REQ={missing_req}"))
+    assert issues == []
+
+
+def test_video_timeline_split_and_delete_cc_audio_actually_undo() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.core.model.types import AudioTrack
+    from src.state.studio_state import StudioState
+    from src.ui.panels.timeline.video_timeline_panel import VideoTimelinePanel
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    st.doc.subtitles = [(0, 40, "Hello")]
+    st.doc.subtitle_speakers = {0: "c1"}
+    st.doc.audio_tracks = [AudioTrack(id="a1", name="Voice", file_path="v.wav", start_frame=0, waveform_peaks=[0.5] * 40)]
+
+    panel = VideoTimelinePanel(st)
+    panel.canvas._selected_clip = ("cc", 0)
+    panel.canvas._selected_clips = {("cc", 0)}
+    st.set_frame(20)
+    assert panel.split_selected_at_playhead() is True
+    assert len(st.doc.subtitles) == 2
+    st.undo_stack.undo()
+    assert len(st.doc.subtitles) == 1
+    assert st.doc.subtitles[0] == (0, 40, "Hello")
+
+    panel.canvas._selected_clip = ("audio", 0)
+    panel.canvas._selected_clips = {("audio", 0)}
+    st.set_frame(20)
+    assert panel.split_selected_at_playhead() is True
+    assert len(st.doc.audio_tracks) == 2
+    st.undo_stack.undo()
+    assert len(st.doc.audio_tracks) == 1
+    assert len(st.doc.audio_tracks[0].waveform_peaks) == 40
+
+    panel.canvas._selected_clip = ("cc", 0)
+    panel.canvas._selected_clips = {("cc", 0)}
+    assert panel.delete_selected_clip() is True
+    assert len(st.doc.subtitles) == 0
+    st.undo_stack.undo()
+    assert len(st.doc.subtitles) == 1
+    panel.deleteLater()
+
+
+def test_video_timeline_ripple_cut_and_drag_cc_audio_undo(monkeypatch) -> None:
+    from PySide6.QtCore import QEvent, QPointF, Qt
+    from PySide6.QtGui import QMouseEvent
+    from PySide6.QtWidgets import QApplication, QInputDialog
+    from src.core.model.types import AudioTrack
+    from src.state.studio_state import StudioState
+    from src.ui.panels.timeline.video_timeline_panel import VideoTimelinePanel
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    st.doc.subtitles = [(0, 20, "A"), (30, 50, "B")]
+    st.doc.audio_tracks = [AudioTrack(id="a1", name="V", file_path="v.wav", start_frame=30, waveform_peaks=[0.4] * 20)]
+    panel = VideoTimelinePanel(st)
+
+    answers = iter([(10, True), (25, True)])
+    monkeypatch.setattr(QInputDialog, "getInt", lambda *_a, **_kw: next(answers))
+    panel._ripple_cut_dialog()
+    assert st.doc.subtitles != [(0, 20, "A"), (30, 50, "B")]
+    assert st.doc.audio_tracks[0].start_frame != 30
+    st.undo_stack.undo()
+    assert st.doc.subtitles == [(0, 20, "A"), (30, 50, "B")]
+    assert st.doc.audio_tracks[0].start_frame == 30
+
+    panel.canvas._drag_clip = ("cc", 0, 0, "body")
+    panel.canvas._drag_sub_before = st.snapshot_subtitles()
+    panel.canvas._drag_aud_before = st.snapshot_audio_tracks()
+    st.begin_undo_transaction("Move Subtitle Clip")
+    st.doc.subtitles[0] = (5, 25, "A")
+    ev = QMouseEvent(
+        QEvent.Type.MouseButtonRelease,
+        QPointF(10.0, 10.0),
+        QPointF(10.0, 10.0),
+        QPointF(10.0, 10.0),
+        Qt.MouseButton.LeftButton,
+        Qt.MouseButton.NoButton,
+        Qt.KeyboardModifier.NoModifier,
+    )
+    panel.canvas.mouseReleaseEvent(ev)
+    assert st.doc.subtitles[0] == (5, 25, "A")
+    st.undo_stack.undo()
+    assert st.doc.subtitles[0] == (0, 20, "A")
+    panel.deleteLater()
+
+
+def test_apply_color_theme_background_undoable() -> None:
+    from PySide6.QtWidgets import QApplication
+    from src.core.presets.design_library import COLOR_THEMES
+    from src.state.studio_state import StudioState
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    orig_bg = st.doc.background_color
+    tid = next(k for k, v in COLOR_THEMES.items() if v["bg"] != orig_bg)
+    pal = st.apply_color_theme(tid)
+    assert pal is not None
+    assert st.doc.background_color == pal["bg"]
+    st.undo_stack.undo()
+    assert st.doc.background_color == orig_bg
+
+
+def test_bone_constraints_icons_undo_and_release_workflow() -> None:
+    import pathlib
+    from PySide6.QtWidgets import QApplication, QPushButton
+    from src.core.model.bones import Bone
+    from src.core.model.layers import BoneLayer
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.bone_constraints_dialog import BoneConstraintsDialog
+
+    gi = pathlib.Path(".gitignore").read_text(encoding="utf-8")
+    for token in ("projects/", "*.zip", "*.exe", "dist/", "build/"):
+        assert token in gi
+
+    wf_path = pathlib.Path(".github/workflows/release.yml")
+    assert wf_path.exists()
+    wf = wf_path.read_text(encoding="utf-8")
+    for token in ("tags:", "'v*'", "2DAnimationStudio.spec", "softprops/action-gh-release@v2", "SHA256SUMS.txt"):
+        assert token in wf
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    b0 = Bone(name="Arm_R", length=50.0, dynamics_enabled=False)
+    bl = BoneLayer(name="Hero", bones=[b0])
+    st.doc.layers = [bl]
+    st.select_layer(bl.id)
+
+    dlg = BoneConstraintsDialog(st, bl, b0)
+    btns = {b.text(): b for b in dlg.findChildren(QPushButton)}
+    for label in ("Tail", "Ear", "Hair", "Cape", "Off", "Close"):
+        assert label in btns
+        assert not btns[label].icon().isNull()
+
+    dlg._toggle_dynamics(True)
+    assert st.doc.layers[0].bones[0].dynamics_enabled is True
+    st.undo_stack.undo()
+    assert st.doc.layers[0].bones[0].dynamics_enabled is False
+    dlg.deleteLater()
+
+
+def test_playback_speed_stop_and_dialog_icons_batch1() -> None:
+    from PySide6.QtWidgets import QApplication, QPushButton
+    from src.core.model.bones import Bone
+    from src.core.model.layers import BoneLayer
+    from src.engine.playback import PlaybackController
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.character_editor_dialog import CharacterEditorDialog
+    from src.ui.dialogs.character_wizard_dialog import CharacterWizardDialog
+    from src.ui.dialogs.color_fx_dialog import ColorFxDialog
+    from src.ui.stage_container import StageContainerWidget
+
+    QApplication.instance() or QApplication([])
+    pb = PlaybackController(fps=24, total_frames=100)
+    pb.set_speed(2.0)
+    assert pb.speed == 2.0
+    pb.set_speed(0.01)
+    assert pb.speed == 0.1
+    pb.set_speed(10.0)
+    assert pb.speed == 4.0
+    pb.set_frame(30)
+    pb.play()
+    pb.stop()
+    assert not pb.is_playing and pb.current_frame == 0
+
+    st = StudioState()
+    sc = StageContainerWidget(st)
+    sc.attach_playback(pb)
+    idx_15 = sc._speed_combo.findData(1.5)
+    assert idx_15 >= 0
+    sc._speed_combo.setCurrentIndex(idx_15)
+    assert abs(pb.speed - 1.5) < 1e-6
+    pb.set_frame(20)
+    sc._stop_btn.click()
+    assert pb.current_frame == 0
+    sc.deleteLater()
+
+    b0 = Bone(name="Root", length=50.0)
+    bl = BoneLayer(name="Hero", bones=[b0])
+    st.doc.layers = [bl]
+    st.select_layer(bl.id)
+
+    cfx = ColorFxDialog(st)
+    cfx_btns = {b.text(): b for b in cfx.findChildren(QPushButton)}
+    for lbl in ("Load .cube...", "Green", "Blue", "+ New Filter Layer", "Reset All", "Close"):
+        assert lbl in cfx_btns and not cfx_btns[lbl].icon().isNull()
+    cfx.deleteLater()
+
+    ced = CharacterEditorDialog(bl, st)
+    ced_btns = {b.text(): b for b in ced.findChildren(QPushButton)}
+    for lbl in ("+ Add Bone", "- Delete Bone", "Auto-Bind All Vector Parts to Bones", "Save Character (.anim)...", "Apply & Close"):
+        assert lbl in ced_btns and not ced_btns[lbl].icon().isNull()
+    ced.deleteLater()
+
+    cwd = CharacterWizardDialog(st)
+    cwd_btns = {b.text(): b for b in cwd.findChildren(QPushButton)}
+    for lbl in ("OK", "Cancel", "Randomize"):
+        assert lbl in cwd_btns and not cwd_btns[lbl].icon().isNull()
+    cwd.deleteLater()
+
+
+def test_motion_path_anchor_matches_pivot_and_bone_box_center() -> None:
+    import math
+    from PySide6.QtCore import QPointF
+    from PySide6.QtGui import QImage, QPainter, QTransform
+    from PySide6.QtWidgets import QApplication
+    from src.core.interpolation.evaluator import evaluate_layer_transform
+    from src.core.model.types import InterpolationType
+    from src.state.studio_state import StudioState
+    from src.ui.viewport import ViewportWidget
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    vp = ViewportWidget(st)
+    hero = next(l for l in st.doc.layers if l.layer_type.value == "bone")
+    st.select_layer(hero.id)
+
+    # 1. Default Hero Rig (origin=(0,0)): motion path anchor must match real TransformBox center
+    ob = vp._compute_layer_oriented_box(hero, 0.0)
+    assert ob is not None
+    box_center = ob[0].center()
+    mp_pt = vp._motion_overlay._motion_anchor_stage_pt(hero, 0.0)
+    assert math.hypot(mp_pt.x() - box_center.x(), mp_pt.y() - box_center.y()) < 1.0
+
+    # 2. Custom pivot (origin_x/y != 0) + rotation: anchor must match blue pivot square exactly
+    hero.origin_x = 12.0
+    hero.origin_y = -65.0
+    hero.tracks["rotation"].default_value = 22.0
+    ltf = evaluate_layer_transform(hero, 0.0)
+    pqtf = vp._get_parent_world_qtransform(hero, 0.0)
+    piv_w = pqtf.map(QPointF(ltf.x + hero.origin_x, ltf.y + hero.origin_y))
+    mp_piv = vp._motion_overlay._motion_anchor_stage_pt(hero, 0.0)
+    assert math.hypot(mp_piv.x() - piv_w.x(), mp_piv.y() - piv_w.y()) < 0.5
+
+    # 3. Camera pan + zoom: draw_motion_path hit-test key pts must match camera-transformed anchor
+    hero.tracks["x"].set_keyframe(0, 640.0, InterpolationType.LINEAR)
+    hero.tracks["x"].set_keyframe(24, 900.0, InterpolationType.LINEAR)
+    st.doc.camera_tracks["x"].default_value = 80.0
+    st.doc.camera_tracks["y"].default_value = -40.0
+    st.doc.camera_tracks["zoom"].default_value = 1.4
+    img = QImage(320, 180, QImage.Format.Format_ARGB32_Premultiplied)
+    p = QPainter(img)
+    vp._motion_overlay.draw_motion_path(p)
+    p.end()
+
+    cx_doc, cy_doc = st.doc.width / 2.0, st.doc.height / 2.0
+    cam_qtf = QTransform()
+    cam_qtf.translate(cx_doc, cy_doc)
+    cam_qtf.scale(1.4, 1.4)
+    cam_qtf.translate(-cx_doc - 80.0, -cy_doc + 40.0)
+    expected_f0 = cam_qtf.map(mp_piv)
+    f0_hit = next(pt for kind, f, pt in vp._motion_key_pts if kind == "layer" and f == 0)
+    assert math.hypot(f0_hit.x() - expected_f0.x(), f0_hit.y() - expected_f0.y()) < 0.5
+    vp.deleteLater()
+
+
+def test_auto_orient_does_not_distort_motion_path_and_custom_head_preset() -> None:
+    import math
+    from PySide6.QtWidgets import QApplication, QCheckBox, QComboBox, QDoubleSpinBox
+    from src.core.model.types import InterpolationType, ToolType
+    from src.state.studio_state import StudioState
+    from src.ui.tool_options_bar import ToolOptionsBar
+    from src.ui.viewport import ViewportWidget
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    hero = next(l for l in st.doc.layers if l.layer_type.value == "bone")
+    hero.origin_x = 0.0
+    hero.origin_y = 0.0
+    hero.tracks["x"].set_keyframe(0, 640.0, InterpolationType.SMOOTH)
+    hero.tracks["y"].set_keyframe(0, 420.0, InterpolationType.SMOOTH)
+    hero.tracks["x"].set_keyframe(66, 1040.0, InterpolationType.SMOOTH)
+    hero.tracks["y"].set_keyframe(66, 420.0, InterpolationType.SMOOTH)
+    hero.motion_handles = {0: (140.0, -240.0, -140.0, -240.0)}
+    st.select_layer(hero.id)
+
+    vp = ViewportWidget(st)
+    mo = vp._motion_overlay
+    base_lc = vp._layer_local_center_offset(hero, 0.0)
+    frames = (0.0, 16.0, 33.0, 50.0, 66.0)
+    pts_off = [mo._motion_anchor_stage_pt(hero, f, base_local_c=base_lc) for f in frames]
+
+    hero.orient_to_motion_path = True
+    hero.orient_angle_offset = 0.0
+    pts_on_0 = [mo._motion_anchor_stage_pt(hero, f, base_local_c=base_lc) for f in frames]
+
+    hero.orient_angle_offset = -102.0
+    pts_on_102 = [mo._motion_anchor_stage_pt(hero, f, base_local_c=base_lc) for f in frames]
+
+    for a, b, c in zip(pts_off, pts_on_0, pts_on_102):
+        assert math.hypot(a.x() - b.x(), a.y() - b.y()) < 1e-6
+        assert math.hypot(a.x() - c.x(), a.y() - c.y()) < 1e-6
+
+    # Toolbar Head combo shows "Custom" for -102°, and Auto-Orient toggle is undoable + centers pivot
+    hero.orient_to_motion_path = False
+    st.set_tool(ToolType.MOTION_ADD_POINT)
+    bar = ToolOptionsBar(st, vp)
+    bar.rebuild()
+    dir_cb = next(cb for cb in bar.findChildren(QComboBox) if cb.findText("Custom") >= 0)
+    assert dir_cb.currentText() == "Custom"
+
+    orient_chk = next(c for c in bar.findChildren(QCheckBox) if "Auto-Orient" in c.text())
+    orient_chk.setChecked(True)
+    assert hero.orient_to_motion_path is True
+    assert math.hypot(hero.origin_x - base_lc.x(), hero.origin_y - base_lc.y()) < 1e-3
+
+    # Changing spinbox to 90° syncs Head combo to ↑ Up (+90°)
+    off_sp = next(sp for sp in bar.findChildren(QDoubleSpinBox) if sp.suffix() == "°")
+    off_sp.setValue(90.0)
+    assert "Up" in dir_cb.currentText()
+
+    bar.deleteLater()
+    vp.deleteLater()
+
+
+
+def test_auto_orient_head_offset_is_keyframeable(tmp_path) -> None:
+    import math
+    from PySide6.QtWidgets import QApplication, QComboBox, QDoubleSpinBox
+    from src.core.interpolation.evaluator import evaluate_layer_transform, evaluate_track
+    from src.core.model.types import InterpolationType, ToolType
+    from src.core.serialization.project_io import load_project, save_project
+    from src.state.studio_state import StudioState
+    from src.ui.tool_options_bar import ToolOptionsBar
+    from src.ui.viewport import ViewportWidget
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    hero = next(l for l in st.doc.layers if l.layer_type.value == "bone")
+    hero.tracks["x"].set_keyframe(0, 500.0, InterpolationType.SMOOTH)
+    hero.tracks["y"].set_keyframe(0, 400.0, InterpolationType.SMOOTH)
+    hero.tracks["x"].set_keyframe(56, 900.0, InterpolationType.SMOOTH)
+    hero.tracks["y"].set_keyframe(56, 400.0, InterpolationType.SMOOTH)
+    hero.motion_handles = {0: (120.0, -220.0, -120.0, -220.0)}
+    hero.orient_to_motion_path = True
+    hero.orient_angle_offset = 0.0
+    st.select_layer(hero.id)
+    st.set_frame(0)
+    st.set_tool(ToolType.MOTION_PATH)
+
+    vp = ViewportWidget(st)
+    bar = ToolOptionsBar(st, vp)
+    bar.rebuild()
+
+    def _find_controls():
+        off_sp = next(sp for sp in bar.findChildren(QDoubleSpinBox) if sp.suffix() == "°")
+        dir_cb = next(cb for cb in bar.findChildren(QComboBox) if cb.findText("Custom") >= 0)
+        return off_sp, dir_cb
+
+    off_sp, dir_cb = _find_controls()
+    off_sp.setValue(36.0)
+    assert math.isclose(hero.orient_angle_offset, 36.0, abs_tol=1e-4)
+    assert dir_cb.currentText() == "Custom"
+
+    tf0_before = evaluate_layer_transform(hero, 0.0)
+    tf13_before = evaluate_layer_transform(hero, 13.0)
+
+    # Rotate Head offset at F13 to 84° -> must NOT overwrite F0 (36°)
+    st.set_frame(13)
+    off_sp, dir_cb = _find_controls()
+    off_sp.setValue(84.0)
+
+    tr_off = hero.tracks["orient_angle_offset"]
+    assert math.isclose(evaluate_track(tr_off, 0.0), 36.0, abs_tol=1e-4)
+    assert math.isclose(evaluate_track(tr_off, 13.0), 84.0, abs_tol=1e-4)
+    assert 36.0 < evaluate_track(tr_off, 6.0) < 84.0
+
+    # Evaluated layer rotation at F0 must stay identical to before F13 edit,
+    # while F13 shifts by +48° (84 - 36).
+    tf0_after = evaluate_layer_transform(hero, 0.0)
+    tf13_after = evaluate_layer_transform(hero, 13.0)
+    assert math.isclose(tf0_after.rotation, tf0_before.rotation, abs_tol=1e-4)
+    assert math.isclose(tf13_after.rotation - tf13_before.rotation, 48.0, abs_tol=1e-4)
+
+    # Returning to F0 updates spinbox back to 36°, and scrubbing to F13 -> F20 -> F13 syncs live
+    st.set_frame(0)
+    off_sp, _ = _find_controls()
+    assert math.isclose(off_sp.value(), 36.0, abs_tol=0.05)
+
+    st.set_frame(13)
+    off_sp, _ = _find_controls()
+    assert math.isclose(off_sp.value(), 84.0, abs_tol=0.05)
+
+    st.set_frame(6)
+    off_sp, _ = _find_controls()
+    assert 36.0 < off_sp.value() < 84.0
+
+    # Save / reload round-trips orient_angle_offset keyframes
+    proj_file = tmp_path / "orient_kf_test.anim"
+    save_project(st.doc, proj_file)
+    loaded = load_project(proj_file)
+    l_hero = next(l for l in loaded.layers if l.id == hero.id)
+    l_tr = l_hero.tracks["orient_angle_offset"]
+    assert math.isclose(evaluate_track(l_tr, 0.0), 36.0, abs_tol=1e-4)
+    assert math.isclose(evaluate_track(l_tr, 13.0), 84.0, abs_tol=1e-4)
+
+    # Undo rolls back the F13 edit cleanly
+    st.set_frame(13)
+    assert st.undo_stack.canUndo()
+    st.undo_stack.undo()
+    hero_after_undo = next(l for l in st.doc.layers if l.id == hero.id)
+    tr_u = hero_after_undo.tracks.get("orient_angle_offset")
+    u_val_13 = evaluate_track(tr_u, 13.0) if (tr_u is not None and tr_u.keyframes) else hero_after_undo.orient_angle_offset
+    assert math.isclose(u_val_13, 36.0, abs_tol=1e-4)
+
+    bar.deleteLater()
+    vp.deleteLater()
+
+def test_artistic_fx_styles_noise_roundtrip_and_dialog(tmp_path) -> None:
+    import numpy as np
+    from PySide6.QtCore import Qt
+    from PySide6.QtGui import QColor, QImage, QPainter
+    from PySide6.QtWidgets import QApplication
+    from src.core.serialization.project_io import load_project, save_project
+    from src.engine.rendering.artistic_fx import ART_STYLE_CATALOG, apply_art_style_qimage, apply_comp_noise_qimage
+    from src.engine.rendering.layer_fx import has_layer_style_fx
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.layer_settings.dialog import LayerSettingsDialog
+    from src.ui.theme import apply_theme
+
+    app = QApplication.instance() or QApplication([])
+    apply_theme(app, "dark", persist=False)
+
+    # 1. Build a crisp colored circle with transparent margin to test every style
+    src = QImage(96, 96, QImage.Format.Format_ARGB32_Premultiplied)
+    src.fill(Qt.GlobalColor.transparent)
+    p = QPainter(src)
+    p.setRenderHint(QPainter.RenderHint.Antialiasing, True)
+    p.setPen(QColor("#1E293B"))
+    p.setBrush(QColor("#FDBA74"))
+    p.drawEllipse(16, 16, 64, 64)
+    p.setBrush(QColor("#38BDF8"))
+    p.drawEllipse(34, 42, 28, 24)
+    p.end()
+
+    def _to_arr(im: QImage) -> np.ndarray:
+        pre = im.convertToFormat(QImage.Format.Format_ARGB32_Premultiplied)
+        st_b = pre.bytesPerLine() // 4
+        return np.frombuffer(pre.constBits(), dtype=np.uint8, count=pre.height() * st_b * 4).reshape((pre.height(), st_b, 4))[:, :pre.width(), :].copy()
+
+    orig_arr = _to_arr(src)
+    orig_alpha = orig_arr[:, :, 3]
+
+    # Every non-none style must alter opaque pixels; all except pixelate preserve exact alpha silhouette
+    for sid, _en, _km, def_s, def_sc in ART_STYLE_CATALOG:
+        out = apply_art_style_qimage(src, sid, strength=def_s, scale=def_sc, seed=42)
+        assert not out.isNull()
+        assert out.size() == src.size()
+        out_arr = _to_arr(out)
+        if sid == "pixelate":
+            assert int((out_arr[:, :, 3] > 0).sum()) > 100
+        else:
+            assert np.array_equal(out_arr[:, :, 3], orig_alpha), f"Alpha changed for style={sid}"
+        if sid != "none":
+            diff = np.abs(out_arr[:, :, :3].astype(np.int16) - orig_arr[:, :, :3].astype(np.int16))
+            assert float(diff[orig_alpha > 0].mean()) > 0.5, f"Style {sid} produced no visible change"
+
+    # Both mono & color noise preserve alpha and differ across seeds
+    n_mono_a = _to_arr(apply_comp_noise_qimage(src, 28, seed=1, color_noise=False))
+    n_mono_b = _to_arr(apply_comp_noise_qimage(src, 28, seed=2, color_noise=False))
+    n_col = _to_arr(apply_comp_noise_qimage(src, 28, seed=1, color_noise=True))
+    assert np.array_equal(n_mono_a[:, :, 3], orig_alpha)
+    assert np.array_equal(n_col[:, :, 3], orig_alpha)
+    assert not np.array_equal(n_mono_a, n_mono_b)
+    assert not np.array_equal(n_mono_a, n_col)
+
+    # 2. LayerSettingsDialog preset keeps existing outline/shadow (stackable!) and commits
+    st = StudioState()
+    hero = next(l for l in st.doc.layers if l.layer_type.value == "bone")
+    hero.outline_enabled = True
+    dlg = LayerSettingsDialog(st, hero, initial_tab="effects")
+    dlg._apply_preset("art_rough_paper")
+    assert dlg._effects_tab.out_on.isChecked() is True
+    assert dlg._effects_tab.art_style_cb.currentData() == "rough_paper"
+    assert dlg._effects_tab.noise_sp.value() >= 10
+    dlg._effects_tab.noise_col_chk.setChecked(True)
+    dlg._effects_tab.art_anim_chk.setChecked(True)
+    dlg._effects_tab.art_int_sp.setValue(3)
+    dlg._commit_and_accept()
+
+    assert has_layer_style_fx(hero) is True
+    assert hero.art_style == "rough_paper"
+    assert hero.art_noise_color is True
+    assert hero.art_style_animate is True
+    assert hero.art_style_interval == 3
+    assert hero.comp_noise >= 10
+
+    # 3. .anim save/load roundtrip preserves all artistic FX fields
+    proj_file = tmp_path / "art_fx_test.anim"
+    save_project(st.doc, proj_file)
+    loaded = load_project(proj_file)
+    l_hero = next(l for l in loaded.layers if l.id == hero.id)
+    assert l_hero.art_style == "rough_paper"
+    assert l_hero.art_noise_color is True
+    assert l_hero.art_style_animate is True
+    assert l_hero.art_style_interval == 3
+    assert l_hero.comp_noise >= 10
+    dlg.deleteLater()
+
+
+def test_loop1_icons_and_swatches_palette_path_fix() -> None:
+    from PySide6.QtWidgets import QApplication, QPushButton
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.script_editor_dialog import ScriptEditorDialog
+    from src.ui.dialogs.switch_selection_dialog import SwitchSelectionDialog
+    from src.ui.dialogs.video_360_tracker_dialog import Video360TrackerDialog
+    from src.ui.panels.assets.design_presets_panel import DesignPresetsPanel
+    from src.ui.panels.style.gradient_panel import GradientPanel
+    from src.ui.panels.style.swatches_panel import SwatchesPanel, _PALETTE_CACHE
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+
+    sw = SwatchesPanel(st)
+    # Must discover the real Moho swatch PNGs under assets/Resources/Support/**/Swatches
+    assert sw._palette_cb.count() >= 10, f"Expected real swatch PNG palettes, got {sw._palette_cb.count()}"
+    sw._palette_cb.setCurrentIndex(1)
+    p1 = str(sw._palette_cb.currentData() or "")
+    assert p1 in _PALETTE_CACHE and len(_PALETTE_CACHE[p1]) >= 1
+    st.active_fill_color = "#12AB34"
+    sw._pin_active_color()
+    assert sw._recent[0] == "#12AB34"
+
+    widgets = [
+        sw,
+        GradientPanel(st),
+        DesignPresetsPanel(st),
+        ScriptEditorDialog(st),
+        SwitchSelectionDialog(st),
+        Video360TrackerDialog(st),
+    ]
+    for w in widgets:
+        icon_btns = [b for b in w.findChildren(QPushButton) if not b.icon().isNull()]
+        assert len(icon_btns) >= 2, f"{type(w).__name__} missing studio icons"
+        w.close()
+        w.deleteLater()
+
+
+def test_loop2_asset_paths_icons_and_command_palette_art_styles() -> None:
+    from pathlib import Path
+    from PySide6.QtWidgets import QApplication, QPushButton
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.blend_morphs_dialog import BlendMorphsDialog
+    from src.ui.dialogs.command_palette import build_studio_commands
+    from src.ui.dialogs.shortcut_editor_dialog import ShortcutEditorDialog
+    from src.ui.dialogs.tts_dialog import TTSDialog
+    from src.ui.panels.assets.library_panel import LibraryPanel
+    from src.ui.panels.style.style_panel import MohoStylePanel
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+
+    # Fixed parents[4] asset paths: MohoStylePanel swatches + LibraryPanel Moho library + Khmer_Moho_Modular_HD
+    sp = MohoStylePanel(st)
+    assert sp._swatch_cb.count() >= 10, f"StylePanel swatches missing: {sp._swatch_cb.count()}"
+    lp = LibraryPanel(st)
+    assert lp._cat_combo.findData("moho_res_lib") >= 0, "LibraryPanel missing Moho Resources Library"
+    assert (Path("src/ui/panels/assets/library_panel.py").resolve().parents[4] / "assets" / "characters" / "Khmer_Moho_Modular_HD").is_dir()
+
+    # Command palette exposes all 13 Artistic Surface Styles + Clear and applies with undo
+    class _FakeMain:
+        state = st
+    cmds = build_studio_commands(_FakeMain())
+    fx_cmds = [c for c in cmds if c.category == "FX Style"]
+    assert len(fx_cmds) == 14
+    hero = next(l for l in st.doc.layers if l.layer_type.value == "bone")
+    st.select_layer(hero.id)
+    paper_cmd = next(c for c in fx_cmds if "Rough Paper" in c.label)
+    paper_cmd.callback()
+    assert hero.art_style == "rough_paper"
+    assert hero.comp_noise >= 10
+    assert st.undo_stack.canUndo()
+    st.undo_stack.undo()
+    hero_after_undo = next(l for l in st.doc.layers if l.id == hero.id)
+    assert hero_after_undo.art_style == "none"
+
+    # Remaining dialogs all have studio icons
+    class _DummyWin(sp.__class__):
+        pass
+    for dlg in (BlendMorphsDialog(st), TTSDialog(st), ShortcutEditorDialog(sp)):
+        icon_btns = [b for b in dlg.findChildren(QPushButton) if not b.icon().isNull()]
+        assert len(icon_btns) >= 2, f"{type(dlg).__name__} missing studio icons"
+        dlg.close()
+        dlg.deleteLater()
+
+    sp.deleteLater()
+    lp.deleteLater()
+
+
+def test_loop3_quick_settings_art_style_and_tabs_icons() -> None:
+    from PySide6.QtWidgets import QApplication, QPushButton
+    from src.core.model.layers import ImageLayer, ParticleLayer
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.layer_settings.image_tab import ImageTab
+    from src.ui.dialogs.layer_settings.particles_tab import ParticlesTab
+    from src.ui.dialogs.layer_settings.quick_settings import QuickSettingsDialog
+
+    QApplication.instance() or QApplication([])
+    st = StudioState()
+    hero = next(l for l in st.doc.layers if l.layer_type.value == "bone")
+
+    qs = QuickSettingsDialog(st, hero)
+    assert qs.art_style_cb.count() == 14
+    idx_w = qs.art_style_cb.findData("watercolor")
+    qs.art_style_cb.setCurrentIndex(idx_w)
+    assert hero.art_style == "watercolor"
+    assert not qs.apply_btn.icon().isNull()
+
+    img_tab = ImageTab(st, ImageLayer(name="img"))
+    assert len([b for b in img_tab.findChildren(QPushButton) if not b.icon().isNull()]) >= 2
+    pt_tab = ParticlesTab(ParticleLayer(name="pt"))
+    assert not pt_tab.pt_margin_trim_btn.icon().isNull()
+
+    for w in (qs, img_tab, pt_tab):
+        w.close()
+        w.deleteLater()
+
+
+def test_video_text_styles_18_and_pop_motions_12_and_vector_art_fx(tmp_path) -> None:
+    from PySide6.QtCore import Qt
+    from PySide6.QtGui import QImage, QPainter
+    from PySide6.QtWidgets import QApplication
+    from src.core.model.layers import TextLayer
+    from src.core.presets.cinematic_trees_vector import build_all_vector_tree_entries
+    from src.core.presets.text_styles import (
+        TEXT_POP_MOTIONS,
+        VIDEO_TEXT_STYLES,
+        apply_text_style_preset,
+    )
+    from src.core.serialization.project_io import load_project, save_project
+    from src.engine.rendering.artistic_fx_vector import VECTOR_NATIVE_ART_STYLES, draw_vector_art_style_overlay
+    from src.engine.rendering.text_renderer import render_text_layer
+    from src.state.studio_state import StudioState
+    from src.ui.dialogs.text_styles_dialog import TextStylesDialog
+
+    QApplication.instance() or QApplication([])
+    assert len(VIDEO_TEXT_STYLES) == 18
+    assert len(TEXT_POP_MOTIONS) == 12
+    assert len(VECTOR_NATIVE_ART_STYLES) == 12
+
+    img = QImage(360, 140, QImage.Format.Format_ARGB32_Premultiplied)
+    for sid, _en, _km, _badge, _props in VIDEO_TEXT_STYLES:
+        tl = TextLayer(name=sid, text="POP IN TITLE!", font_family="Segoe UI", font_size=28.0, align="center")
+        assert apply_text_style_preset(tl, sid) is True
+        img.fill(Qt.GlobalColor.transparent)
+        p = QPainter(img)
+        p.translate(180, 35)
+        render_text_layer(p, tl, 24.0)
+        p.end()
+        assert not img.isNull()
+
+    for mid, _en, _km, _badge in TEXT_POP_MOTIONS:
+        tl = TextLayer(name=mid, text="POP IN TITLE!", font_family="Segoe UI", font_size=28.0, align="center", motion_mode=mid)
+        apply_text_style_preset(tl, "extruded_3d")
+        img.fill(Qt.GlobalColor.transparent)
+        p = QPainter(img)
+        p.translate(180, 35)
+        render_text_layer(p, tl, 6.0)
+        p.end()
+
+    # Round-trip new TextLayer style fields through .anim save/load
+    st = StudioState()
+    styled = TextLayer(name="Hero Title", text="POP IN TITLE!", align="center")
+    apply_text_style_preset(styled, "comic_pop")
+    styled.motion_mode = "elastic_stretch"
+    st.doc.layers.append(styled)
+    proj = tmp_path / "text_styles_test.anim"
+    save_project(st.doc, proj)
+    loaded = load_project(proj)
+    lt = next(l for l in loaded.layers if l.id == styled.id)
+    assert isinstance(lt, TextLayer)
+    assert lt.text_style_preset == "comic_pop"
+    assert lt.box_style == "comic"
+    assert lt.motion_mode == "elastic_stretch"
+
+    # Dialog builds cleanly as ONE unified 4-tab studio panel (18 styles + 16 in + 8 out + 8 loop)
+    dlg = TextStylesDialog(st, styled)
+    assert len(dlg._style_cards) == 18
+    assert len(dlg._motion_cards) == 16
+    assert len(dlg._motion100_cards) == 100
+    assert len(dlg._layer_cards) == 16
+    dlg._set_cat_100("camera")
+    assert sum(1 for c in dlg._motion100_cards.values() if not c.isHidden()) == 10
+    dlg._set_cat_100("all")
+    dlg._search_100.setText("Elastic")
+    assert sum(1 for c in dlg._motion100_cards.values() if not c.isHidden()) >= 1
+    dlg._select_style("neon_glow")
+    assert styled.text_style_preset == "neon_glow"
+    assert styled.text_glow_radius > 10.0
+    dlg._select_motion("flip_3d_x")
+    assert styled.motion_mode == "flip_3d_x"
+    dlg.close()
+    dlg.deleteLater()
+
+    # ALL 100 Studio Motion Presets execute cleanly without error!
+    from src.core.presets.motion_catalog_100 import MOTION_PRESETS_100
+    from src.ui.components.motion_applier_100 import apply_motion_preset_100
+    assert len(MOTION_PRESETS_100) == 100
+    assert [p.number for p in MOTION_PRESETS_100] == list(range(1, 101))
+    from src.core.model.layers import GroupLayer as _GL, VectorLayer as _VL
+    from src.core.model.shapes import make_rectangle_path as _mrp
+    test_grp = _GL(name="All100 Test Group")
+    test_grp.children.append(_VL(name="Box", paths=[_mrp(300, 200, 120, 120)]))
+    st.doc.layers.append(test_grp)
+    for mp in MOTION_PRESETS_100:
+        st.select_layer(test_grp.id)
+        st.set_frame(4)
+        ok, msg = apply_motion_preset_100(st, mp.id, 0.6)
+        assert ok is True, f"Preset #{mp.number} {mp.id} failed: {msg}"
+
+    # Elastic Stretch ("កៅស៊ូយឺត") & Loop Jelly work on ANY GroupLayer / BoneLayer character rig!
+    from src.core.model.layers import GroupLayer, VectorLayer
+    from src.core.model.shapes import make_rectangle_path
+    from src.ui.components.layer_motion_dialog import apply_layer_motion_preset
+    grp = GroupLayer(name="My Character Group")
+    vl = VectorLayer(name="Body", paths=[make_rectangle_path(400, 200, 120, 220)])
+    grp.children.append(vl)
+    st.doc.layers.append(grp)
+    st.select_layer(grp.id)
+    st.set_frame(10)
+    assert apply_layer_motion_preset(st, "elastic_stretch", 0.8) is True
+    assert abs(grp.origin_x - 460.0) < 2.0 and abs(grp.origin_y - 310.0) < 2.0
+    assert len(grp.tracks["scale_x"].keyframes) >= 5
+    assert len(grp.tracks["scale_y"].keyframes) >= 5
+    # Verify squash-and-stretch actually produces different scale_x / scale_y values
+    sxs = [kf.value for kf in grp.tracks["scale_x"].keyframes]
+    assert max(sxs) > 1.2 and min(sxs) < 0.8
+    assert apply_layer_motion_preset(st, "loop_jelly", 0.8) is True
+    assert any(kf.interpolation.value == "cycle" for kf in grp.tracks["scale_x"].keyframes)
+
+    # Pure-vector artistic FX handles all 12 vector-native styles directly
+    from PySide6.QtGui import QPainterPath
+    clip = QPainterPath()
+    clip.addEllipse(20, 20, 120, 100)
+    for vs in VECTOR_NATIVE_ART_STYLES:
+        p = QPainter(img)
+        assert draw_vector_art_style_overlay(p, clip, vs, strength=0.75, scale=1.0, seed=7) is True
+        p.end()
+
+    # Regression: TextLayer with Style FX (drop_shadow / glow / art_style) MUST render via
+    # render_document_frame without AttributeError: 'TextLayer' object has no attribute 'color'
+    from src.engine.renderer import render_document_frame
+    from src.ui.toolbar import ToolbarPanel
+    styled.drop_shadow = True
+    styled.art_style = "canvas"
+    out_doc = QImage(320, 180, QImage.Format.Format_ARGB32_Premultiplied)
+    out_doc.fill(Qt.GlobalColor.transparent)
+    pd = QPainter(out_doc)
+    render_document_frame(pd, st.doc, 8.0, show_bones=False)
+    pd.end()
+
+    tb = ToolbarPanel(st)
+    sec_titles = [lbl.text() for lbl, _ws in tb._sections]
+    assert any("Text" in t for t in sec_titles), f"Expected Text & Motion section, got {sec_titles}"
+    action_keys = [k for _b, k in tb._action_buttons]
+    assert "text_styles_18" in action_keys
+    assert "text_motions_12" in action_keys
+    assert "object_motion_presets" in action_keys
+    tb.deleteLater()
+
+
+def test_actions_animation_preview_studio_and_library_live_assets() -> None:
+    from PySide6.QtCore import Qt
+    from PySide6.QtWidgets import QApplication
+    from src.core.presets.asset_motion_specs import classify_asset_motion
+    from src.core.presets.demo_actions import (
+        DEMO_ACTION_SPECS,
+        EASING_MODES,
+        evaluate_demo_pose,
+    )
+    from src.state.studio_state import StudioState
+    from src.ui.panels.assets.asset_preview_modal import AssetPreviewModal
+    from src.ui.panels.assets.library_panel import LibraryPanel
+    from src.ui.panels.rigging.actions_panel import ActionsPanel
+    from src.ui.theme import apply_theme
+
+    app = QApplication.instance() or QApplication([])
+    apply_theme(app, "dark", persist=False)
+
+    # 1) Pure-core demo pose evaluator handles all 12 actions across frames & easings
+    assert len(DEMO_ACTION_SPECS) == 12
+    for spec in DEMO_ACTION_SPECS:
+        for easing in EASING_MODES:
+            for fr in (0, 15, 30, 45, 60):
+                pose = evaluate_demo_pose(spec.id, fr, easing=easing, stiffness=0.85, weight=0.6)
+                assert pose.action_id == spec.id
+                assert len(pose.head) == 2 and len(pose.hip) == 2
+
+    # 2) Actions & Animation Preview UI interaction
+    st = StudioState()
+    ap = ActionsPanel(st)
+    assert "Demo Anim" in ap._moho_cat_btns
+    ap._set_moho_cat_tab("Demo Anim")
+    assert ap._moho_actions_list.count() >= 13  # Mainline + 12 demo actions
+
+    # Click "Run" row and verify title, state, and scrubber reset/play
+    run_item = None
+    for i in range(ap._moho_actions_list.count()):
+        it = ap._moho_actions_list.item(i)
+        if it.data(Qt.ItemDataRole.UserRole) == ("Demo Anim", "run"):
+            run_item = it
+            break
+    assert run_item is not None
+    ap._on_moho_action_clicked(run_item)
+    snap = ap._preview_pane.get_state_snapshot()
+    assert snap["action_id"] == "run"
+    assert "Run" in snap["title"]
+    assert snap["playing"] is True
+    assert snap["frame"] == 0
+
+    # Toggles & parameters dynamically update preview
+    ap._preview_pane._bones_btn.setChecked(False)
+    ap._preview_pane._onion_btn.setChecked(True)
+    ap._preview_pane._grid_btn.setChecked(False)
+    ap._preview_pane._settings_btn.setChecked(False)
+    ap._preview_pane._params_panel._speed_slider.setValue(25)  # 2.5x
+    ap._preview_pane._params_panel._easing_combo.setCurrentText("Bounce")
+    ap._preview_pane.set_frame(30)
+    snap2 = ap._preview_pane.get_state_snapshot()
+    assert snap2["show_bones"] is False
+    assert snap2["onion_skin"] is True
+    assert snap2["show_grid"] is False
+    assert snap2["params_visible"] is False
+    assert abs(snap2["speed"] - 2.5) < 1e-6
+    assert snap2["frame"] == 30
+    ap._preview_pane.pause_playback()
+    ap.deleteLater()
+
+    # 3) Library — Live Animated Assets UI & Inspector Modal
+    lp = LibraryPanel(st)
+    assert set(lp._tab_btns.keys()) == {"all_assets", "trees", "3d_scenes", "animated"}
+    assert [lp._speed_combo.itemText(i) for i in range(lp._speed_combo.count())] == ["0.5x", "1x", "2x"]
+    assert lp._play_all_btn.text() == "Pause All"
+    lp._play_all_btn.setChecked(False)
+    lp._toggle_play_all()
+    assert lp._play_all_btn.text() == "Play All"
+
+    lp._speed_combo.setCurrentText("2x")
+    assert abs(lp._global_speed - 2.0) < 1e-6
+
+    lp._set_category_tab("trees")
+    assert len(lp._cards) >= 10
+    assert all(c.spec is not None and c.spec.category == "trees" for c in lp._cards)
+
+    lp._set_category_tab("3d_scenes")
+    assert len(lp._cards) >= 5
+    assert all(c.spec is not None and c.spec.category == "3d_scenes" for c in lp._cards)
+
+    lp._set_category_tab("animated")
+    assert len(lp._cards) >= 15
+    assert all(c.spec is not None for c in lp._cards)
+
+    lp._compact_btn.setChecked(True)
+    lp._tags_btn.setChecked(True)
+    lp._on_card_clicked(lp._cards[0].key)
+    assert "Selected: 1" in lp._selected_lbl.text()
+
+    # Verify search filters Khmer / English / tags cleanly
+    lp._set_category_tab("all_assets")
+    lp._search_edit.setText("banyan")
+    assert any("banyan" in c.key for c in lp._cards)
+
+    # Motion Inspector Modal: backgrounds, fine speed slider (0.2x - 3.0x), Copy CSS Keyframes
+    banyan_spec = classify_asset_motion("cine_tree_banyan", "Ancient Banyan")
+    assert banyan_spec is not None and banyan_spec.badge == "LIVE"
+    dlg = AssetPreviewModal("cine_tree_banyan", "Ancient Banyan", banyan_spec)
+    assert dlg._speed_slider.minimum() == 2 and dlg._speed_slider.maximum() == 30
+    dlg._speed_slider.setValue(22)
+    assert dlg._speed_lbl.text() == "2.2x"
+    for mode in ("Dark", "3D Grid", "Sky Day", "Sunset", "Night"):
+        dlg._set_background(mode)
+        assert dlg._bg_btns[mode].isChecked()
+    dlg._copy_css()
+    assert "@keyframes rootSway" in QApplication.clipboard().text()
+    dlg.reject()
+    dlg.deleteLater()
+    lp.deleteLater()
+

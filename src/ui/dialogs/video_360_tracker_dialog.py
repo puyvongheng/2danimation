@@ -7,7 +7,7 @@ import tempfile
 from pathlib import Path
 
 import numpy as np
-from PySide6.QtCore import Qt, QPointF
+from PySide6.QtCore import QPointF, QSize, Qt
 from PySide6.QtGui import QColor, QImage, QMouseEvent, QPainter, QPen
 from PySide6.QtWidgets import (
     QCheckBox,
@@ -32,6 +32,7 @@ from src.core.rigging.video_tracker_360 import (
     track_equirect_frames_360,
 )
 from src.state.studio_state import StudioState
+from src.ui.modern_icons import make_studio_icon
 
 
 class _Preview360Canvas(QWidget):
@@ -101,8 +102,12 @@ class Video360TrackerDialog(QDialog):
         # Step 1: Video input
         in_row = QHBoxLayout()
         load_btn = QPushButton("Load 360° Video...")
+        load_btn.setIcon(make_studio_icon("file_import", size=14))
+        load_btn.setIconSize(QSize(14, 14))
         load_btn.clicked.connect(self._load_video_file)
         demo_btn = QPushButton("360° Table Demo")
+        demo_btn.setIcon(make_studio_icon("globe", size=14))
+        demo_btn.setIconSize(QSize(14, 14))
         demo_btn.clicked.connect(self._load_demo_360)
         self._path_lbl = QLabel("No 360° video loaded — click 'Load 360° Video...' or '360° Table Demo'")
         in_row.addWidget(load_btn)
@@ -149,11 +154,17 @@ class Video360TrackerDialog(QDialog):
         # Action buttons
         btn_row = QHBoxLayout()
         self._track_btn = QPushButton("1. Track 360° Table Surface")
+        self._track_btn.setIcon(make_studio_icon("target", size=14))
+        self._track_btn.setIconSize(QSize(14, 14))
         self._track_btn.clicked.connect(self._run_tracking)
         self._apply_btn = QPushButton("2. Apply Track to 2D Cartoon")
+        self._apply_btn.setIcon(make_studio_icon("check", size=14))
+        self._apply_btn.setIconSize(QSize(14, 14))
         self._apply_btn.setEnabled(False)
         self._apply_btn.clicked.connect(self._apply_to_scene)
         close_btn = QPushButton("Close")
+        close_btn.setIcon(make_studio_icon("close", size=14))
+        close_btn.setIconSize(QSize(14, 14))
         close_btn.clicked.connect(self.reject)
         btn_row.addWidget(self._track_btn)
         btn_row.addWidget(self._apply_btn)
@@ -289,37 +300,39 @@ class Video360TrackerDialog(QDialog):
         add_shadow = self._shadow_chk.isChecked()
         face_cam = self._face_cam_chk.isChecked()
 
-        self._state.begin_undo_transaction("Apply 360° Video Tracking")
-        if self._video_path and os.path.exists(self._video_path):
-            has_vid = any(isinstance(l, VideoLayer) and l.video_path == self._video_path for l in doc.layers)
-            if not has_vid:
-                vlyr = VideoLayer(name=f"360° {Path(self._video_path).stem}", video_path=self._video_path)
-                doc.layers.insert(0, vlyr)
+        own_tx = self._state.begin_undo_transaction("Apply 360° Video Tracking")
+        try:
+            if self._video_path and os.path.exists(self._video_path):
+                has_vid = any(isinstance(l, VideoLayer) and l.video_path == self._video_path for l in doc.layers)
+                if not has_vid:
+                    vlyr = VideoLayer(name=f"360° {Path(self._video_path).stem}", video_path=self._video_path)
+                    doc.layers.insert(0, vlyr)
 
-        if target is not None:
-            target.face_camera = face_cam
-            if add_shadow:
-                target.drop_shadow = True
-                target.perspective_shadow = True
-                target.shadow_offset = 12.0
-                target.shadow_blur = 14.0
-                target.shadow_opacity = 0.45
-            for tf in self._tracked:
-                f = tf.frame_idx
-                target.tracks["x"].set_keyframe(f, tf.stage_x, InterpolationType.LINEAR)
-                target.tracks["y"].set_keyframe(f, tf.stage_y, InterpolationType.LINEAR)
-                target.tracks["scale_x"].set_keyframe(f, tf.scale_factor, InterpolationType.LINEAR)
-                target.tracks["scale_y"].set_keyframe(f, tf.scale_factor, InterpolationType.LINEAR)
-                target.tracks["rotate_y"].set_keyframe(f, tf.rotate_y_deg, InterpolationType.LINEAR)
+            if target is not None:
+                target.face_camera = face_cam
+                if add_shadow:
+                    target.drop_shadow = True
+                    target.perspective_shadow = True
+                    target.shadow_offset = 12.0
+                    target.shadow_blur = 14.0
+                    target.shadow_opacity = 0.45
+                for tf in self._tracked:
+                    f = tf.frame_idx
+                    target.tracks["x"].set_keyframe(f, tf.stage_x, InterpolationType.LINEAR)
+                    target.tracks["y"].set_keyframe(f, tf.stage_y, InterpolationType.LINEAR)
+                    target.tracks["scale_x"].set_keyframe(f, tf.scale_factor, InterpolationType.LINEAR)
+                    target.tracks["scale_y"].set_keyframe(f, tf.scale_factor, InterpolationType.LINEAR)
+                    target.tracks["rotate_y"].set_keyframe(f, tf.rotate_y_deg, InterpolationType.LINEAR)
 
-        if reframe:
-            for tf in self._tracked:
-                f = tf.frame_idx
-                doc.camera_tracks["pan_3d"].set_keyframe(f, tf.yaw_deg, InterpolationType.LINEAR)
-                doc.camera_tracks["tilt_3d"].set_keyframe(f, tf.pitch_deg, InterpolationType.LINEAR)
-                doc.camera_tracks["rotation"].set_keyframe(f, tf.roll_deg, InterpolationType.LINEAR)
-
-        self._state.commit_undo_transaction()
+            if reframe:
+                for tf in self._tracked:
+                    f = tf.frame_idx
+                    doc.camera_tracks["pan_3d"].set_keyframe(f, tf.yaw_deg, InterpolationType.LINEAR)
+                    doc.camera_tracks["tilt_3d"].set_keyframe(f, tf.pitch_deg, InterpolationType.LINEAR)
+                    doc.camera_tracks["rotation"].set_keyframe(f, tf.roll_deg, InterpolationType.LINEAR)
+        finally:
+            if own_tx:
+                self._state.commit_undo_transaction()
         self._state.document_changed.emit()
         self._state.scene_dirty.emit()
         self._status_lbl.setText(f"Applied {len(self._tracked)} tracked keyframes to scene!")

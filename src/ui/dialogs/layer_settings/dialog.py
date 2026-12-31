@@ -213,6 +213,7 @@ class LayerSettingsDialog(QDialog):
             "premultiplied_alpha", "toon_effect", "toon_edge_level", "toon_gray_level",
             "toon_black_level", "toon_saturation", "toon_lightness", "toon_quantization",
             "curver_layer_id", "flip_h", "flip_v", "auto_shading_threshold", "comp_noise", "pixelation",
+            "art_style", "art_style_strength", "art_style_scale", "art_style_animate", "art_style_interval", "art_noise_color",
             "particles_on", "evenly_spaced", "orient_particles", "static_mode", "tile_mode", "tile_margin", "depth_sort", "randomize_phase",
             "particle_count", "lifetime", "emitter_width", "emitter_height", "emitter_depth", "z_spread",
             "velocity", "velocity_spread", "damping", "direction", "spread",
@@ -307,6 +308,7 @@ class LayerSettingsDialog(QDialog):
             _anim_keys = (
                 "visible", "layer_blur", "blend_mode", "flip_h", "flip_v",
                 "auto_shading_threshold", "comp_noise", "pixelation",
+                "art_style", "art_style_strength", "art_style_scale", "art_style_animate", "art_style_interval", "art_noise_color",
                 "drop_shadow", "shadow_offset", "shadow_blur", "shadow_color", "shadow_direction", "shadow_opacity",
                 "shading_enabled", "shading_offset", "shading_blur", "shading_color", "shading_direction", "shading_contraction",
                 "outline_enabled", "outline_width", "outline_color", "outline_opacity",

@@ -207,7 +207,12 @@ class ToolbarPanel(QWidget):
                 _make_tool_btn(ToolType.SHEAR_POINTS, "Shear Points — Skew points horizontally/vertically"),
                 _make_tool_btn(ToolType.BEND_POINTS, "Bend Points — Bend vector points in an arc"),
                 _make_tool_btn(ToolType.NOISE, "Noise — Jitter/roughen vector lines and points"),
-                _make_tool_btn(ToolType.TEXT, "Text Tool — Click on Stage to add Khmer / English Text"),
+            ]),
+            (_section_header("Text & Motion", "text"), [
+                _make_tool_btn(ToolType.TEXT, "Text Tool (T) — Click on Stage to add Khmer / English Text"),
+                _make_action_btn("text_styles_18", "Video Text Styles (18) — 3D Gold, Neon, CapCut Box, Comic, Glass, Chrome...", lambda: self._open_text_styles_dialog(0)),
+                _make_action_btn("text_motions_12", "Live Pop-In Motions (16) — Elastic, Pop Bounce, Slam, Whip, Flip 3D, Spin...", lambda: self._open_text_styles_dialog(1)),
+                _make_action_btn("object_motion_presets", "100 Studio Motions Library (1–100) — Entrances, Exits, Camera, Cartoon, Particles, Weather, Glitch, Loops, UI", lambda: self._open_text_styles_dialog(2)),
             ]),
             (_section_header("Fill", "fill"), [
                 _make_tool_btn(ToolType.SELECT_SHAPE, "Select Shape (Q) — Click shape to select Fill/Stroke", "Q"),
@@ -711,6 +716,21 @@ class ToolbarPanel(QWidget):
         from src.ui.dialogs.video_360_tracker_dialog import Video360TrackerDialog
         dlg = Video360TrackerDialog(self._state, self.window() or self)
         dlg.exec()
+
+    def _open_text_styles_dialog(self, initial_tab: int = 0) -> None:
+        from src.core.model.layers import TextLayer
+        from src.ui.dialogs.text_styles_dialog import TextStylesDialog
+        sel = self._state.get_selected_layer()
+        dlg = TextStylesDialog(
+            self._state,
+            sel if isinstance(sel, TextLayer) else None,
+            self.window() or self,
+            initial_tab=initial_tab,
+        )
+        dlg.exec()
+
+    def _open_object_motion_presets_dialog(self) -> None:
+        self._open_text_styles_dialog(initial_tab=1)
 
     def _open_unlimited_svg_dialog(self) -> None:
         from src.ui.dialogs.unlimited_svg_dialog import UnlimitedSvgDialog

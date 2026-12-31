@@ -6,6 +6,7 @@ from PySide6.QtCore import QSize, Qt
 from PySide6.QtWidgets import (
     QCheckBox,
     QFileDialog,
+    QFrame,
     QHBoxLayout,
     QInputDialog,
     QLabel,
@@ -16,6 +17,7 @@ from PySide6.QtWidgets import (
     QMessageBox,
     QPushButton,
     QScrollArea,
+    QSplitter,
     QVBoxLayout,
     QWidget,
 )
@@ -35,28 +37,37 @@ from src.core.rigging.actions import (
     list_saved_actions,
     save_action_file,
 )
+from src.core.presets.demo_actions import DEMO_ACTION_MAP, DEMO_ACTION_SPECS
 from src.core.rigging.expressions import EXPRESSION_LIBRARY, apply_expression_to_bone_layer
 from src.core.rigging.turnaround import TURNAROUND_VIEWS, apply_turnaround_view
 from src.state.studio_state import StudioState
+from src.ui.panels.rigging.action_preview_pane import ActionPreviewPane
+from src.ui.panels.rigging.action_row_delegate import ActionRowDelegate
 
 
 class ActionsPanel(QWidget):
-    """Reusable character Actions & Facial Expressions/Effects library."""
+    """Actions & Animation Preview studio window (Left library + Center live preview + Right inspector)."""
 
     def __init__(self, state: StudioState, parent: QWidget | None = None) -> None:
         super().__init__(parent)
         self._state = state
+        self._preview_action_id: str = "walk"
 
-        outer = QVBoxLayout(self)
-        outer.setContentsMargins(2, 2, 2, 2)
-        outer.setSpacing(2)
-        scroll = QScrollArea()
-        scroll.setWidgetResizable(True)
-        scroll.setFrameShape(QScrollArea.Shape.NoFrame)
-        content = QWidget()
-        layout = QVBoxLayout(content)
-        layout.setContentsMargins(4, 4, 4, 4)
-        layout.setSpacing(4)
+        outer = QHBoxLayout(self)
+        outer.setContentsMargins(0, 0, 0, 0)
+        outer.setSpacing(0)
+
+        self._splitter = QSplitter(Qt.Orientation.Horizontal, self)
+        self._splitter.setHandleWidth(2)
+        outer.addWidget(self._splitter)
+
+        self._left_pane = QFrame()
+        self._left_pane.setObjectName("ActionsLeftPane")
+        self._left_pane.setMinimumWidth(250)
+        self._left_pane.setMaximumWidth(400)
+        layout = QVBoxLayout(self._left_pane)
+        layout.setContentsMargins(6, 6, 6, 6)
+        layout.setSpacing(5)
 
         from src.ui.icons import make_action_icon, make_tool_icon
         from src.ui.modern_icons import make_studio_icon
@@ -104,21 +115,25 @@ class ActionsPanel(QWidget):
         self._moho_cat_btns: dict[str, QPushButton] = {}
         cat_row = QHBoxLayout()
         cat_row.setContentsMargins(0, 0, 0, 0)
-        cat_row.setSpacing(1)
-        for cname in ("All", "Regular", "Morphs", "Smart Bones"):
+        cat_row.setSpacing(2)
+        for cname in ("All", "Regular", "Morphs", "Smart Bones", "Demo Anim"):
             cb = QPushButton(cname)
             cb.setCheckable(True)
             cb.setChecked(cname == "All")
+            cb.setMinimumWidth(0)
             cb.clicked.connect(lambda _c=False, k=cname: self._set_moho_cat_tab(k))
             self._moho_cat_btns[cname] = cb
             cat_row.addWidget(cb)
-        self.apply_theme_styles()
-        cat_row.addStretch()
         layout.addLayout(cat_row)
 
         self._moho_actions_list = QListWidget()
+        self._moho_actions_list.setObjectName("ActionsLibraryList")
+        self._moho_actions_list.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
+        self._moho_actions_list.setMouseTracking(True)
+        self._moho_actions_list.setItemDelegate(ActionRowDelegate(self._moho_actions_list))
         self._moho_actions_list.setContextMenuPolicy(Qt.ContextMenuPolicy.CustomContextMenu)
         self._moho_actions_list.customContextMenuRequested.connect(self._show_moho_context_menu)
+        self._moho_actions_list.itemClicked.connect(self._on_moho_action_clicked)
         self._moho_actions_list.itemDoubleClicked.connect(self._on_moho_action_activated)
         layout.addWidget(self._moho_actions_list, stretch=1)
 
@@ -327,27 +342,53 @@ class ActionsPanel(QWidget):
         layout.addWidget(sec_sb)
         for extra_sec in (sec_actions, sec_saved, sec_expr, sec_turn, sec_loop, sec_sb):
             extra_sec.setVisible(False)
-        scroll.setWidget(content)
-        outer.addWidget(scroll)
+
+        self._preview_pane = ActionPreviewPane(self)
+        self._preview_pane.apply_requested.connect(self._apply_demo_action_to_rig)
+
+        self._splitter.addWidget(self._left_pane)
+        self._splitter.addWidget(self._preview_pane)
+        self._splitter.setStretchFactor(0, 0)
+        self._splitter.setStretchFactor(1, 1)
+        self._splitter.setSizes([310, 810])
 
         self._state.selection_changed.connect(self._refresh_smart_bones)
         self._state.document_changed.connect(self._refresh_smart_bones)
         self._state.selection_changed.connect(self._refresh_moho_actions)
         self._state.document_changed.connect(self._refresh_moho_actions)
+        self.apply_theme_styles()
         self._refresh_smart_bones()
         self._refresh_moho_actions()
 
     def apply_theme_styles(self) -> None:
         from src.ui.theme import is_light_mode
         light = is_light_mode()
-        chk_bg = "#DBEAFE" if light else "#2A303C"
-        chk_fg = "#1E3A8A" if light else "#FFFFFF"
-        css = (
-            "QPushButton { padding: 3px 7px; font-size: 11px; border-bottom: none; }"
-            f"QPushButton:checked {{ background-color: {chk_bg}; color: {chk_fg}; border-bottom: 2px solid #2563EB; font-weight: 600; }}"
+        panel_bg = "#F8FAFC" if light else "#181D26"
+        list_bg = "#FFFFFF" if light else "#151A23"
+        inp_bg = "#FFFFFF" if light else "#222936"
+        border = "#CBD5E1" if light else "#2A3240"
+        fg = "#0F172A" if light else "#E2E8F0"
+        chk_bg = "#2563EB"
+        chk_fg = "#FFFFFF"
+        if hasattr(self, "_left_pane"):
+            self._left_pane.setStyleSheet(
+                f"#ActionsLeftPane {{ background-color: {panel_bg}; border-right: 1px solid {border}; }}"
+                f"QLabel {{ color: {fg}; font-family: 'Inter', 'Kantumruy Pro', sans-serif; font-size: 11px; }}"
+                f"QCheckBox {{ color: {fg}; font-size: 11px; }}"
+                f"QLineEdit {{ background-color: {inp_bg}; color: {fg}; border: 1px solid {border}; border-radius: 4px; padding: 3px 6px; font-size: 11px; }}"
+                f"QListWidget#ActionsLibraryList {{ background-color: {list_bg}; color: {fg}; border: 1px solid {border}; border-radius: 4px; outline: none; }}"
+                f"QPushButton {{ background-color: {inp_bg}; color: {fg}; border: 1px solid {border}; border-radius: 4px; padding: 2px 5px; font-size: 11px; }}"
+                f"QPushButton:hover {{ border-color: #3B82F6; }}"
+            )
+        tab_css = (
+            f"QPushButton {{ background-color: transparent; color: {'#475569' if light else '#94A3B8'}; padding: 3px 4px; font-size: 10px; border: 1px solid transparent; border-bottom: 2px solid transparent; border-radius: 4px; }}"
+            f"QPushButton:hover {{ color: {fg}; background-color: {'#E2E8F0' if light else '#222936'}; }}"
+            f"QPushButton:checked {{ background-color: {chk_bg}; color: {chk_fg}; border-color: #3B82F6; font-weight: 600; }}"
         )
         for btn in getattr(self, "_moho_cat_btns", {}).values():
-            btn.setStyleSheet(css)
+            btn.setStyleSheet(tab_css)
+        if hasattr(self, "_preview_pane"):
+            self._preview_pane.apply_theme_styles()
 
     def refresh_icons(self) -> None:
         from src.ui.icons import make_action_icon
@@ -363,20 +404,17 @@ class ActionsPanel(QWidget):
 
     def _refresh_moho_actions(self) -> None:
         from PySide6.QtGui import QColor, QFont
-        from src.ui.icons import make_action_icon
         self._moho_actions_list.clear()
         active_sa = getattr(self._state, "editing_smart_action_id", None)
         active_act = self._active_moho_action
         is_mainline = not bool(active_sa) and active_act is None
         main_item = QListWidgetItem(("▸ " if is_mainline else "   ") + "--- Mainline ---")
         f = QFont()
-        f.setItalic(True)
-        if is_mainline:
-            f.setBold(True)
-            main_item.setBackground(QColor("#2563EB"))
-            main_item.setForeground(QColor("#FFFFFF"))
+        f.setBold(True)
         main_item.setFont(f)
         main_item.setData(Qt.ItemDataRole.UserRole, ("mainline", "mainline"))
+        main_item.setData(Qt.ItemDataRole.UserRole + 1, False)
+        main_item.setData(Qt.ItemDataRole.UserRole + 2, False)
         self._moho_actions_list.addItem(main_item)
 
         entries: list[tuple[str, str, str]] = []
@@ -390,6 +428,15 @@ class ActionsPanel(QWidget):
                 entries.append(("Regular", label, action_id))
             for expr_id, expr_lbl in EXPRESSION_LIBRARY:
                 entries.append(("Morphs", expr_lbl, expr_id))
+        else:
+            # Always keep the 12 core demo actions browsable even before adding a rig.
+            for spec in DEMO_ACTION_SPECS:
+                entries.append(("Demo Anim", spec.label, spec.id))
+
+        if bl is not None:
+            for spec in DEMO_ACTION_SPECS:
+                entries.append(("Demo Anim", spec.label, spec.id))
+
         for name, _path, _data in list_saved_actions():
             if not name.startswith("Template_"):
                 entries.append(("Regular", name, name))
@@ -400,35 +447,77 @@ class ActionsPanel(QWidget):
 
         flt = self._moho_filter_edit.text().strip().lower()
         cat = self._moho_cat_tab
-        filtered = [
-            e for e in entries
-            if (cat == "All" or e[0] == cat) and (not flt or flt in e[1].lower() or flt in e[2].lower())
-        ]
+        # On "All" tab keep Demo Anim rows crisp without duplicating identical Regular demo ids
+        demo_seen: set[str] = set()
+        filtered: list[tuple[str, str, str]] = []
+        for ecat, label, eid in entries:
+            if cat == "All":
+                if ecat == "Demo Anim":
+                    continue
+                if ecat == "Regular" and eid in DEMO_ACTION_MAP:
+                    demo_seen.add(eid)
+            elif ecat != cat:
+                continue
+            if flt and (flt not in label.lower() and flt not in eid.lower()):
+                continue
+            filtered.append((ecat, label, eid))
+
         if self._moho_sort_chk.isChecked():
             filtered.sort(key=lambda e: e[1].lower())
 
         first_bone_match: QListWidgetItem | None = None
         for ecat, label, eid in filtered:
-            is_act = (ecat == "Smart Bones" and active_sa == eid) or (active_act == (ecat, eid))
+            is_preview_active = (eid in DEMO_ACTION_MAP) and (eid == self._preview_action_id) and (active_sa is None)
+            is_act = (ecat == "Smart Bones" and active_sa == eid) or (active_act == (ecat, eid)) or is_preview_active
             is_bone_match = ecat == "Smart Bones" and sa_bone_map.get(eid) in sel_bids
-            prefix = "▸ " if is_act else "   "
-            ic_kind = "layer_bone" if ecat == "Smart Bones" else ("layer_motion" if ecat == "Morphs" else "play")
-            it = QListWidgetItem(make_action_icon(ic_kind), f"{prefix}{label}")
+            it = QListWidgetItem(label)
+            it.setData(Qt.ItemDataRole.UserRole, (ecat, eid))
+            it.setData(Qt.ItemDataRole.UserRole + 1, bool(is_act))
+            it.setData(Qt.ItemDataRole.UserRole + 2, bool(is_bone_match))
             if is_act:
                 it.setBackground(QColor("#2563EB"))
                 it.setForeground(QColor("#FFFFFF"))
-                af = QFont()
-                af.setBold(True)
-                it.setFont(af)
             elif is_bone_match:
-                it.setBackground(QColor("#1E3A5F"))
-                it.setForeground(QColor("#ECFEFF"))
                 if first_bone_match is None:
                     first_bone_match = it
-            it.setData(Qt.ItemDataRole.UserRole, (ecat, eid))
             self._moho_actions_list.addItem(it)
+            if is_act:
+                self._moho_actions_list.setCurrentItem(it)
         if first_bone_match is not None:
             self._moho_actions_list.scrollToItem(first_bone_match)
+
+    def _on_moho_action_clicked(self, item: QListWidgetItem) -> None:
+        """Single-click updates the live preview stage, header title, and blue active highlight."""
+        data = item.data(Qt.ItemDataRole.UserRole)
+        if not data:
+            return
+        cat, eid = data
+        if cat == "mainline":
+            return
+        label = str(item.data(Qt.ItemDataRole.DisplayRole) or "").lstrip("▸ ").strip()
+        if eid in DEMO_ACTION_MAP:
+            self._preview_action_id = eid
+            self._preview_pane.set_action(eid, label_override=label, reset_and_play=True)
+            # Repaint active highlight badges without rebuilding the whole list
+            for i in range(self._moho_actions_list.count()):
+                it = self._moho_actions_list.item(i)
+                it_data = it.data(Qt.ItemDataRole.UserRole) or ("", "")
+                it.setData(Qt.ItemDataRole.UserRole + 1, it_data[1] == eid and it_data[0] != "mainline")
+            self._moho_actions_list.viewport().update()
+
+    def _apply_demo_action_to_rig(self, action_id: str) -> None:
+        bl = self._find_target_bone_layer()
+        if bl is None:
+            QMessageBox.information(self, "Actions", "No Bone Character found in the scene yet.")
+            return
+        end_f = self._end_frame_spin.value() if self._use_end_chk.isChecked() else None
+        own_tx = self._state.begin_undo_transaction(f"Apply Action: {action_id}")
+        apply_action_to_bone_layer(bl, action_id, self._state.current_frame, end_frame=end_f)
+        if own_tx:
+            self._state.commit_undo_transaction()
+        self._state.select_layer(bl.id)
+        self._state.document_changed.emit()
+        self._state.scene_dirty.emit()
 
     def _on_moho_action_activated(self, item: QListWidgetItem) -> None:
         """Double-click or Make Active: enter/inspect the Action (never inserts into Mainline)."""

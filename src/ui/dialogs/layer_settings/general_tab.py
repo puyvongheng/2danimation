@@ -10,7 +10,6 @@ from PySide6.QtWidgets import (
     QHBoxLayout,
     QLabel,
     QLineEdit,
-    QPushButton,
     QTextEdit,
     QVBoxLayout,
     QWidget,
@@ -258,6 +257,10 @@ class GeneralTab(BaseLayerSettingsTab):
             col_swatch=self.colorize_col_btn,
             blur_spin=self.blur_sp,
         )
+        for sp, val in ((self.noise_sp, int(getattr(layer, "comp_noise", 0))), (self.pix_sp, int(getattr(layer, "pixelation", 0)))):
+            sp.blockSignals(True)
+            sp.setValue(val)
+            sp.blockSignals(False)
         self.outline_w_sp.setEnabled(self.outline_on_chk.isChecked())
         for w in (self.vis_chk, self.op_sp, self.blend_cb):
             w.blockSignals(True)

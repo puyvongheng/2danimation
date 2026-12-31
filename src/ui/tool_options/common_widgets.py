@@ -25,6 +25,10 @@ class ToolOptionsWidgetsMixin:
     def _clear(self) -> None:
         self._line_width_spin = None
         self._tf_spins = None
+        self._orient_offset_spin = None
+        self._orient_dir_combo = None
+        self._orient_dir_presets = None
+        self._orient_layer_id = None
         while self._layout.count():
             item = self._layout.takeAt(0)
             w = item.widget()
@@ -90,6 +94,40 @@ class ToolOptionsWidgetsMixin:
                             sp.blockSignals(False)
                     except RuntimeError:
                         pass
+            return
+        if self._state.active_tool in (ToolType.MOTION_PATH, ToolType.MOTION_ADD_POINT):
+            off_sp = getattr(self, "_orient_offset_spin", None)
+            dir_cb = getattr(self, "_orient_dir_combo", None)
+            presets = getattr(self, "_orient_dir_presets", None)
+            lyr_o = self._state.get_selected_layer()
+            if (
+                off_sp is not None
+                and lyr_o is not None
+                and lyr_o.id == getattr(self, "_orient_layer_id", None)
+            ):
+                tr_o = lyr_o.tracks.get("orient_angle_offset")
+                cur_off = (
+                    float(evaluate_track(tr_o, float(self._state.current_frame)))
+                    if (tr_o is not None and tr_o.keyframes)
+                    else float(getattr(lyr_o, "orient_angle_offset", 0.0))
+                )
+                try:
+                    if not off_sp.hasFocus() and abs(off_sp.value() - cur_off) > 1e-3:
+                        off_sp.blockSignals(True)
+                        off_sp.setValue(cur_off)
+                        off_sp.blockSignals(False)
+                    if dir_cb is not None and presets:
+                        m_idx = next(
+                            (i for i, (_, a) in enumerate(presets) if a is not None and abs(a - cur_off) < 0.5),
+                            len(presets) - 1,
+                        )
+                        if dir_cb.currentIndex() != m_idx:
+                            dir_cb.blockSignals(True)
+                            dir_cb.setCurrentIndex(m_idx)
+                            dir_cb.blockSignals(False)
+                except RuntimeError:
+                    self._orient_offset_spin = None
+                    self._orient_dir_combo = None
             return
         spins = getattr(self, "_tf_spins", None)
         if not spins:

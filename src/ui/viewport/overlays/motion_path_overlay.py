@@ -6,10 +6,10 @@ import math
 from typing import TYPE_CHECKING
 
 from PySide6.QtCore import QPointF, QRectF, Qt
-from PySide6.QtGui import QBrush, QColor, QPainter, QPainterPath, QPen, QPolygonF
+from PySide6.QtGui import QBrush, QColor, QPainter, QPainterPath, QPen, QPolygonF, QTransform
 
-from src.core.interpolation.evaluator import evaluate_track
-from src.core.model.layers import BoneLayer, VectorLayer
+from src.core.interpolation.evaluator import evaluate_camera, evaluate_layer_transform, evaluate_track
+from src.core.model.layers import BoneLayer, Layer, VectorLayer
 from src.core.rigging.solver import solve_bone_layer_poses
 
 if TYPE_CHECKING:
@@ -52,6 +52,29 @@ class MotionPathOverlay:
         painter.drawText(rect, Qt.AlignmentFlag.AlignCenter, label)
         painter.restore()
 
+    def _motion_anchor_stage_pt(
+        self,
+        layer: Layer,
+        frame: float,
+        base_local_c: QPointF | None = None,
+    ) -> QPointF:
+        """Return the exact motion trajectory anchor point without self-rotation/Auto-Orient distortion."""
+        vp = self._vp
+        tf = evaluate_layer_transform(layer, frame)
+        ox = float(getattr(layer, "origin_x", 0.0))
+        oy = float(getattr(layer, "origin_y", 0.0))
+        pqtf = vp._get_parent_world_qtransform(layer, frame)
+        chain = vp._geom.find_layer_chain(layer.id) or [layer]
+        if len(chain) == 1:
+            q_persp = vp._compute_layer_persp_qtransform(chain[0], frame)
+            if not q_persp.isIdentity():
+                pqtf = pqtf * q_persp
+        if abs(ox) > 1e-4 or abs(oy) > 1e-4:
+            return pqtf.map(QPointF(tf.x + ox, tf.y + oy))
+        if base_local_c is None:
+            base_local_c = vp._layer_local_center_offset(layer, frame)
+        return pqtf.map(QPointF(tf.x + base_local_c.x(), tf.y + base_local_c.y()))
+
     def draw_trajectory_polyline(
         self,
         painter: QPainter,
@@ -59,11 +82,12 @@ class MotionPathOverlay:
         key_frames: set[int],
         line_color: QColor,
         mk_kind: str = "layer",
+        cam_zoom: float = 1.0,
     ) -> None:
         vp = self._vp
         if len(pts) < 2:
             return
-        inv_zoom = 1.0 / max(0.1, vp._view_zoom)
+        inv_zoom = 1.0 / max(0.1, vp._view_zoom * max(0.1, cam_zoom))
         cur_f = int(vp._state.current_frame)
         past_col = QColor("#38BDF8") if mk_kind == "layer" else QColor("#A78BFA")
         future_col = line_color
@@ -212,6 +236,31 @@ class MotionPathOverlay:
         if layer is None or not layer.visible:
             return
 
+        doc = vp._state.doc
+        cam = evaluate_camera(doc, float(vp._state.current_frame))
+        cam_zoom = max(0.1, float(cam.zoom))
+        cx_doc, cy_doc = doc.width / 2.0, doc.height / 2.0
+        cam_qtf = QTransform()
+        cam_qtf.translate(cx_doc, cy_doc)
+        cam_qtf.scale(cam.zoom, cam.zoom)
+        cam_qtf.rotate(-cam.rotation)
+        cam_qtf.translate(-cx_doc - cam.x, -cy_doc - cam.y)
+        painter.save()
+        painter.setTransform(cam_qtf, True)
+        try:
+            self._draw_motion_path_inner(painter, layer, cam_qtf, cam_zoom)
+        finally:
+            painter.restore()
+
+    def _draw_motion_path_inner(
+        self,
+        painter: QPainter,
+        layer: Layer,
+        cam_qtf: QTransform,
+        cam_zoom: float,
+    ) -> None:
+        vp = self._vp
+
         tf_frames = {
             kf.frame
             for tr in (layer.tracks.get("x"), layer.tracks.get("y"), layer.tracks.get("z"))
@@ -250,32 +299,28 @@ class MotionPathOverlay:
                 round(float(getattr(st_obj, "view_3d_explode", 0.0)), 3),
                 cam_sig,
             )
+            base_local_c = vp._layer_local_center_offset(layer, float(f0))
             cache_key = (
                 layer.id,
                 st_obj.selected_path_idx,
                 len(all_frames),
                 f0,
                 f1,
-                tuple((kf.frame, kf.value) for kf in tr_x_chk.keyframes) if tr_x_chk else (),
-                tuple((kf.frame, kf.value) for kf in tr_y_chk.keyframes) if tr_y_chk else (),
+                tuple((kf.frame, kf.value, kf.interpolation.value if hasattr(kf.interpolation, "value") else str(kf.interpolation)) for kf in tr_x_chk.keyframes) if tr_x_chk else (),
+                tuple((kf.frame, kf.value, kf.interpolation.value if hasattr(kf.interpolation, "value") else str(kf.interpolation)) for kf in tr_y_chk.keyframes) if tr_y_chk else (),
                 round(float(tr_z_chk.default_value), 2) if tr_z_chk else 0.0,
                 tuple((kf.frame, kf.value) for kf in tr_z_chk.keyframes) if tr_z_chk else (),
                 tuple(sorted((getattr(layer, "motion_handles", {}) or {}).items())),
                 tuple(sorted((getattr(layer, "motion_timing", {}) or {}).items())),
-                bool(getattr(layer, "orient_to_motion_path", False)),
-                round(float(getattr(layer, "orient_angle_offset", 0.0)), 2),
                 round(float(getattr(layer, "origin_x", 0.0)), 2),
                 round(float(getattr(layer, "origin_y", 0.0)), 2),
                 len(getattr(layer, "children", []) or ()),
-                vp._layer_local_center_offset(layer, float(f0)).x(),
-                vp._layer_local_center_offset(layer, float(f0)).y(),
+                round(base_local_c.x(), 2),
+                round(base_local_c.y(), 2),
                 v3d_sig,
             )
             if getattr(vp, "_motion_cache_key", None) == cache_key:
                 pts, c_samples, c_x_pts, c_key_pts = vp._motion_cache_data
-                vp._motion_path_samples.extend(c_samples)
-                vp._motion_x_pts.extend(c_x_pts)
-                vp._motion_key_pts.extend(c_key_pts)
             else:
                 sample_frames = sorted(set(range(f0, f1 + 1, step)) | set(all_frames))
                 pts = []
@@ -284,12 +329,7 @@ class MotionPathOverlay:
                 c_key_pts = []
                 for f in sample_frames:
                     ff = float(f)
-                    qtf = vp._get_layer_world_qtransform(layer, ff)
-                    local_c = vp._layer_local_center_offset(layer, ff)
-                    center_pt = qtf.map(local_c)
-                    if center_pt is None:
-                        b = vp._compute_layer_bounds(layer, ff)
-                        center_pt = b.center() if b is not None else qtf.map(QPointF(0.0, 0.0))
+                    center_pt = self._motion_anchor_stage_pt(layer, ff, base_local_c=base_local_c)
                     pts.append((f, center_pt))
                     if len(sorted_tf) >= 2:
                         seg_f0, seg_f1 = sorted_tf[0], sorted_tf[-1]
@@ -304,14 +344,20 @@ class MotionPathOverlay:
                         c_key_pts.append(("layer", f, center_pt))
                 vp._motion_cache_key = cache_key
                 vp._motion_cache_data = (pts, c_samples, c_x_pts, c_key_pts)
+            cam_ident = cam_qtf.isIdentity()
+            if cam_ident:
                 vp._motion_path_samples.extend(c_samples)
                 vp._motion_x_pts.extend(c_x_pts)
                 vp._motion_key_pts.extend(c_key_pts)
-            self.draw_trajectory_polyline(painter, pts, set(all_frames), QColor("#34D399"), mk_kind="layer")
+            else:
+                vp._motion_path_samples.extend((s0, s1, f, cam_qtf.map(p)) for s0, s1, f, p in c_samples)
+                vp._motion_x_pts.extend((mk, s0, s1, f, cam_qtf.map(p)) for mk, s0, s1, f, p in c_x_pts)
+                vp._motion_key_pts.extend((mk, f, cam_qtf.map(p)) for mk, f, p in c_key_pts)
+            self.draw_trajectory_polyline(painter, pts, set(all_frames), QColor("#34D399"), mk_kind="layer", cam_zoom=cam_zoom)
 
             # Modern Bezier motion tangent handles (haloed dashed line + diamond tips!)
             if len(sorted_tf) >= 2 and getattr(layer, "motion_handles", None):
-                inv_zoom = 1.0 / max(0.1, vp._view_zoom)
+                inv_zoom = 1.0 / max(0.1, vp._view_zoom * cam_zoom)
                 tr_x = layer.tracks.get("x")
                 tr_y = layer.tracks.get("y")
                 painter.save()
@@ -332,10 +378,8 @@ class MotionPathOverlay:
                     y0 = float(evaluate_track(tr_y, float(sf0))) if tr_y else 0.0
                     x1 = float(evaluate_track(tr_x, float(sf1))) if tr_x else 0.0
                     y1 = float(evaluate_track(tr_y, float(sf1))) if tr_y else 0.0
-                    q0 = vp._get_layer_world_qtransform(layer, float(sf0))
-                    q1 = vp._get_layer_world_qtransform(layer, float(sf1))
-                    c0 = q0.map(vp._layer_local_center_offset(layer, float(sf0)))
-                    c1 = q1.map(vp._layer_local_center_offset(layer, float(sf1)))
+                    c0 = self._motion_anchor_stage_pt(layer, float(sf0), base_local_c=base_local_c)
+                    c1 = self._motion_anchor_stage_pt(layer, float(sf1), base_local_c=base_local_c)
                     chain_m = vp._geom.find_layer_chain(layer.id) or [layer]
                     pq0 = vp._get_parent_world_qtransform(layer, float(sf0))
                     pq1 = vp._get_parent_world_qtransform(layer, float(sf1))
@@ -356,8 +400,8 @@ class MotionPathOverlay:
                     painter.setBrush(QBrush(QColor("#38BDF8")))
                     painter.drawPolygon(self._diamond(h0_pt, hr))
                     painter.drawPolygon(self._diamond(h1_pt, hr))
-                    vp._motion_handle_pts.append((sf0, sf1, 0, h0_pt))
-                    vp._motion_handle_pts.append((sf0, sf1, 1, h1_pt))
+                    vp._motion_handle_pts.append((sf0, sf1, 0, h0_pt if cam_ident else cam_qtf.map(h0_pt)))
+                    vp._motion_handle_pts.append((sf0, sf1, 1, h1_pt if cam_ident else cam_qtf.map(h1_pt)))
                 painter.restore()
 
         if isinstance(layer, BoneLayer) and vp._state.selected_bone_id:
@@ -373,21 +417,23 @@ class MotionPathOverlay:
                 bstep = max(1, (bf1 - bf0) // 160)
                 bsamples = sorted(set(range(bf0, bf1 + 1, bstep)) | set(bone_frames))
                 bpts: list[tuple[int, QPointF]] = []
+                cam_ident_b = cam_qtf.isIdentity()
                 for f in bsamples:
                     ff = float(f)
                     pose = solve_bone_layer_poses(layer, ff).get(bid)
                     if pose is not None:
                         qtf = vp._get_layer_world_qtransform(layer, ff)
                         b_stage = qtf.map(QPointF(pose.tip.x, pose.tip.y))
+                        b_hit = b_stage if cam_ident_b else cam_qtf.map(b_stage)
                         bpts.append((f, b_stage))
                         seg_f0, seg_f1 = bone_frames[0], bone_frames[-1]
                         for si in range(len(bone_frames) - 1):
                             if bone_frames[si] <= f <= bone_frames[si + 1]:
                                 seg_f0, seg_f1 = bone_frames[si], bone_frames[si + 1]
                                 break
-                        vp._bone_motion_samples.append((seg_f0, seg_f1, f, b_stage))
+                        vp._bone_motion_samples.append((seg_f0, seg_f1, f, b_hit))
                         if f in bone_frames:
-                            vp._motion_key_pts.append(("bone", f, b_stage))
+                            vp._motion_key_pts.append(("bone", f, b_hit))
                         else:
-                            vp._motion_x_pts.append(("bone", seg_f0, seg_f1, f, b_stage))
-                self.draw_trajectory_polyline(painter, bpts, set(bone_frames), QColor("#F59E0B"), mk_kind="bone")
+                            vp._motion_x_pts.append(("bone", seg_f0, seg_f1, f, b_hit))
+                self.draw_trajectory_polyline(painter, bpts, set(bone_frames), QColor("#F59E0B"), mk_kind="bone", cam_zoom=cam_zoom)

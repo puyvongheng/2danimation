@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtGui import QColor, QPainter
 from PySide6.QtWidgets import (
     QComboBox,
@@ -23,6 +23,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 from src.ui.components.spinner import MathDoubleSpinBox as QDoubleSpinBox, MathSpinBox as QSpinBox
+from src.ui.modern_icons import make_studio_icon
 
 from src.core.math.vec2 import Vec2
 from src.core.model.bones import Bone
@@ -117,8 +118,12 @@ class CharacterEditorDialog(QDialog):
 
         bone_btns = QHBoxLayout()
         add_b = QPushButton("+ Add Bone")
+        add_b.setIcon(make_studio_icon("plus", size=13))
+        add_b.setIconSize(QSize(13, 13))
         add_b.clicked.connect(self._add_bone)
         del_b = QPushButton("- Delete Bone")
+        del_b.setIcon(make_studio_icon("close", size=13))
+        del_b.setIconSize(QSize(13, 13))
         del_b.clicked.connect(self._delete_bone)
         bone_btns.addWidget(add_b)
         bone_btns.addWidget(del_b)
@@ -150,6 +155,8 @@ class CharacterEditorDialog(QDialog):
         right_layout.addWidget(self._parts_tree)
 
         bind_btn = QPushButton("Auto-Bind All Vector Parts to Bones")
+        bind_btn.setIcon(make_studio_icon("bind", size=13))
+        bind_btn.setIconSize(QSize(13, 13))
         bind_btn.clicked.connect(self._auto_bind_all)
         right_layout.addWidget(bind_btn)
         splitter.addWidget(right_box)
@@ -166,8 +173,12 @@ class CharacterEditorDialog(QDialog):
         # Bottom action buttons
         bottom = QHBoxLayout()
         save_btn = QPushButton("Save Character (.anim)...")
+        save_btn.setIcon(make_studio_icon("save", size=13))
+        save_btn.setIconSize(QSize(13, 13))
         save_btn.clicked.connect(self._save_character)
         close_btn = QPushButton("Apply & Close")
+        close_btn.setIcon(make_studio_icon("check", size=13))
+        close_btn.setIconSize(QSize(13, 13))
         close_btn.clicked.connect(self._apply_and_close)
         bottom.addWidget(save_btn)
         bottom.addStretch()
@@ -227,12 +238,15 @@ class CharacterEditorDialog(QDialog):
         if row < 0 or row >= len(self._rig.bones):
             return
         bone = self._rig.bones[row]
+        own_tx = self._state.begin_undo_transaction("Edit Character Bone")
         bone.name = self._b_name.text().strip() or bone.name
         bone.parent_id = self._b_parent.currentData()
         bone.angle = self._b_angle.value()
         bone.length = self._b_length.value()
         bone.rest_length = bone.length
         bone.strength = self._b_strength.value()
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._bone_list.item(row).setText(f"{bone.name}  (len={bone.length:.0f}, ang={bone.angle:.0f}°)")
         self._preview.update()
         self._state.scene_dirty.emit()
@@ -240,8 +254,11 @@ class CharacterEditorDialog(QDialog):
     def _add_bone(self) -> None:
         row = self._bone_list.currentRow()
         parent_id = self._rig.bones[row].id if 0 <= row < len(self._rig.bones) else None
+        own_tx = self._state.begin_undo_transaction("Add Character Bone")
         b = Bone(name=f"Bone_{len(self._rig.bones) + 1}", parent_id=parent_id, position=Vec2(0, 0), angle=0.0, length=60.0)
         self._rig.bones.append(b)
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._refresh_bones()
         self._refresh_parts()
         self._state.scene_dirty.emit()
@@ -249,10 +266,13 @@ class CharacterEditorDialog(QDialog):
     def _delete_bone(self) -> None:
         row = self._bone_list.currentRow()
         if 0 <= row < len(self._rig.bones):
+            own_tx = self._state.begin_undo_transaction("Delete Character Bone")
             removed = self._rig.bones.pop(row)
             for b in self._rig.bones:
                 if b.parent_id == removed.id:
                     b.parent_id = None
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._refresh_bones()
             self._refresh_parts()
             self._state.scene_dirty.emit()
@@ -276,24 +296,33 @@ class CharacterEditorDialog(QDialog):
             self._parts_tree.setItemWidget(item, 2, combo)
 
     def _on_bind_changed(self, child, bone_id: str | None) -> None:
+        own_tx = self._state.begin_undo_transaction("Bind Character Part")
         child.bound_bone_id = bone_id
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._preview.update()
         self._state.scene_dirty.emit()
 
     def _auto_bind_all(self) -> None:
+        own_tx = self._state.begin_undo_transaction("Auto-Bind Character Rig")
         total = 0
         for child in self._rig.children:
             if isinstance(child, VectorLayer):
                 child.bound_bone_id = None
                 total += auto_bind_vector_layer_to_bones(child, self._rig)
+        if own_tx:
+            self._state.commit_undo_transaction()
         self._refresh_parts()
         self._state.scene_dirty.emit()
         QMessageBox.information(self, "Auto-Bind", f"Flexi-bound {total} vector points to bones.")
 
     def _on_char_name_changed(self) -> None:
         new_name = self._char_name_edit.text().strip()
-        if new_name:
+        if new_name and new_name != self._rig.name:
+            own_tx = self._state.begin_undo_transaction("Rename Character Rig")
             self._rig.name = new_name
+            if own_tx:
+                self._state.commit_undo_transaction()
             self._state.document_changed.emit()
 
     def _save_character(self) -> None:

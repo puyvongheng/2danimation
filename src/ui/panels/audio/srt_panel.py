@@ -276,7 +276,9 @@ class SRTPanel(QWidget):
             txt = item.text()
         else:
             return
+        before = self._state.snapshot_subtitles()
         self._state.doc.subtitles[r] = (sf, ef, txt)
+        self._state.push_subtitles_undo(before, "Edit Subtitle Cue")
         fps = max(1, int(self._state.doc.fps))
         dur_s = max(0.0, (ef - sf) / float(fps))
         t_item = self.table.item(r, 2)
@@ -290,6 +292,7 @@ class SRTPanel(QWidget):
     def _set_cue_frame(self, row: int, is_start: bool, val: int) -> None:
         if self._syncing or not (0 <= row < len(self._state.doc.subtitles)):
             return
+        before = self._state.snapshot_subtitles()
         sf, ef, txt = self._state.doc.subtitles[row]
         if is_start:
             sf = val
@@ -297,13 +300,16 @@ class SRTPanel(QWidget):
         else:
             ef = max(sf + 1, val)
         self._state.doc.subtitles[row] = (sf, ef, txt)
+        self._state.push_subtitles_undo(before, "Adjust Subtitle Timing")
         self._state.scene_dirty.emit()
 
     def _set_cue_speaker(self, row: int, char_id: str) -> None:
         if self._syncing:
             return
+        before = self._state.snapshot_subtitles()
         self._state.doc.subtitle_speakers[row] = char_id
         self._state.doc.subtitle_switches.pop(row, None)
+        self._state.push_subtitles_undo(before, "Set Subtitle Speaker")
         sw_cb = self.table.cellWidget(row, 4)
         if isinstance(sw_cb, QComboBox):
             self._populate_switch_combo(sw_cb, row, char_id)
@@ -312,16 +318,21 @@ class SRTPanel(QWidget):
     def _set_cue_switch(self, row: int, switch_id: str) -> None:
         if self._syncing:
             return
+        before = self._state.snapshot_subtitles()
         self._state.doc.subtitle_switches[row] = switch_id
+        self._state.push_subtitles_undo(before, "Set Subtitle Mouth Switch")
         self._state.scene_dirty.emit()
 
     def _set_cue_voice(self, row: int, voice_id: str) -> None:
         if self._syncing:
             return
+        before = self._state.snapshot_subtitles()
         self._state.doc.subtitle_voices[row] = voice_id
+        self._state.push_subtitles_undo(before, "Set Subtitle Voice")
 
     def _add_cue(self) -> None:
         doc = self._state.doc
+        before = self._state.snapshot_subtitles()
         sf = self._state.current_frame
         ef = min(doc.total_frames - 1, sf + max(24, doc.fps * 2))
         idx = len(doc.subtitles)
@@ -329,6 +340,7 @@ class SRTPanel(QWidget):
         sel = self._state.get_selected_layer()
         if sel is not None:
             doc.subtitle_speakers[idx] = sel.id
+        self._state.push_subtitles_undo(before, "Add Subtitle Cue")
         self._state.show_subtitles = True
         self._state.ensure_subtitle_layer()
         self.refresh()
@@ -338,6 +350,7 @@ class SRTPanel(QWidget):
         row = self.table.currentRow()
         doc = self._state.doc
         if 0 <= row < len(doc.subtitles):
+            before = self._state.snapshot_subtitles()
             doc.subtitles.pop(row)
             doc.subtitle_speakers = {
                 (k - 1 if k > row else k): v for k, v in doc.subtitle_speakers.items() if k != row
@@ -348,6 +361,7 @@ class SRTPanel(QWidget):
             doc.subtitle_switches = {
                 (k - 1 if k > row else k): v for k, v in doc.subtitle_switches.items() if k != row
             }
+            self._state.push_subtitles_undo(before, "Delete Subtitle Cue")
             self._cue_status = {
                 (k - 1 if k > row else k): v for k, v in self._cue_status.items() if k != row
             }
@@ -373,7 +387,9 @@ class SRTPanel(QWidget):
         except Exception as exc:
             QMessageBox.warning(self, "Import SRT Error", str(exc))
             return
+        before = self._state.snapshot_subtitles()
         self._state.doc.subtitles = subs
+        self._state.push_subtitles_undo(before, "Import Subtitles")
         if subs:
             self._state.doc.total_frames = max(self._state.doc.total_frames, max(ef for _, ef, _ in subs) + 24)
         self._state.show_subtitles = True

@@ -405,7 +405,7 @@ class MohoStylePanel(QWidget):
         sw_row.addWidget(QLabel("Swatches"))
         self._swatch_cb = QComboBox()
         self._swatch_cb.setFixedHeight(22)
-        res_root = Path(__file__).resolve().parents[3] / "assets" / "Resources" / "Support"
+        res_root = Path(__file__).resolve().parents[4] / "assets" / "Resources" / "Support"
         for sub in ("Common/Swatches", "Pro/Swatches"):
             sdir = res_root / sub
             if sdir.is_dir():

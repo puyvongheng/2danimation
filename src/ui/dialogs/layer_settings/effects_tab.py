@@ -5,11 +5,12 @@ from typing import Callable
 
 from PySide6.QtCore import QSize, Qt
 from PySide6.QtWidgets import (
-    QCheckBox, QComboBox, QFormLayout, QGroupBox, QHBoxLayout, QLabel,
+    QCheckBox, QComboBox, QFormLayout, QGridLayout, QGroupBox, QHBoxLayout, QLabel,
     QPushButton, QScrollArea, QVBoxLayout, QWidget,
 )
 
 from src.core.model.layers import Layer
+from src.engine.rendering.artistic_fx import ART_STYLE_CATALOG
 from src.ui.components.spinner import MathDoubleSpinBox as QDoubleSpinBox, MathSpinBox as QSpinBox
 from src.ui.dialogs.layer_settings.base_tab import BaseLayerSettingsTab
 from src.ui.dialogs.layer_settings.widgets import (
@@ -37,6 +38,8 @@ class EffectsStyleTab(BaseLayerSettingsTab):
         outer.setContentsMargins(0, 0, 0, 0)
         scroll = QScrollArea()
         scroll.setWidgetResizable(True)
+        # Compactly fit all preset rows inside the default dialog width with no horizontal scroll
+        scroll.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAsNeeded)
         body = QWidget()
         fx_l = QVBoxLayout(body)
         fx_l.setSpacing(8)
@@ -77,6 +80,114 @@ class EffectsStyleTab(BaseLayerSettingsTab):
             preset_row.addWidget(pb)
         preset_row.addStretch()
         fx_l.addWidget(preset_gb)
+
+        # Artistic Texture & Drawing Style Presets (stackable — keeps outline/shadow/glow!)
+        art_preset_gb = QGroupBox("Artistic Surface Styles (1-Click)")
+        art_grid = QGridLayout(art_preset_gb)
+        art_grid.setHorizontalSpacing(5)
+        art_grid.setVerticalSpacing(5)
+        art_preset_specs = [
+            ("fx_paper", "Paper", "ក្រដាសគ្រើម (Rough Paper)", "art_rough_paper"),
+            ("fx_canvas", "Canvas", "ក្រណាត់គំនូរ (Canvas Weave)", "art_canvas"),
+            ("fx_sketch", "Sketch", "គំនូរខ្មៅដៃ (Pencil Sketch)", "art_sketch"),
+            ("fx_hatch", "Hatch", "គំនូរប៊ិចកាត់ (Crosshatch)", "art_crosshatch"),
+            ("fx_watercolor", "Water", "ពណ៌ទឹក (Watercolor Wash)", "art_watercolor"),
+            ("fx_oil", "Oil", "គំនូរប្រេង (Oil Impasto)", "art_oil_paint"),
+            ("fx_halftone", "Dots", "កូមិកចំណុច (Comic Halftone)", "art_halftone"),
+            ("fx_charcoal", "Chalk", "ធ្យូង / ដីស (Charcoal)", "art_charcoal"),
+            ("fx_vintage", "Film", "ហ្វីលចាស់ (Vintage Film)", "art_vintage"),
+            ("fx_posterize", "Pop", "ប៉ូស្ទ័រ / ស៊ែល (Posterize)", "art_posterize"),
+            ("fx_stipple", "Ink", "ចំណុចទឹកថ្នាំ (Stipple Ink)", "art_stipple"),
+            ("fx_woodcut", "Wood", "ចម្លាក់ឈើ (Woodcut)", "art_woodcut"),
+            ("fx_pixel", "Pixel", "ភីកសែល (Pixel Retro)", "art_pixelate"),
+            ("reset", "None", "ដកស្តាយផ្ទៃចេញ (None)", "art_none"),
+        ]
+        art_btn_style = btn_style.replace("padding: 3px;", "padding: 2px 4px; font-size: 10px;")
+        self._art_preset_btns: list[QPushButton] = []
+        for idx, (ikind, short_lbl, tip_km, pid) in enumerate(art_preset_specs):
+            ab = QPushButton(short_lbl)
+            ab.setIcon(make_layer_fx_icon(ikind, 18))
+            ab.setIconSize(QSize(18, 18))
+            ab.setFixedHeight(26)
+            ab.setMinimumWidth(0)
+            ab.setToolTip(tip_km)
+            ab.setStyleSheet(art_btn_style)
+            ab.setCursor(Qt.CursorShape.PointingHandCursor)
+            ab.clicked.connect(lambda _=False, p_id=pid: on_preset(p_id))
+            self._art_preset_btns.append(ab)
+            art_grid.addWidget(ab, idx // 5, idx % 5)
+        fx_l.addWidget(art_preset_gb)
+
+        # Noise / Grain & Artistic Surface Style Controls
+        art_gb = QGroupBox("Noise / Grain & Surface Texture")
+        art_f = QFormLayout(art_gb)
+        self.art_style_cb = QComboBox()
+        self.art_style_cb.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
+        self.art_style_cb.setMinimumContentsLength(16)
+        self.art_style_cb.setMinimumWidth(140)
+        for sid, lbl_en, lbl_km, _ds, _dsc in ART_STYLE_CATALOG:
+            self.art_style_cb.addItem(f"{lbl_en} ({lbl_km})" if sid != "none" else "None (គ្មាន)", sid)
+        cur_art = str(getattr(layer, "art_style", "none") or "none").lower().strip()
+        a_idx = self.art_style_cb.findData(cur_art)
+        self.art_style_cb.setCurrentIndex(a_idx if a_idx >= 0 else 0)
+
+        self.art_str_sp = QSpinBox()
+        self.art_str_sp.setRange(0, 100)
+        self.art_str_sp.setSuffix("%")
+        self.art_str_sp.setValue(int(round(float(getattr(layer, "art_style_strength", 0.72)) * 100)))
+
+        self.art_scale_sp = QDoubleSpinBox()
+        self.art_scale_sp.setRange(0.40, 3.00)
+        self.art_scale_sp.setSingleStep(0.1)
+        self.art_scale_sp.setSuffix("×")
+        self.art_scale_sp.setValue(float(getattr(layer, "art_style_scale", 1.0)))
+
+        self.noise_sp = QSpinBox()
+        self.noise_sp.setRange(0, 255)
+        self.noise_sp.setValue(int(getattr(layer, "comp_noise", 0)))
+        self.noise_sp.setToolTip("បន្ថែម Noise / Film Grain លើតួអង្គ (0–255)")
+
+        self.noise_col_chk = QCheckBox("Color Noise")
+        self.noise_col_chk.setChecked(bool(getattr(layer, "art_noise_color", False)))
+        self.noise_col_chk.setToolTip("ប្តូរពី Noise ស-ខ្មៅ ទៅ RGB Color Noise")
+
+        self.pix_sp = QSpinBox()
+        self.pix_sp.setRange(0, 64)
+        self.pix_sp.setSuffix(" px")
+        self.pix_sp.setValue(int(getattr(layer, "pixelation", 0)))
+
+        self.art_anim_chk = QCheckBox("Animate (Boil)")
+        self.art_anim_chk.setChecked(bool(getattr(layer, "art_style_animate", False)))
+        self.art_anim_chk.setToolTip("ធ្វើឱ្យសាច់ក្រដាស/គំនូរញ័រដូចគំនូរជីវចលគូសដៃ (Hand-drawn Boil)")
+
+        self.art_int_sp = QSpinBox()
+        self.art_int_sp.setRange(1, 6)
+        self.art_int_sp.setSuffix(" fr")
+        self.art_int_sp.setValue(max(1, int(getattr(layer, "art_style_interval", 2))))
+
+        ar1 = QHBoxLayout()
+        ar1.addWidget(QLabel("Style:"))
+        ar1.addWidget(self.art_style_cb, 1)
+        ar2 = QHBoxLayout()
+        ar2.addWidget(QLabel("Strength:"))
+        ar2.addWidget(self.art_str_sp)
+        ar2.addWidget(QLabel("Scale:"))
+        ar2.addWidget(self.art_scale_sp)
+        ar2.addWidget(QLabel("Noise:"))
+        ar2.addWidget(self.noise_sp)
+        ar2.addStretch()
+        ar3 = QHBoxLayout()
+        ar3.addWidget(self.noise_col_chk)
+        ar3.addWidget(QLabel("Pixel:"))
+        ar3.addWidget(self.pix_sp)
+        ar3.addWidget(self.art_anim_chk)
+        ar3.addWidget(QLabel("Hold:"))
+        ar3.addWidget(self.art_int_sp)
+        ar3.addStretch()
+        art_f.addRow(ar1)
+        art_f.addRow(ar2)
+        art_f.addRow(ar3)
+        fx_l.addWidget(art_gb)
 
         # Fill / Color Overlay
         fill_gb = QGroupBox("Fill / Color Overlay (Tint Layer or Group)")
@@ -220,9 +331,13 @@ class EffectsStyleTab(BaseLayerSettingsTab):
         qs_row2 = QHBoxLayout()
         qs_row2.addWidget(QLabel("Offset:")); qs_row2.addWidget(self.sh_off)
         qs_row2.addWidget(QLabel("Shadow Blur:")); qs_row2.addWidget(self.sh_blur)
-        qs_row2.addWidget(QLabel("Layer Blur:")); qs_row2.addWidget(self.blur_spin)
+        qs_row2.addStretch()
+        qs_row3 = QHBoxLayout()
+        qs_row3.addWidget(QLabel("Layer Blur:")); qs_row3.addWidget(self.blur_spin)
+        qs_row3.addStretch()
         qs_f.addRow(qs_row1)
         qs_f.addRow(qs_row2)
+        qs_f.addRow(qs_row3)
         fx_l.addWidget(qs_gb)
         fx_l.addStretch()
 
@@ -242,17 +357,45 @@ class EffectsStyleTab(BaseLayerSettingsTab):
         )
         for pb in getattr(self, "_preset_btns", ()):
             pb.setStyleSheet(btn_style)
+        art_btn_style = btn_style.replace("padding: 3px;", "padding: 2px 4px; font-size: 10px;")
+        for ab in getattr(self, "_art_preset_btns", ()):
+            ab.setStyleSheet(art_btn_style)
 
     def apply_preset(self, preset: str, shadows_tab=None) -> None:
+        if preset.startswith("art_"):
+            target_id = preset[4:]
+            idx_a = self.art_style_cb.findData(target_id)
+            if idx_a >= 0:
+                self.art_style_cb.setCurrentIndex(idx_a)
+            defaults = {row[0]: (row[3], row[4]) for row in ART_STYLE_CATALOG}
+            ds, dsc = defaults.get(target_id, (0.72, 1.0))
+            if target_id == "none":
+                self.noise_sp.setValue(0)
+                self.pix_sp.setValue(0)
+                self.art_anim_chk.setChecked(False)
+            else:
+                self.art_str_sp.setValue(int(round(ds * 100)))
+                self.art_scale_sp.setValue(float(dsc))
+                if target_id == "vintage":
+                    self.noise_sp.setValue(max(self.noise_sp.value(), 18))
+                elif target_id == "rough_paper":
+                    self.noise_sp.setValue(max(self.noise_sp.value(), 10))
+                elif target_id == "charcoal":
+                    self.noise_sp.setValue(max(self.noise_sp.value(), 14))
+            return
+
         for chk in (
             self.fill_ov_on, self.grad_ov_on, self.out_on,
             self.oglow_on, self.rim_on, self.iglow_on,
-            self.shadow_on,
+            self.shadow_on, self.art_anim_chk, self.noise_col_chk,
         ):
             chk.setChecked(False)
         if shadows_tab is not None:
             shadows_tab.shading_on.setChecked(False)
         self.blur_spin.setValue(0.0)
+        self.art_style_cb.setCurrentIndex(0)
+        self.noise_sp.setValue(0)
+        self.pix_sp.setValue(0)
 
         if preset == "sticker":
             self.out_on.setChecked(True)
@@ -329,9 +472,17 @@ class EffectsStyleTab(BaseLayerSettingsTab):
         layer.shadow_blur = float(self.sh_blur.value())
         layer.shadow_opacity = self.sh_op.value() / 100.0
         layer.shadow_color = get_swatch_hex(self.sh_col_btn, "#000000")
+        layer.art_style = str(self.art_style_cb.currentData() or "none")
+        layer.art_style_strength = self.art_str_sp.value() / 100.0
+        layer.art_style_scale = float(self.art_scale_sp.value())
+        layer.art_style_animate = self.art_anim_chk.isChecked()
+        layer.art_style_interval = max(1, int(self.art_int_sp.value()))
+        layer.comp_noise = int(self.noise_sp.value())
+        layer.art_noise_color = self.noise_col_chk.isChecked()
+        layer.pixelation = int(self.pix_sp.value())
 
     def sync_from_layer(self, layer: Layer) -> None:
-        """Refresh shared outline/colorize/blur controls from *layer* when edited in GeneralTab."""
+        """Refresh shared outline/colorize/blur/noise/pixel controls from *layer* when edited in GeneralTab."""
         sync_outline_colorize_widgets(
             layer,
             out_chk=self.out_on,
@@ -341,3 +492,7 @@ class EffectsStyleTab(BaseLayerSettingsTab):
             col_swatch=self.fill_ov_col,
             blur_spin=self.blur_spin,
         )
+        for sp, val in ((self.noise_sp, int(getattr(layer, "comp_noise", 0))), (self.pix_sp, int(getattr(layer, "pixelation", 0)))):
+            sp.blockSignals(True)
+            sp.setValue(val)
+            sp.blockSignals(False)

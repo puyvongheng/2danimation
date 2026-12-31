@@ -1,13 +1,15 @@
 """Linear/Radial/Conical gradient editor panel for active vector paths."""
 from __future__ import annotations
 
+from PySide6.QtCore import QSize
 from PySide6.QtWidgets import (
-    QButtonGroup, QColorDialog, QComboBox, QFormLayout, QFrame, QHBoxLayout, QLabel, QPushButton, QScrollArea, QVBoxLayout, QWidget
+    QComboBox, QFormLayout, QFrame, QHBoxLayout, QLabel, QPushButton, QScrollArea, QVBoxLayout, QWidget
 )
 
 from src.core.model.layers import VectorLayer
 from src.state.studio_state import StudioState
 from src.ui.components.spinner import MathDoubleSpinBox as QDoubleSpinBox
+from src.ui.modern_icons import make_studio_icon
 
 
 class GradientPanel(QWidget):
@@ -49,9 +51,13 @@ class GradientPanel(QWidget):
         form.addRow("Angle:", ang_row)
 
         btn_row = QHBoxLayout()
-        self._add_stop_btn = QPushButton("+ Add Color")
+        self._add_stop_btn = QPushButton("Add Color")
+        self._add_stop_btn.setIcon(make_studio_icon("plus", size=13))
+        self._add_stop_btn.setIconSize(QSize(13, 13))
         self._add_stop_btn.clicked.connect(self._add_stop)
-        self._swap_btn = QPushButton("⇄ Reverse")
+        self._swap_btn = QPushButton("Reverse")
+        self._swap_btn.setIcon(make_studio_icon("flip_h", size=13))
+        self._swap_btn.setIconSize(QSize(13, 13))
         self._swap_btn.clicked.connect(self._swap_stops)
         btn_row.addWidget(self._add_stop_btn)
         btn_row.addWidget(self._swap_btn)
@@ -147,8 +153,11 @@ class GradientPanel(QWidget):
             rl.addWidget(cbtn, 1)
             rl.addWidget(psp)
             if len(stops) > 2:
-                rm = QPushButton("×")
-                rm.setFixedSize(20, 20)
+                rm = QPushButton()
+                rm.setIcon(make_studio_icon("trash", size=12))
+                rm.setIconSize(QSize(12, 12))
+                rm.setToolTip("Remove Stop")
+                rm.setFixedSize(22, 20)
                 rm.clicked.connect(lambda _c=False, idx=i: self._remove_stop(idx))
                 rl.addWidget(rm)
             self._stops_lay.addWidget(rw)

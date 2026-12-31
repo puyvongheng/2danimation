@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import math
 
-from PySide6.QtCore import QPointF, QRectF, Qt, Signal
+from PySide6.QtCore import QPointF, QRectF, QSize, Qt, Signal
 from PySide6.QtGui import QBrush, QColor, QFont, QLinearGradient, QPainter, QPainterPath, QPen, QPolygonF
 from PySide6.QtWidgets import (
     QCheckBox,
@@ -25,6 +25,7 @@ from PySide6.QtWidgets import (
 from src.core.model.layers import FilterLayer, ImageLayer, Layer, VideoLayer
 from src.state.studio_state import StudioState
 from src.ui.components.spinner import MathSpinBox
+from src.ui.modern_icons import make_studio_icon
 
 
 # (attr, label, icon_key, min_val, max_val)
@@ -280,6 +281,8 @@ class ColorFxDialog(QDialog):
             self._lut_cb.addItem(llbl, lid)
         self._lut_cb.currentIndexChanged.connect(lambda _i: self._set_prop("color_lut", str(self._lut_cb.currentData() or "none")))
         cube_btn = QPushButton("Load .cube...")
+        cube_btn.setIcon(make_studio_icon("file_import", size=13))
+        cube_btn.setIconSize(QSize(13, 13))
         cube_btn.clicked.connect(self._load_cube_lut)
         lut_row.addWidget(self._lut_cb, 1)
         lut_row.addWidget(cube_btn)
@@ -319,7 +322,9 @@ class ColorFxDialog(QDialog):
         self._active_spin.setFixedWidth(68)
         self._active_spin.valueChanged.connect(self._on_active_spin)
         btn_rst_one = QPushButton("Reset")
-        btn_rst_one.setFixedWidth(54)
+        btn_rst_one.setIcon(make_studio_icon("reset", size=12))
+        btn_rst_one.setIconSize(QSize(12, 12))
+        btn_rst_one.setFixedWidth(68)
         btn_rst_one.clicked.connect(self._reset_active_adjust)
         act_row.addWidget(self._active_name_lbl)
         act_row.addWidget(self._active_sld, 1)
@@ -340,9 +345,13 @@ class ColorFxDialog(QDialog):
         self._ck_col_btn.setFixedHeight(22)
         self._ck_col_btn.clicked.connect(self._pick_ck_color)
         ck_green = QPushButton("Green")
+        ck_green.setIcon(make_studio_icon("color_tag", color="#22C55E", size=12))
+        ck_green.setIconSize(QSize(12, 12))
         ck_green.setFixedHeight(22)
         ck_green.clicked.connect(lambda: self._apply_ck_color("#00B140"))
         ck_blue = QPushButton("Blue")
+        ck_blue.setIcon(make_studio_icon("color_tag", color="#3B82F6", size=12))
+        ck_blue.setIconSize(QSize(12, 12))
         ck_blue.setFixedHeight(22)
         ck_blue.clicked.connect(lambda: self._apply_ck_color("#0047BB"))
         ck_row.addWidget(self._ck_col_btn, 1)
@@ -392,7 +401,9 @@ class ColorFxDialog(QDialog):
         self._ff_spin.setFixedWidth(68)
         self._ff_spin.valueChanged.connect(self._on_ff_spin)
         btn_rst_ff = QPushButton("Reset")
-        btn_rst_ff.setFixedWidth(54)
+        btn_rst_ff.setIcon(make_studio_icon("reset", size=12))
+        btn_rst_ff.setIconSize(QSize(12, 12))
+        btn_rst_ff.setFixedWidth(68)
         btn_rst_ff.clicked.connect(self._reset_active_ff)
         ff_act_row.addWidget(self._ff_name_lbl)
         ff_act_row.addWidget(self._ff_sld, 1)
@@ -403,10 +414,16 @@ class ColorFxDialog(QDialog):
 
         bot = QHBoxLayout()
         new_flt_btn = QPushButton("+ New Filter Layer")
+        new_flt_btn.setIcon(make_studio_icon("plus", size=13))
+        new_flt_btn.setIconSize(QSize(13, 13))
         new_flt_btn.clicked.connect(self._create_filter_layer)
         reset_btn = QPushButton("Reset All")
+        reset_btn.setIcon(make_studio_icon("reset", size=13))
+        reset_btn.setIconSize(QSize(13, 13))
         reset_btn.clicked.connect(self._reset_all)
         close_btn = QPushButton("Close")
+        close_btn.setIcon(make_studio_icon("check", size=13))
+        close_btn.setIconSize(QSize(13, 13))
         close_btn.clicked.connect(self.close)
         bot.addWidget(new_flt_btn)
         bot.addWidget(reset_btn)

@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtGui import QKeySequence
 from PySide6.QtWidgets import (
     QDialog,
@@ -19,6 +19,7 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
     QWidget,
 )
+from src.ui.modern_icons import make_studio_icon
 
 
 def get_shortcuts_config_path() -> Path:
@@ -94,15 +95,21 @@ class ShortcutEditorDialog(QDialog):
 
         btn_row = QHBoxLayout()
         reset_btn = QPushButton("Clear All / Reset")
+        reset_btn.setIcon(make_studio_icon("reset", size=14))
+        reset_btn.setIconSize(QSize(14, 14))
         reset_btn.clicked.connect(self._reset_saved)
         btn_row.addWidget(reset_btn)
         btn_row.addStretch()
 
         cancel_btn = QPushButton("Cancel")
+        cancel_btn.setIcon(make_studio_icon("close", size=14))
+        cancel_btn.setIconSize(QSize(14, 14))
         cancel_btn.clicked.connect(self.reject)
         btn_row.addWidget(cancel_btn)
 
         save_btn = QPushButton("Save & Apply")
+        save_btn.setIcon(make_studio_icon("save", size=14))
+        save_btn.setIconSize(QSize(14, 14))
         save_btn.clicked.connect(self._save_and_apply)
         btn_row.addWidget(save_btn)
         layout.addLayout(btn_row)

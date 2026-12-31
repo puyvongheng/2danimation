@@ -440,7 +440,13 @@ def evaluate_layer_transform(layer: Layer, frame: float) -> Transform2D:
             if math.hypot(dx, dy) > 1e-3:
                 break
         if math.hypot(dx, dy) > 1e-3:
-            rot_val = math.degrees(math.atan2(dy, dx)) + float(getattr(layer, "orient_angle_offset", 0.0))
+            tr_off = tracks.get("orient_angle_offset")
+            off_val = (
+                float(evaluate_track(tr_off, frame))
+                if (tr_off is not None and tr_off.keyframes)
+                else float(getattr(layer, "orient_angle_offset", 0.0))
+            )
+            rot_val = math.degrees(math.atan2(dy, dx)) + off_val
 
     tz = tracks.get("z")
     trx = tracks.get("rotate_x")

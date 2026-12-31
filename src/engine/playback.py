@@ -18,6 +18,7 @@ class PlaybackController(QObject):
         self._current_frame = 0
         self._playing = False
         self._loop = True
+        self._speed = 1.0
         self._play_start_wall = 0.0
         self._play_start_frame = 0
 
@@ -32,6 +33,21 @@ class PlaybackController(QObject):
     @property
     def current_frame(self) -> int:
         return self._current_frame
+
+    @property
+    def speed(self) -> float:
+        return self._speed
+
+    def set_speed(self, speed: float) -> None:
+        new_spd = max(0.1, min(4.0, float(speed)))
+        self._speed = new_spd
+        if self._playing:
+            self._play_start_wall = time.perf_counter()
+            self._play_start_frame = self._current_frame
+
+    def stop(self) -> None:
+        self.pause()
+        self.set_frame(0)
 
     def configure(self, fps: int, total_frames: int) -> None:
         self._fps = max(1, fps)
@@ -83,7 +99,7 @@ class PlaybackController(QObject):
                 self.pause()
             return
         elapsed = max(0.0, time.perf_counter() - self._play_start_wall)
-        next_frame = self._play_start_frame + int(elapsed * self._fps)
+        next_frame = self._play_start_frame + int(elapsed * self._fps * self._speed)
         if next_frame == self._current_frame:
             return
         if next_frame >= self._total_frames:

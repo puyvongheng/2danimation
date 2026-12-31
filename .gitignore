@@ -1,10 +1,52 @@
+# Python & caches
 __pycache__/
 *.py[cod]
+*$py.class
 *.egg-info/
 .pytest_cache/
-dist/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build, PyInstaller & Release outputs
 build/
+dist/
+release_artifacts/
+*.exe
+*.zip
+*.7z
+*.msi
+SHA256SUMS.txt
+
+# Exported media, audio & temporary captures
 *.mp4
 *.webm
 *.gif
-.venv/
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.log
+*.tmp
+*.bak
+*.bak.anim
+
+# Local user projects & generated preview renders
+projects/
+mt-app-motion-10min/
+assets/scene3d_renders/
+Cartoon Rig Demo_f0*.png
+Code_Generated_Image.png
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

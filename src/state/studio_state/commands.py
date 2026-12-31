@@ -192,3 +192,57 @@ class _BgColorCommand(QUndoCommand):
 
     def undo(self) -> None:
         self._apply(self._before)
+
+
+class _SubtitlesSnapshotCommand(QUndoCommand):
+    """Lightweight Undo/Redo command for document subtitles and cue metadata."""
+
+    def __init__(self, state: StudioState, label: str, before: tuple, after: tuple) -> None:
+        super().__init__(label)
+        self._state = state
+        self._before = before
+        self._after = after
+        self._skip_first_redo = True
+
+    def _apply(self, snap: tuple) -> None:
+        subs, spk, sw, voices = snap
+        self._state.doc.subtitles = list(subs)
+        self._state.doc.subtitle_speakers = dict(spk)
+        self._state.doc.subtitle_switches = dict(sw)
+        self._state.doc.subtitle_voices = dict(voices)
+        self._state.document_changed.emit()
+        self._state.scene_dirty.emit()
+
+    def redo(self) -> None:
+        if self._skip_first_redo:
+            self._skip_first_redo = False
+            return
+        self._apply(self._after)
+
+    def undo(self) -> None:
+        self._apply(self._before)
+
+
+class _AudioTracksSnapshotCommand(QUndoCommand):
+    """Lightweight Undo/Redo command for document audio tracks."""
+
+    def __init__(self, state: StudioState, label: str, before: list, after: list) -> None:
+        super().__init__(label)
+        self._state = state
+        self._before = before
+        self._after = after
+        self._skip_first_redo = True
+
+    def _apply(self, tracks: list) -> None:
+        self._state.doc.audio_tracks = copy.deepcopy(tracks)
+        self._state.document_changed.emit()
+        self._state.scene_dirty.emit()
+
+    def redo(self) -> None:
+        if self._skip_first_redo:
+            self._skip_first_redo = False
+            return
+        self._apply(self._after)
+
+    def undo(self) -> None:
+        self._apply(self._before)

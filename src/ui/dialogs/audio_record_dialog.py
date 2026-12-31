@@ -315,14 +315,17 @@ class AudioRecordingDialog(QDialog):
             wf.writeframes(shifted.tobytes())
 
         peaks = extract_wav_peaks(dest, self._state.doc.fps)
+        before_audio = self._state.snapshot_audio_tracks()
         self._state.doc.audio_tracks.append(
             AudioTrack(
+                id=f"rec_{uuid.uuid4().hex[:6]}",
                 name=dest.name,
                 file_path=str(dest),
                 start_frame=int(self._state.current_frame),
                 waveform_peaks=peaks,
             )
         )
+        self._state.push_audio_tracks_undo(before_audio, "Add Recorded Voice")
         self._state.document_changed.emit()
         self._state.scene_dirty.emit()
         self.accept()

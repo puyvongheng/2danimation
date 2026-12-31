@@ -880,9 +880,61 @@ class ViewportGeometry:
         stem = QPointF(box.center().x(), box.top())
         return stem, QPointF(stem.x(), stem.y() - off)
 
+    def _child_local_rect_for_center(self, ch: Layer, frame: float) -> QRectF | None:
+        if isinstance(ch, VectorLayer) and ch.paths:
+            return self.vector_layer_local_rect(ch, frame)
+        if isinstance(ch, ImageLayer):
+            return self.image_layer_local_rect(ch)
+        if isinstance(ch, TextLayer):
+            from src.engine.rendering.text_renderer import compute_text_layer_local_rect
+            return compute_text_layer_local_rect(ch, frame)
+        if isinstance(ch, VideoLayer):
+            w = max(10.0, float(ch.width))
+            h = max(10.0, float(ch.height))
+            cr = getattr(ch, "crop_rect", None)
+            if cr is not None:
+                u0, v0, u1, v1 = cr
+                return QRectF(u0 * w, v0 * h, max(8.0, (u1 - u0) * w), max(8.0, (v1 - v0) * h))
+            return QRectF(0.0, 0.0, w, h)
+        if isinstance(ch, SubtitleLayer):
+            return QRectF(0.0, 0.0, max(80.0, float(ch.width)), max(32.0, float(ch.height)))
+        if isinstance(ch, ParticleLayer):
+            return self._particle_layer_local_rect(ch, frame)
+        if isinstance(ch, SwitchLayer) or (hasattr(ch, "children") and ch.children):
+            xs: list[float] = []
+            ys: list[float] = []
+            bone_poses = (
+                self.get_cached_bone_poses(ch, frame, use_rest_pose=False)
+                if isinstance(ch, BoneLayer) and ch.bones
+                else {}
+            )
+            for p in bone_poses.values():
+                xs.extend((p.origin.x, p.tip.x))
+                ys.extend((p.origin.y, p.tip.y))
+            for sub in self.visible_children_for_bounds(ch, frame):
+                sr = self._child_local_rect_for_center(sub, frame)
+                stf = evaluate_layer_transform(sub, frame)
+                sqm = QTransform()
+                if sub.bound_bone_id and sub.bound_bone_id in bone_poses:
+                    bp = bone_poses[sub.bound_bone_id]
+                    sqm.translate(bp.origin.x, bp.origin.y)
+                    sqm.rotate(bp.world_angle)
+                    sqm.scale(bp.stretch, bp.squash_y)
+                sqm.translate(stf.x + sub.origin_x, stf.y + sub.origin_y)
+                sqm.rotate(stf.rotation)
+                sqm.scale(stf.scale_x, stf.scale_y)
+                sqm.translate(-sub.origin_x, -sub.origin_y)
+                if sr is not None:
+                    for corner in (sr.topLeft(), sr.topRight(), sr.bottomLeft(), sr.bottomRight()):
+                        mp = sqm.map(corner)
+                        xs.append(mp.x())
+                        ys.append(mp.y())
+            if xs and ys:
+                return QRectF(min(xs), min(ys), max(1.0, max(xs) - min(xs)), max(1.0, max(ys) - min(ys)))
+        return None
+
     def layer_local_center_offset(self, layer: Layer, frame: float) -> QPointF:
         state = self._vp._state
-        pidx = state.selected_path_idx
         if isinstance(layer, VectorLayer) and layer.paths:
             lrect = self.vector_layer_local_rect(layer, frame)
             if lrect is not None:
@@ -896,23 +948,41 @@ class ViewportGeometry:
             return QPointF(float(state.doc.width) * 0.5, float(state.doc.height) * 0.5)
         if isinstance(layer, Mesh3DLayer):
             return QPointF(0.0, 0.0)
-        if hasattr(layer, "children") and layer.children:
-            cxs, cys = [], []
-            for ch in layer.children:
-                if not ch.visible:
-                    continue
-                c_off = self.layer_local_center_offset(ch, frame)
+        if isinstance(layer, BoneLayer) or (hasattr(layer, "children") and layer.children):
+            xs: list[float] = []
+            ys: list[float] = []
+            bone_poses = (
+                self.get_cached_bone_poses(layer, frame, use_rest_pose=False)
+                if isinstance(layer, BoneLayer) and layer.bones
+                else {}
+            )
+            for p in bone_poses.values():
+                xs.extend((p.origin.x, p.tip.x))
+                ys.extend((p.origin.y, p.tip.y))
+            for ch in self.visible_children_for_bounds(layer, frame):
+                c_rect = self._child_local_rect_for_center(ch, frame)
                 ctf = evaluate_layer_transform(ch, frame)
                 qm = QTransform()
+                if ch.bound_bone_id and ch.bound_bone_id in bone_poses:
+                    bp = bone_poses[ch.bound_bone_id]
+                    qm.translate(bp.origin.x, bp.origin.y)
+                    qm.rotate(bp.world_angle)
+                    qm.scale(bp.stretch, bp.squash_y)
                 qm.translate(ctf.x + ch.origin_x, ctf.y + ch.origin_y)
                 qm.rotate(ctf.rotation)
                 qm.scale(ctf.scale_x, ctf.scale_y)
                 qm.translate(-ch.origin_x, -ch.origin_y)
-                mapped = qm.map(c_off)
-                cxs.append(mapped.x())
-                cys.append(mapped.y())
-            if cxs and cys:
-                return QPointF((min(cxs) + max(cxs)) * 0.5, (min(cys) + max(cys)) * 0.5)
+                if c_rect is not None:
+                    for corner in (c_rect.topLeft(), c_rect.topRight(), c_rect.bottomLeft(), c_rect.bottomRight()):
+                        mapped = qm.map(corner)
+                        xs.append(mapped.x())
+                        ys.append(mapped.y())
+                else:
+                    mapped = qm.map(self.layer_local_center_offset(ch, frame))
+                    xs.append(mapped.x())
+                    ys.append(mapped.y())
+            if xs and ys:
+                return QPointF((min(xs) + max(xs)) * 0.5, (min(ys) + max(ys)) * 0.5)
         return QPointF(float(getattr(layer, "origin_x", 0.0)), float(getattr(layer, "origin_y", 0.0)))
 
     def is_layer_visible_at_frame(self, lyr: Layer, frame: float) -> bool:

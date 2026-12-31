@@ -1177,7 +1177,7 @@ class VectorOpsMixin:
         pal = COLOR_THEMES.get(theme_id)
         if not pal:
             return None
-        self.doc.background_color = pal["bg"]
+        self.set_background_color(pal["bg"], label=f"Apply Theme {theme_id}")
         if hasattr(self, "active_fill_color"):
             self.active_fill_color = pal["accent"]
         if hasattr(self, "active_stroke_color"):
